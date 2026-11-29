@@ -1,0 +1,148 @@
+{
+  "id": "8Gce5RhJnUc",
+  "title": "중고 그래픽카드 가성비 순위!!  (중고 PC 가성비 있게 짜볼래?)",
+  "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+  "channel_name": "신성조의 pc공방",
+  "published": "2026-11-29T15:01:03+00:00",
+  "analyzed_at": "2026-11-30T04:02:37+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 126290,
+  "analysis": {
+    "summary": "최근 6개월간 중고 거래량이 많았던 그래픽카드 20종과 주요 CPU를 대상으로 본체 구성 시의 실질 가성비 순위를 산출한 영상입니다. 단품 및 반본체 기준 가성비 1위 그래픽카드는 RTX 3080이었으나, 채굴 리스크를 피하려면 AS가 남아있는 RTX 4070 SUPER(가성비 4위)가 가장 추천되었습니다. CPU의 경우 DDR4 기반에서는 Ryzen 5 5600/5600X가 압도적인 가성비를 보였으며, DDR5 고성능 조합에서는 7800X3D가 우수한 프레임 방어로 가성비 메리트가 높은 것으로 분석되었습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "key_points": [
+      "중고 거래량 상위 20종 GPU 분석 결과, 가성비 1위는 RTX 3080(10GB)이나 채굴품 리스크 감안 필요",
+      "채굴 위험을 피하고 넉넉한 VRAM과 AS 잔여 기간을 챙기려면 RTX 4070 SUPER가 최적의 대안(가성비 4위)",
+      "20만원 이하 저가형 중고 GPU 중에서는 그나마 RTX 2060 SUPER가 추천되며, GTX 1060/1650은 연식과 성능 문제로 비추천",
+      "중고 CPU 견적 시 DDR4 시스템에서는 Ryzen 5600/5600X가 독보적 1위, DDR5 고성능 시스템에서는 7800X3D가 추천됨",
+      "인텔 8~10세대 구형 i7은 중고 시세가 비정상적으로 높아 가성비가 매우 나쁘며, 12400F/13400F가 그나마 대안"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 3080 10GB",
+        "timestamp": "05:27",
+        "t": 327,
+        "sentiment": "긍정",
+        "evaluation": "비용 대비 성능 지수에서 압도적인 가성비 전체 1위를 차지했습니다. 다만 유통 물량의 약 90%가 채굴 출신으로 추정되어 고장 및 AS 리스크를 감수해야 합니다.",
+        "price_mentioned": "44~52만원 (대표가 52만원)",
+        "value_comment": "본체 기준 가성비 지수 171%로 전체 1위",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 4070 SUPER",
+        "timestamp": "07:15",
+        "t": 435,
+        "sentiment": "긍정",
+        "evaluation": "신품 출시가 대비 중고가가 크게 떨어지지 않았음에도 12GB VRAM과 잔여 AS 기간 덕분에 안정적인 선택지로 꼽히며 전체 가성비 4위에 올랐습니다.",
+        "price_mentioned": "76~95만원 (대표가 85만원)",
+        "value_comment": "본체 기준 가성비 지수 139% 기록",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 2060 SUPER",
+        "timestamp": "04:59",
+        "t": 299,
+        "sentiment": "중립",
+        "evaluation": "20만원 이하 중고 시장에서 8GB VRAM을 갖추어 그나마 고사양 게임을 구동할 수 있는 마지노선 제품입니다.",
+        "price_mentioned": "18~25만원 (대표가 21만원)",
+        "value_comment": "본체 기준 가성비 지수 104% (전체 12위)",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce GTX 1060 6GB",
+        "timestamp": "03:42",
+        "t": 222,
+        "sentiment": "부정",
+        "evaluation": "출시된 지 너무 오래되었고 FHD 최신 게임 구동도 버거우며, 언제 고장 날지 몰라 중고 구매를 추천하지 않습니다.",
+        "price_mentioned": "7~11만원 (대표가 10만원)",
+        "value_comment": "본체 기준 가성비 지수 60%로 최하위권(19위)",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "timestamp": "14:20",
+        "t": 860,
+        "sentiment": "긍정",
+        "evaluation": "DDR4 메모리와 저렴한 메인보드 재활용이 가능하여 그래픽카드로 RTX 3080이나 4070 SUPER를 물리더라도 전체 시스템 가성비 1위를 차지하는 최적의 CPU입니다.",
+        "price_mentioned": "중고가 10.5만원",
+        "value_comment": "RTX 3080/4070S 조합 시 가성비 지수 102.7%~102.9%로 1위",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "15:19",
+        "t": 919,
+        "sentiment": "긍정",
+        "evaluation": "총 견적 비용은 올라가지만 뛰어난 하위 1% 최저 프레임 방어력과 게이밍 성능 덕분에 DDR5 고성능 견적에서 5600 대비 가성비 차이가 3% 수준에 불과해 투자 가치가 충분합니다.",
+        "price_mentioned": "중고가 31만원",
+        "value_comment": "RTX 4070S 조합 시 가성비 지수 99.6% 달성",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "12:49",
+        "t": 769,
+        "sentiment": "중립",
+        "evaluation": "CPU 자체 중고가는 매우 저렴하지만, AM5 B시리즈 보드와 DDR5 메모리 비용이 높아 반본체 구성 시 가성비 메리트가 5600 대비 다소 떨어집니다.",
+        "price_mentioned": "중고가 10.5만원",
+        "value_comment": "보드/메모리 비용 부담으로 가성비 지수 91~93% 수준",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "17:23",
+        "t": 1043,
+        "sentiment": "부정",
+        "evaluation": "7800X3D 대비 중고 거래에서 게이밍 성능 차이가 3~5% 내외에 불과하여 가격 대비 오버스펙으로 평가되었습니다.",
+        "price_mentioned": "중고가 50만원",
+        "value_comment": "가성비 지수 88~92%로 7800X3D 대비 낮음",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-13400F",
+        "timestamp": "18:46",
+        "t": 1126,
+        "sentiment": "중립",
+        "evaluation": "인텔 라인업 중에서는 멀티 성능과 전성비가 준수하여 DDR4 기반 중고 견적에서 그나마 고려해볼 만한 제품입니다.",
+        "price_mentioned": "중고가 16만원",
+        "value_comment": "가성비 지수 100% 수준 기록",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "크리에이터가 중고 GPU 시세와 반본체 결합 시의 가성비 데이터를 매우 신뢰도 높게 다루므로, 신제품 및 특가 프로모션 시 '중고 대비 신품 구매의 메리트(AS, 신품 보증, 번들 혜택)'를 수치화한 자료를 제공하면 효과적입니다.",
+      "Ryzen 5 5600이 DDR4 기반 가성비 1위, 7800X3D가 하이엔드 게이밍 방어 1위로 매우 호평받고 있으므로 대원씨티에스 유통 AMD 라이젠 CPU 및 애즈락/에이수스 보드 번들 프로모션을 제안하기에 최적의 타이밍입니다.",
+      "7500F 시스템의 가성비 약점으로 지적된 'AM5 보드 및 DDR5 메모리 가격 부담'을 해소할 수 있도록, 대원씨티에스의 가성비 AM5 보드(ASRock A620M/B650M)와 킹스톤 DDR5 메모리 패키지 특가를 기획 제안하면 견적 콘텐츠로 연계 가능성이 높습니다."
+    ],
+    "trend_tags": [
+      "중고그래픽카드",
+      "RTX3080",
+      "RTX4070SUPER",
+      "Ryzen5600",
+      "Ryzen7800X3D",
+      "가성비PC",
+      "채굴리스크"
+    ]
+  }
+}

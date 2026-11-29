@@ -1,5 +1,101 @@
 [
   {
+    "id": "8Gce5RhJnUc",
+    "title": "중고 그래픽카드 가성비 순위!!  (중고 PC 가성비 있게 짜볼래?)",
+    "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+    "channel_name": "신성조의 pc공방",
+    "published": "2026-11-29T15:01:03+00:00",
+    "analyzed_at": "2026-11-30T04:02:37+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "최근 6개월간 중고 거래량이 많았던 그래픽카드 20종과 주요 CPU를 대상으로 본체 구성 시의 실질 가성비 순위를 산출한 영상입니다. 단품 및 반본체 기준 가성비 1위 그래픽카드는 RTX 3080이었으나, 채굴 리스크를 피하려면 AS가 남아있는 RTX 4070 SUPER(가성비 4위)가 가장 추천되었습니다. CPU의 경우 DDR4 기반에서는 Ryzen 5 5600/5600X가 압도적인 가성비를 보였으며, DDR5 고성능 조합에서는 7800X3D가 우수한 프레임 방어로 가성비 메리트가 높은 것으로 분석되었습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "tags": [
+      "중고그래픽카드",
+      "RTX3080",
+      "RTX4070SUPER",
+      "Ryzen5600",
+      "Ryzen7800X3D",
+      "가성비PC",
+      "채굴리스크"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 3080 10GB",
+        "sentiment": "긍정",
+        "price_mentioned": "44~52만원 (대표가 52만원)",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 4070 SUPER",
+        "sentiment": "긍정",
+        "price_mentioned": "76~95만원 (대표가 85만원)",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 2060 SUPER",
+        "sentiment": "중립",
+        "price_mentioned": "18~25만원 (대표가 21만원)",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce GTX 1060 6GB",
+        "sentiment": "부정",
+        "price_mentioned": "7~11만원 (대표가 10만원)",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "sentiment": "긍정",
+        "price_mentioned": "중고가 10.5만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "중고가 31만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "중립",
+        "price_mentioned": "중고가 10.5만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "부정",
+        "price_mentioned": "중고가 50만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-13400F",
+        "sentiment": "중립",
+        "price_mentioned": "중고가 16만원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "0ENXN9K32jI",
     "title": "수냉쿨러 크면더좋나요??",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
