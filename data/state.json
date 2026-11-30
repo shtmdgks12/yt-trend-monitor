@@ -259,6 +259,7 @@
     },
     "UCIWkZS_bVdG3YvSsnXhup2g": {
       "seen": [
+        "-qshzlV1QnA",
         "nUPE8RptLD0",
         "32fn7g5uRKM",
         "kiB0DomK0i0",
@@ -306,5 +307,17 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": []
+  "queue": [
+    {
+      "id": "-qshzlV1QnA",
+      "title": "팬 각도를 내 맘대로? 특이한 신상 케이스",
+      "published": "2026-11-30T04:23:24+00:00",
+      "channel_title": "까망이컴퓨터",
+      "description": "",
+      "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+      "channel_name": "까망이컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    }
+  ]
 }
