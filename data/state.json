@@ -75,6 +75,7 @@
     },
     "UCNCZoEdHHuF76DZ78IBJvlQ": {
       "seen": [
+        "qPP49bjppk4",
         "8Gce5RhJnUc",
         "hWrOidNWjSw",
         "STPjLzNj04k",
@@ -317,14 +318,14 @@
   },
   "queue": [
     {
-      "id": "cVs7CylFhSc",
-      "title": "케갈 공임비 2배? 재조립이 더 힘든 이유",
-      "published": "2026-11-30T23:00:01+00:00",
-      "channel_title": "까망이컴퓨터",
-      "description": "",
-      "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
-      "channel_name": "까망이컴퓨터",
-      "attempts": 2,
+      "id": "qPP49bjppk4",
+      "title": "12월 1일 여러분은 어떤 CPU가 가장 애매하다 생각하세요?",
+      "published": "2026-12-01T12:27:25+00:00",
+      "channel_title": "신성조",
+      "description": "질문하실때  사용용도,예산등을 말해주세요 \n어지간하면 답해드리니 도배금지  후원링크 ( https://toon.at/donate/qorwhdghk118 )\nhttp://cafe.daum.net/sinsungzo  - 견적문의 카페 (다음)\n(아 그나저나 꼭 답변듣고싶으면 2천원 유료 질문하시면 놓치지않습니다 ㅋㅋㅋㅋ)",
+      "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+      "channel_name": "신성조의 pc공방",
+      "attempts": 1,
       "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quo"
     }
   ]
