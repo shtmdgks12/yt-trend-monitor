@@ -1,0 +1,60 @@
+{
+  "id": "vpxMZoZFqxk",
+  "title": "한국인은 왜 설명을 안보는걸까??",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-11-30T10:23:43+00:00",
+  "analyzed_at": "2026-12-01T11:05:53+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 4654,
+  "analysis": {
+    "summary": "인터넷 커뮤니티에 고사양 PC를 구매하고도 게임 렉이 심하다는 글이 올라와 원인을 살펴보는 쇼츠 영상입니다. 글 작성자는 고사양 견적(9800X3D 등)을 맞췄음에도 모니터 케이블을 외장 그래픽카드가 아닌 메인보드 내장그래픽 단자에 연결해 내장그래픽으로 구동되고 있었습니다. 그래픽카드 단자 부위에 '모니터 케이블을 여기에 연결해주세요'라는 안내 문구가 붙어 있었음에도 잘못 연결한 사례를 유쾌하게 소개합니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "key_points": [
+      "초보 PC 구매자의 흔한 실수인 '내장그래픽 케이블 오연결' 사례 소개",
+      "외장 그래픽카드 포트에 직접 안내 문구가 부착되어 있어도 확인하지 않고 연결하는 소비자 행태 조명",
+      "모니터 케이블은 메인보드 단자(세로)가 아닌 외장 그래픽카드 단자(가로)에 연결해야 함을 강조"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "00:06",
+        "t": 6,
+        "sentiment": "중립",
+        "evaluation": "커뮤니티 질문 글에서 구매한 고사양 CPU 사양으로 언급됨",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "RX9070XT",
+        "timestamp": "00:06",
+        "t": 6,
+        "sentiment": "중립",
+        "evaluation": "커뮤니티 글 본문에서 구매한 그래픽카드 사양으로 언급됨",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "조립 PC 출고 시 외장 그래픽카드 포트에 '모니터 케이블 연결' 안내 라벨을 부착하더라도 내장그래픽 오연결로 인한 고객 CS 문의가 지속 발생하는 점에 대한 공감대 형성 가능",
+      "출고 패키지 내 기본 연결 가이드 강화나 메인보드 디스플레이 포트 차단 캡 제공 등 초보 고객 대상 CS 비용 절감 방안을 대화 소재로 활용",
+      "100~200만원대 게이밍 조립 PC 출고 시 라데온/지포스 외장 그래픽카드 세팅 가이드 관련 프로모션 협력 제안"
+    ],
+    "trend_tags": [
+      "내장스탕스",
+      "모니터케이블연결",
+      "조립PC_CS",
+      "9800X3D",
+      "컴퓨터상식"
+    ]
+  }
+}
