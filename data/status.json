@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-02T11:18:09+09:00",
+  "last_run": "2026-12-02T17:34:05+09:00",
   "channels": [
     {
       "name": "영재컴퓨터",
@@ -83,12 +83,6 @@
     }
   ],
   "analyzed": 0,
-  "errors": [
-    {
-      "id": "qPP49bjppk4",
-      "title": "12월 1일 여러분은 어떤 CPU가 가장 애매하다 생각하세요?",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quo"
-    }
-  ],
+  "errors": [],
   "queue": 0
 }
