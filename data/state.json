@@ -75,6 +75,7 @@
     },
     "UCNCZoEdHHuF76DZ78IBJvlQ": {
       "seen": [
+        "1QY_Ntogbqw",
         "8Gce5RhJnUc",
         "hWrOidNWjSw",
         "STPjLzNj04k",
@@ -110,6 +111,8 @@
     },
     "UCeLQZSYRW-WKaHOJwjVXYhA": {
       "seen": [
+        "DGer8lS2dJI",
+        "4eOB7ueWrzY",
         "l7Wa9M5rFbA",
         "_sE16fe-430",
         "vpxMZoZFqxk",
@@ -321,5 +324,39 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": []
+  "queue": [
+    {
+      "id": "1QY_Ntogbqw",
+      "title": "12월 그래픽카드 가성비 비교표 (가장 가성비 좋은 그래픽카드는?)",
+      "published": "2026-12-03T10:49:44+00:00",
+      "channel_title": "신성조",
+      "description": "음.. 5080 너무 많이 올랐네요?",
+      "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+      "channel_name": "신성조의 pc공방",
+      "attempts": 1,
+      "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quo"
+    },
+    {
+      "id": "DGer8lS2dJI",
+      "title": "12/03 굿즈 추첨을 안해서 오늘함 // 컴퓨터 질문받습니다.",
+      "published": "2026-12-03T12:59:05+00:00",
+      "channel_title": "고고싱컴퓨터",
+      "description": "----------------------------------------------\n\n컴퓨터 견적, 트러블 질문 받습니다.\n\n투네이션후원 : https://toon.at/donate/gogosing\n\n----------------------------------------------",
+      "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+      "channel_name": "고고싱컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The YouTube video cannot be processed: no supported video format is available for it.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+    },
+    {
+      "id": "4eOB7ueWrzY",
+      "title": "LP사이즈 5090이 있다?",
+      "published": "2026-12-03T09:14:35+00:00",
+      "channel_title": "고고싱컴퓨터",
+      "description": "--------------------------------------------------------------------------------------------\n\n\n\n\n--------------------------------------------------------------------------------------------\n견적 상담 문의 :: \n카카오톡 친구 추가하기 → ID 로 검색 →  \"gocom\" 검색 후 채팅\n혹은  http://pf.kakao.com/_xjQuLxj/chat\n\n컴퓨터 조립 20년차 저의 노하우가 살아있는 공간 \n고고싱 구독 하신 순간 컴퓨터 걱정이 사라집니다. \n조립 컴퓨터의 안좋은 인식과 수리가 힘들다고 생각했던 부정적인 인식을 바꾸기위한 곳입니다.\n\n오전 10시 ~ 오후 7시 까지 답변 드립니다\n(상황에 따라 유동적으로 운영하고 있습니다)\n\n***틱톡 및 인스타그램 DM 을 통한 상담 및 금전적인 요구는 하지 않고 있습니다!!\n사칭에 주의하세요***\n(틱톡은 계정 없음 // 인스타는 계정은 있지만 관리 안하는중)\n\n\n고고싱 찾아오는길 : https://naver.me/xtWJDHeE\n\n좀 더 많은 이야기는 블로그 : https://blog.naver.com/b200700\n\n👀 영상 보시다가 재밌던 부분 👀\n👇 댓글 제보 해주시면 참고하겠습니다 👇",
+      "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+      "channel_name": "고고싱컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    }
+  ]
 }
