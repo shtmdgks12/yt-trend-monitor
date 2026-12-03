@@ -1,0 +1,76 @@
+{
+  "id": "r7iNxqTTdv0",
+  "title": "과장 조금해서 캐치볼 가능한 컴퓨터",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-02T10:00:04+00:00",
+  "analyzed_at": "2026-12-03T17:42:29+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 64819,
+  "analysis": {
+    "summary": "MINISFORUM의 미니 PC 'EliteMini UM890 Pro'와 외장 그래픽 독 'DEG2' 제품 협찬 언박싱 및 실사용 테스트 영상입니다. AMD Ryzen 9 8945HS 기반의 미니 PC 내부 구조, 포트 구성(OCuLink, USB4 등) 및 외장 그래픽 독 결합 방식을 상세히 살펴봅니다. 휴대용 작업 환경, 캠핑/출장 시 활용성 및 가성비 관점에서 미니 PC와 데스크톱 구성을 비교 분석합니다. 단독 내장 그래픽(Radeon 780M) 상태에서 롤, 발로란트, 스팀 인디 게임은 원활히 구동되며 배그는 옵션 타협 시에도 다소 버거움을 확인했습니다.",
+    "video_type": "광고/협찬",
+    "sponsored": true,
+    "key_points": [
+      "MINISFORUM EliteMini UM890 Pro 미니 PC 언박싱 및 포트/분해 구조 확인",
+      "외장 그래픽 독 DEG2를 통한 OCuLink/USB4 기반 외부 그래픽카드 연결 방식 설명",
+      "출장, 캠핑, 거실 인테리어 등 미니 PC 특유의 범용성과 휴대성 장점 조명",
+      "내장 그래픽 환경에서 롤, 발로란트 및 캐주얼 스팀 게임 실구동 테스트 진행"
+    ],
+    "products": [
+      {
+        "category": "완제품PC",
+        "brand": "MINISFORUM",
+        "model": "EliteMini UM890 Pro",
+        "timestamp": "00:40",
+        "t": 40,
+        "sentiment": "긍정",
+        "evaluation": "AMD 8코어 모바일 CPU 기반으로 컴팩트하면서도 준수한 성능을 내며, 내장 그래픽으로도 롤, 발로란트 등 캐주얼 게임 구동이 잘 됨.",
+        "price_mentioned": "1,743,992원",
+        "value_comment": "모바일 작업 및 인테리어용으로 훌륭하지만 일반 데스크톱 대비 가격대 접근성은 고려 필요.",
+        "is_our_brand": false
+      },
+      {
+        "category": "주변기기",
+        "brand": "MINISFORUM",
+        "model": "DEG2 GPU 베이스",
+        "timestamp": "02:37",
+        "t": 157,
+        "sentiment": "긍정",
+        "evaluation": "OCuLink 및 USB4 연결을 통해 외부 데스크톱용 그래픽카드를 미니 PC나 노트북에 확장 장착할 수 있는 유용한 도크.",
+        "price_mentioned": "375,992원",
+        "value_comment": "미니 PC의 그래픽 한계를 극복해주는 유용한 확장 솔루션.",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 9 8945HS",
+        "timestamp": "00:40",
+        "t": 40,
+        "sentiment": "긍정",
+        "evaluation": "미니 PC 내부에 탑재된 8코어 노트북용 고성능 프로세서로 내장 그래픽 성능이 준수함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "브이로그 형식으로 자연스럽게 제품을 언박싱하고 실사용하는 채널 특성에 맞춰, 휴대용/소형 폼팩터 빌드(ITX, 미니 타워 케이스 및 소형 파워) 관련 협찬 제안이 잘 어울립니다.",
+      "외장 그래픽 독이나 미니 PC 확장에 적합한 AMD 라데온 그래픽카드나 소형 폼팩터에 어울리는 파워/쿨러 라인업을 콘텐츠용으로 연계 제안해볼 수 있습니다.",
+      "내장 그래픽 구동 게임 테스트를 상세히 다루므로 차세대 AMD APU 탑재 제품이나 고클럭 DDR5 메모리(Kingston/Corsair) 테스트 콘텐츠 제안이 효과적일 수 있습니다."
+    ],
+    "trend_tags": [
+      "미니PC",
+      "MINISFORUM",
+      "UM890Pro",
+      "OCuLink",
+      "외장그래픽독",
+      "DEG2",
+      "라이젠8945HS",
+      "내장그래픽게이밍"
+    ]
+  }
+}

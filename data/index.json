@@ -1,5 +1,141 @@
 [
   {
+    "id": "l7Wa9M5rFbA",
+    "title": "요즘 사람들은 어떤 컴퓨터를 살까? 실제 판매된 인기 견적 공개",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-02T10:22:47+00:00",
+    "analyzed_at": "2026-12-03T17:44:47+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "고고싱컴퓨터에서 최근 실제 판매된 다양한 조립 PC 견적 사례를 소개합니다. 녹투아 풀 커스텀 컨셉의 최고급 시스템부터, 배그 등 게이밍에 최적화된 라이젠 7500X3D 및 5060Ti 화이트 감성 시스템, 그리고 9800X3D에 공랭 쿨러를 조합한 가성비 고사양 시스템과 수험생 할인 적용 시스템까지 실제 출고 견적과 부품 선택 이유를 상세히 설명합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "Ryzen 9800X3D",
+      "Ryzen 7500X3D",
+      "ASUS TUF",
+      "어항케이스",
+      "화이트PC",
+      "게이밍PC견적"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "637,650원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "344,960원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B650-PLUS WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "312,220원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "ASUS",
+        "model": "PRIME LC 360 ARGB",
+        "sentiment": "긍정",
+        "price_mentioned": "120,650원",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "RTX 5070 Ti GAMINGPRO-S D7 16GB",
+        "sentiment": "중립",
+        "price_mentioned": "2,242,380원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GALAX",
+        "model": "RTX 5060Ti WHITE OC D7",
+        "sentiment": "긍정",
+        "price_mentioned": "836,940원",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "DAVEN",
+        "model": "D7 Mesh",
+        "sentiment": "긍정",
+        "price_mentioned": "54,970원",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "darkFlash",
+        "model": "DQX80",
+        "sentiment": "긍정",
+        "price_mentioned": "96,210원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "r7iNxqTTdv0",
+    "title": "과장 조금해서 캐치볼 가능한 컴퓨터",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-02T10:00:04+00:00",
+    "analyzed_at": "2026-12-03T17:42:29+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "MINISFORUM의 미니 PC 'EliteMini UM890 Pro'와 외장 그래픽 독 'DEG2' 제품 협찬 언박싱 및 실사용 테스트 영상입니다. AMD Ryzen 9 8945HS 기반의 미니 PC 내부 구조, 포트 구성(OCuLink, USB4 등) 및 외장 그래픽 독 결합 방식을 상세히 살펴봅니다. 휴대용 작업 환경, 캠핑/출장 시 활용성 및 가성비 관점에서 미니 PC와 데스크톱 구성을 비교 분석합니다. 단독 내장 그래픽(Radeon 780M) 상태에서 롤, 발로란트, 스팀 인디 게임은 원활히 구동되며 배그는 옵션 타협 시에도 다소 버거움을 확인했습니다.",
+    "video_type": "광고/협찬",
+    "sponsored": true,
+    "tags": [
+      "미니PC",
+      "MINISFORUM",
+      "UM890Pro",
+      "OCuLink",
+      "외장그래픽독",
+      "DEG2",
+      "라이젠8945HS",
+      "내장그래픽게이밍"
+    ],
+    "products": [
+      {
+        "category": "완제품PC",
+        "brand": "MINISFORUM",
+        "model": "EliteMini UM890 Pro",
+        "sentiment": "긍정",
+        "price_mentioned": "1,743,992원",
+        "is_our_brand": false
+      },
+      {
+        "category": "주변기기",
+        "brand": "MINISFORUM",
+        "model": "DEG2 GPU 베이스",
+        "sentiment": "긍정",
+        "price_mentioned": "375,992원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 9 8945HS",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "vpxMZoZFqxk",
     "title": "한국인은 왜 설명을 안보는걸까??",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",

@@ -1,0 +1,134 @@
+{
+  "id": "l7Wa9M5rFbA",
+  "title": "요즘 사람들은 어떤 컴퓨터를 살까? 실제 판매된 인기 견적 공개",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-02T10:22:47+00:00",
+  "analyzed_at": "2026-12-03T17:44:47+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 60187,
+  "analysis": {
+    "summary": "고고싱컴퓨터에서 최근 실제 판매된 다양한 조립 PC 견적 사례를 소개합니다. 녹투아 풀 커스텀 컨셉의 최고급 시스템부터, 배그 등 게이밍에 최적화된 라이젠 7500X3D 및 5060Ti 화이트 감성 시스템, 그리고 9800X3D에 공랭 쿨러를 조합한 가성비 고사양 시스템과 수험생 할인 적용 시스템까지 실제 출고 견적과 부품 선택 이유를 상세히 설명합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "라이젠 9800X3D와 ASUS B650-PLUS WIFI를 기반으로 한 하이엔드 게이밍 견적의 높은 출고 비중",
+      "배틀그라운드 등 게임용 가성비 조합으로 라이젠 7500X3D와 RTX 5060Ti 화이트 견적 추천",
+      "9800X3D CPU에 작업 병행 여부에 따라 수랭 쿨러뿐만 아니라 공랭 쿨러(RC1900 등) 선택도 합리적 대안으로 제시",
+      "ASUS TUF 메인보드의 안정적인 전원부와 ARGB 싱크 제어 및 입출력 옵션에 대한 높은 호평"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "04:33",
+        "t": 273,
+        "sentiment": "긍정",
+        "evaluation": "게이밍 성능뿐만 아니라 7800X3D 대비 멀티 연산 성능이 20%가량 향상되어 작업용으로도 추천할 수 있는 인기 CPU입니다.",
+        "price_mentioned": "637,650원",
+        "value_comment": "게임 성능과 작업 성능을 모두 챙길 수 있는 대표적인 상위 모델",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "timestamp": "02:00",
+        "t": 120,
+        "sentiment": "긍정",
+        "evaluation": "배틀그라운드 등 3D V-캐시를 잘 지원하는 게임 플레이에 가성비가 매우 뛰어나 적극 추천하는 제품입니다.",
+        "price_mentioned": "344,960원",
+        "value_comment": "게이밍 목적 시 가성비가 매우 훌륭함",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B650-PLUS WIFI",
+        "timestamp": "08:52",
+        "t": 532,
+        "sentiment": "긍정",
+        "evaluation": "안정적인 전원부와 Wi-Fi/유선 인터넷 옵션이 잘 갖춰져 있으며, ARGB 효과가 뛰어나 견적에 자주 채택되는 보드입니다.",
+        "price_mentioned": "312,220원",
+        "value_comment": "탄탄한 구성과 신뢰도를 갖춘 인기 메인보드",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "ASUS",
+        "model": "PRIME LC 360 ARGB",
+        "timestamp": "07:41",
+        "t": 461,
+        "sentiment": "긍정",
+        "evaluation": "출고 견적에 채택된 360mm 일체형 수랭 쿨러로 시스템 튜닝과 발열 제어에 양호한 구성을 보여줍니다.",
+        "price_mentioned": "120,650원",
+        "value_comment": "수랭 쿨러 중 합리적인 가격대",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "RTX 5070 Ti GAMINGPRO-S D7 16GB",
+        "timestamp": "04:32",
+        "t": 272,
+        "sentiment": "중립",
+        "evaluation": "9800X3D와 함께 고사양 게이밍 PC 구성으로 판매된 그래픽카드입니다.",
+        "price_mentioned": "2,242,380원",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GALAX",
+        "model": "RTX 5060Ti WHITE OC D7",
+        "timestamp": "03:00",
+        "t": 180,
+        "sentiment": "긍정",
+        "evaluation": "화이트 컨셉 빌드에 어울리는 조명 효과를 지원하며, 5060과의 가격 차이가 적어 게이머에게 업그레이드로 추천됩니다.",
+        "price_mentioned": "836,940원",
+        "value_comment": "5060 대비 3~4만원 투자 시 만족도가 높음",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "DAVEN",
+        "model": "D7 Mesh",
+        "timestamp": "06:30",
+        "t": 390,
+        "sentiment": "긍정",
+        "evaluation": "DLX21 대비 저렴하면서 기본 상단 쿨러가 포함되어 공랭 쿨러 사용자에게 가성비로 추천되는 케이스입니다.",
+        "price_mentioned": "54,970원",
+        "value_comment": "5만원대의 합리적인 가성비 케이스",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "darkFlash",
+        "model": "DQX80",
+        "timestamp": "03:34",
+        "t": 214,
+        "sentiment": "긍정",
+        "evaluation": "듀얼 챔버 어항 케이스로 깔끔한 화이트 감성 빌드에 최적화된 모델입니다.",
+        "price_mentioned": "96,210원",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "ASUS TUF Gaming B650-PLUS WIFI가 견적서마다 주력 메인보드로 꾸준히 판매되고 있으므로, 안정적인 재고 공급과 함께 번들 할인 혜택을 제안하기 적합합니다.",
+      "게임용 주력 라인업에서 AMD Ryzen 7500X3D와 9800X3D 선호도가 뚜렷하므로, 해당 CPU와 대원 취급 ASUS 보드를 묶은 패키지 프로모션을 제안할 수 있습니다.",
+      "화이트 컨셉 빌드 및 어항 케이스 견적 수요가 높으므로, 대원 유통의 화이트 부품(NZXT 쿨러/케이스 등)을 대안으로 제안해 단가와 감성을 동시에 공략할 여지가 있습니다."
+    ],
+    "trend_tags": [
+      "Ryzen 9800X3D",
+      "Ryzen 7500X3D",
+      "ASUS TUF",
+      "어항케이스",
+      "화이트PC",
+      "게이밍PC견적"
+    ]
+  }
+}
