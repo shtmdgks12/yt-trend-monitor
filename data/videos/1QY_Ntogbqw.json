@@ -1,0 +1,147 @@
+{
+  "id": "1QY_Ntogbqw",
+  "title": "12월 그래픽카드 가성비 비교표 (가장 가성비 좋은 그래픽카드는?)",
+  "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+  "channel_name": "신성조의 pc공방",
+  "published": "2026-12-03T10:49:44+00:00",
+  "analyzed_at": "2026-12-04T11:36:00+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 143169,
+  "analysis": {
+    "summary": "12월 초 다나와 실판매가 기준 그래픽카드 가성비 비교표를 분석한 영상입니다. 전반적인 엔비디아 그래픽카드 가격 급등(RTX 4080 300~350만원대, RTX 4060 70만원대 등) 속에서 라데온 제품군(RX 7900 XT, RX 7800 XT, RX 7600 XT)의 가성비가 압도적으로 우수하다고 평가했습니다. 현시점 구매 추천 모델로는 QHD 환경에서 RX 7900 XT 및 RX 7800 XT를, 엔비디아 선호 시 RTX 4070 Ti SUPER/RTX 4070을 제시했으며, 현세대 진입 마지노선으로는 RTX 4060 Ti 8GB를 강력히 권장했습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "key_points": [
+      "RTX 4080 등 엔비디아 상위 라인업의 가격이 300~350만원대로 폭등하여 실구매 가성비가 극도로 악화됨",
+      "QHD 게이밍 환경에서는 가격 인상 폭이 적고 깡성비가 뛰어난 라데온 RX 7900 XT 및 RX 7800 XT가 최고의 선택지",
+      "엔비디아 기준으로는 RTX 4080보다 RTX 4070 Ti SUPER나 RTX 4070이 현실적인 대안",
+      "메인스트림 구간에서 RTX 4060은 비정상적 가격 상승으로 비추천하며, 최소 RTX 4060 Ti 8GB 또는 라데온 RX 7600 XT 구매를 권장"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "지포스 RTX 4070 Polar Fox OC D6X 12GB",
+        "timestamp": "00:41",
+        "t": 41,
+        "sentiment": "긍정",
+        "evaluation": "다나와 최저가 검색 시 가장 먼저 확인되는 가성비 화이트 모델로 화면에 직접 언급 및 예시로 활용되었습니다.",
+        "price_mentioned": "1,359,000원",
+        "value_comment": "단품 구매 가능한 실판매처 기준 최저가 모델군으로 가성비 표 작성의 기준 모델로 확인됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "라데온 RX 7900 XT",
+        "timestamp": "06:36",
+        "t": 396,
+        "sentiment": "긍정",
+        "evaluation": "RTX 4070 Ti 대비 성능 차이가 거의 없으면서 가격은 60~70만원 이상 저렴해 본체 기준 가성비가 압도적으로 우수하다고 평가했습니다.",
+        "price_mentioned": "1,111,265원",
+        "value_comment": "QHD 깡성비 기준 하이엔드 구간 최고의 선택지로 추천",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4070 Ti SUPER",
+        "timestamp": "05:31",
+        "t": 331,
+        "sentiment": "중립",
+        "evaluation": "RTX 4080과 성능 차이는 12% 수준인데 가격은 100만원 이상 저렴하여 엔비디아 하이엔드 구매 시 가장 현실적인 대안입니다.",
+        "price_mentioned": "1,774,727원",
+        "value_comment": "RTX 4080 대비 가성비가 훨씬 좋으며 DLSS나 AI 작업이 필요한 사용자에게 추천",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "라데온 RX 7800 XT",
+        "timestamp": "08:40",
+        "t": 520,
+        "sentiment": "긍정",
+        "evaluation": "초기 출시가 90만원대에서 거의 오르지 않아 현시점 QHD 게이밍을 위한 최고의 가성비 그래픽카드로 극찬했습니다.",
+        "price_mentioned": "982,350원",
+        "value_comment": "엔비디아 대비 가격 인상이 거의 없어 QHD 가성비 1등 모델",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4070",
+        "timestamp": "09:38",
+        "t": 578,
+        "sentiment": "긍정",
+        "evaluation": "RTX 4070 Ti SUPER 대비 가격 인상 폭이 덜하고 QHD 120프레임 방어선으로 적합한 엔비디아 추천 모델입니다.",
+        "price_mentioned": "1,436,147원",
+        "value_comment": "라데온을 제외하고 엔비디아 내에서 QHD 게이밍을 원할 때 권장되는 마지노선",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4060 Ti 8GB",
+        "timestamp": "13:10",
+        "t": 790,
+        "sentiment": "긍정",
+        "evaluation": "현세대 게이밍 그래픽카드의 실질적인 시작선이자 마지노선으로 평가하며, 16GB 대비 8GB 모델을 권장했습니다.",
+        "price_mentioned": "781,013원",
+        "value_comment": "RTX 4060과의 가격 차이가 5~6만원에 불과해 4060 대신 4060 Ti 구매가 훨씬 유리함",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "라데온 RX 7600 XT",
+        "timestamp": "16:10",
+        "t": 970,
+        "sentiment": "긍정",
+        "evaluation": "메인스트림 제품 중 유일하게 가격이 소폭 인하되어 가성비 대안으로 구매를 고려할 만한 모델입니다.",
+        "price_mentioned": "647,207원",
+        "value_comment": "RTX 4060 가격 폭등 상황에서 메인스트림 중 유일하게 살 만한 가성비 제품",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4060",
+        "timestamp": "15:18",
+        "t": 918,
+        "sentiment": "부정",
+        "evaluation": "과거 40만원대 중후반에서 73만원대까지 폭등(55% 상승)하여 현재 시점에서 절대 구매해서는 안 되는 제품으로 혹평했습니다.",
+        "price_mentioned": "735,537원",
+        "value_comment": "가격 폭등으로 인해 4060 Ti와의 가격차가 없어 최악의 가성비 기록",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4080",
+        "timestamp": "04:12",
+        "t": 252,
+        "sentiment": "부정",
+        "evaluation": "300만~350만원대까지 가격이 폭등하여 성능 대비 가격이 지나치게 비싸 소비자 저항이 심하고 가성비가 매우 나쁩니다.",
+        "price_mentioned": "3,540,847원",
+        "value_comment": "성능 향상 대비 3배 이상의 가격대로 최악의 가성비",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "크리에이터가 영상 내내 라데온 RX 7900 XT와 RX 7800 XT를 QHD 환경 최고의 가성비 모델로 극찬하고 있으므로, 당사 취급 브랜드인 PowerColor/ASRock 라데온 제품군의 특가 기획전 또는 견적 프로모션을 적극 제안할 만함",
+      "다나와 최저가 검색 시 MANLI(만리) RTX 4070 Polar Fox 제품이 직접 노출 및 언급되었으므로, MANLI 그래픽카드(RTX 4070, 4060 Ti)의 가격 경쟁력 있는 물량을 채널 추천 견적용으로 우선 공급 제안",
+      "RTX 4060 가격 급등으로 인해 RTX 4060 Ti 8GB와 RX 7600 XT가 게이밍 견적의 유일한 마지노선으로 제시되었으므로, 해당 라인업 중심의 패키지/번들 영업 전략 수립 필요"
+    ],
+    "trend_tags": [
+      "그래픽카드가성비",
+      "RTX40대란",
+      "RX7900XT",
+      "RX7800XT",
+      "RTX4060Ti",
+      "MANLI",
+      "다나와최저가"
+    ]
+  }
+}

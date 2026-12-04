@@ -1,5 +1,101 @@
 [
   {
+    "id": "1QY_Ntogbqw",
+    "title": "12월 그래픽카드 가성비 비교표 (가장 가성비 좋은 그래픽카드는?)",
+    "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+    "channel_name": "신성조의 pc공방",
+    "published": "2026-12-03T10:49:44+00:00",
+    "analyzed_at": "2026-12-04T11:36:00+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "12월 초 다나와 실판매가 기준 그래픽카드 가성비 비교표를 분석한 영상입니다. 전반적인 엔비디아 그래픽카드 가격 급등(RTX 4080 300~350만원대, RTX 4060 70만원대 등) 속에서 라데온 제품군(RX 7900 XT, RX 7800 XT, RX 7600 XT)의 가성비가 압도적으로 우수하다고 평가했습니다. 현시점 구매 추천 모델로는 QHD 환경에서 RX 7900 XT 및 RX 7800 XT를, 엔비디아 선호 시 RTX 4070 Ti SUPER/RTX 4070을 제시했으며, 현세대 진입 마지노선으로는 RTX 4060 Ti 8GB를 강력히 권장했습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "tags": [
+      "그래픽카드가성비",
+      "RTX40대란",
+      "RX7900XT",
+      "RX7800XT",
+      "RTX4060Ti",
+      "MANLI",
+      "다나와최저가"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "지포스 RTX 4070 Polar Fox OC D6X 12GB",
+        "sentiment": "긍정",
+        "price_mentioned": "1,359,000원",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "라데온 RX 7900 XT",
+        "sentiment": "긍정",
+        "price_mentioned": "1,111,265원",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4070 Ti SUPER",
+        "sentiment": "중립",
+        "price_mentioned": "1,774,727원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "라데온 RX 7800 XT",
+        "sentiment": "긍정",
+        "price_mentioned": "982,350원",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4070",
+        "sentiment": "긍정",
+        "price_mentioned": "1,436,147원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4060 Ti 8GB",
+        "sentiment": "긍정",
+        "price_mentioned": "781,013원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "라데온 RX 7600 XT",
+        "sentiment": "긍정",
+        "price_mentioned": "647,207원",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4060",
+        "sentiment": "부정",
+        "price_mentioned": "735,537원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "지포스 RTX 4080",
+        "sentiment": "부정",
+        "price_mentioned": "3,540,847원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "l7Wa9M5rFbA",
     "title": "요즘 사람들은 어떤 컴퓨터를 살까? 실제 판매된 인기 견적 공개",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
