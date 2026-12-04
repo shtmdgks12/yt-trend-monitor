@@ -1,0 +1,159 @@
+{
+  "id": "rC7r3gwAQYU",
+  "title": "이건 저였어도 샀습니다",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-04T13:00:10+00:00",
+  "analyzed_at": "2026-12-04T22:43:01+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 90285,
+  "analysis": {
+    "summary": "까망이컴퓨터에서 유튜브 3주년을 맞아 가성비 화이트 어항 컨셉의 이벤트 PC 견적을 소개하고 직접 조립하는 영상입니다. AMD 라이젠7 7800X3D와 지포스 RTX 5060 Ti(화이트), 기가바이트 B850M 메인보드, 삼성 990 1TB SSD 등을 조합하여 209만 원(블랙 어항 선택 시 3만 원 할인)에 한정 수량으로 구성했습니다. 조립 편의성과 배선 정리를 고려한 다크플래시 DPH70M 어항 케이스와 아이구주 HATCH S400 Ultra V2 메쉬 케이스 옵션을 상세히 비교 설명합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "유튜브 채널 3주년 기념 이벤트 PC 구성 (209만 원, 블랙 어항은 3만 원 인하된 206만 원)",
+      "AMD 라이젠7 7800X3D + RTX 5060 Ti 기반의 가성비 게이밍 견적",
+      "다크플래시 DPH70M 화이트 어항 케이스(메인)와 아이구주 S400 Ultra V2 메쉬(옵션) 제공",
+      "화이트 그래픽카드 및 사은품(VXE 무선 마우스)은 선착순 10대 한정"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠7 7800X3D",
+        "timestamp": "02:43",
+        "t": 163,
+        "sentiment": "긍정",
+        "evaluation": "가격이 30만 원대로 내려와 가성비가 가장 좋으며, 소비전력이 70~80W 수준으로 낮아 매우 우수하다고 평가했습니다.",
+        "price_mentioned": "한 30만원대",
+        "value_comment": "현재 가격이 좋아 최고의 가성비 CPU로 언급",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "GeForce RTX 5060 Ti EAGLE OC ICE 8G",
+        "timestamp": "03:51",
+        "t": 231,
+        "sentiment": "긍정",
+        "evaluation": "엔비디아 그래픽카드 중 가성비 1등으로 평가하며, 깔끔한 화이트 디자인이 돋보인다고 평가했습니다. 수량 10대 한정으로 제공됩니다.",
+        "price_mentioned": "",
+        "value_comment": "엔비디아 라인업 중 가성비 최상위로 평가",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B850M DS3H ICE",
+        "timestamp": "04:13",
+        "t": 253,
+        "sentiment": "긍정",
+        "evaluation": "피씨디렉트 유통 제품으로, B850 화이트 보드 중 가장 마음에 드는 제품이며 방열판과 전원부 구성이 7800X3D를 안정적으로 지원하기에 충분하다고 설명했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 NVMe 1TB",
+        "timestamp": "02:20",
+        "t": 140,
+        "sentiment": "긍정",
+        "evaluation": "최신 고용량 게임(GTA 6 등)을 고려해 500GB 옵션 대신 기본 구성을 1TB로 통일했다고 설명했습니다.",
+        "price_mentioned": "",
+        "value_comment": "가격을 낮추기 위해 500GB를 쓰려다 게임 용량 문제로 1TB 탑재",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "darkFlash",
+        "model": "DPH70M ARGB (화이트)",
+        "timestamp": "01:40",
+        "t": 100,
+        "sentiment": "긍정",
+        "evaluation": "컴팩트한 크기의 미니타워 어항 케이스로 깔끔한 화이트 감성과 디자인 만족도가 높다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "아이구주",
+        "model": "HATCH S400 ULTRA V2",
+        "timestamp": "09:17",
+        "t": 557,
+        "sentiment": "긍정",
+        "evaluation": "논LED 풀 메쉬 디자인으로 화려함보다는 쿨링과 발열 해소를 중시하는 성능파 사용자에게 적합하다고 추천했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "darkFlash",
+        "model": "퍼펙트모스트 800W 80PLUS 브론즈 ATX3.1",
+        "timestamp": "05:48",
+        "t": 348,
+        "sentiment": "긍정",
+        "evaluation": "ATX 3.1 규격을 지원하며 장기적인 부품 노후화 및 향후 그래픽카드 업그레이드를 대비해 여유 있게 800W로 선정했다고 밝혔습니다.",
+        "price_mentioned": "",
+        "value_comment": "300W급 시스템이지만 노후화 대비 800W 선정",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "DEEPCOOL",
+        "model": "AG400 G2 WH ARGB",
+        "timestamp": "08:47",
+        "t": 527,
+        "sentiment": "긍정",
+        "evaluation": "무난하고 쨍한 하얀색 디자인으로 화이트 어항 시스템 빌드에 잘 어울린다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "AGI",
+        "model": "DDR5-5600 CL46 UD238 (16GB)",
+        "timestamp": "05:20",
+        "t": 320,
+        "sentiment": "중립",
+        "evaluation": "기본 1장(16GB) 구성이며 옵션으로 1장 추가해 32GB 구성이 가능하다고 안내했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "마우스",
+        "brand": "VXE",
+        "model": "R1 무선 마우스",
+        "timestamp": "02:53",
+        "t": 173,
+        "sentiment": "긍정",
+        "evaluation": "선착순 사은품으로 제공되며 가볍고 크기가 작아 손이 작은 성인이나 여성, 아이가 쓰기 좋고 2.4G/블루투스/유선을 모두 지원한다고 칭찬했습니다.",
+        "price_mentioned": "25,000원짜리 사은품",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "라이젠 7800X3D 기반의 게이밍 이벤트 PC를 주기적으로 기획하는 매장이므로, 당사 유통 AMD 라이젠 CPU(7800X3D 및 후속 라인업)의 번들 단가 및 안정적 물량 지원 제안이 유효함",
+      "메인보드로 기가바이트 B850M 화이트를 선택했으나, 가성비 및 화이트 감성을 충족하는 ASRock 화이트 라인업(Pro RS 등) 메인보드를 대안으로 제안 가능",
+      "메모리 16GB 기본에 32GB 추가 옵션을 제공하는 견적 패턴을 보이므로, 대원CTS 유통 킹스톤(Kingston) 또는 마이크론 DDR5 16GB/32GB 패키지 프로모션 연계 가능",
+      "브이로그 형태의 솔직하고 디테일한 조립 영상을 제작하므로 케이블 정리나 빌드 편의성이 우수한 파워/케이스 제품군 협찬 및 리뷰 제휴 시 긍정적 반응 기대"
+    ],
+    "trend_tags": [
+      "7800X3D",
+      "RTX5060Ti",
+      "화이트어항PC",
+      "DPH70M",
+      "가성비게이밍PC",
+      "이벤트견적"
+    ]
+  }
+}

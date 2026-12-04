@@ -75,6 +75,7 @@
     },
     "UCNCZoEdHHuF76DZ78IBJvlQ": {
       "seen": [
+        "XPROqEARdPY",
         "1QY_Ntogbqw",
         "8Gce5RhJnUc",
         "hWrOidNWjSw",
@@ -111,6 +112,7 @@
     },
     "UCeLQZSYRW-WKaHOJwjVXYhA": {
       "seen": [
+        "1oDs9xiwSo0",
         "4eOB7ueWrzY",
         "l7Wa9M5rFbA",
         "_sE16fe-430",
@@ -208,6 +210,7 @@
     },
     "UCwtZFjYTZAy0m4G8bDEZ7mA": {
       "seen": [
+        "b2BVRZQdcio",
         "i1PkODV3qKQ",
         "6N8-qcEe8e4",
         "0SSa_aXaO6I",
@@ -274,6 +277,7 @@
     },
     "UCIWkZS_bVdG3YvSsnXhup2g": {
       "seen": [
+        "rC7r3gwAQYU",
         "r7iNxqTTdv0",
         "cVs7CylFhSc",
         "0pumKcMWvh8",
@@ -325,5 +329,17 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": []
+  "queue": [
+    {
+      "id": "XPROqEARdPY",
+      "title": "12월 4일 5080 가격 실화냐?! 5090은 내린게 1100..",
+      "published": "2026-12-04T12:31:20+00:00",
+      "channel_title": "신성조",
+      "description": "질문하실때  사용용도,예산등을 말해주세요 \n어지간하면 답해드리니 도배금지  후원링크 ( https://toon.at/donate/qorwhdghk118 )\nhttp://cafe.daum.net/sinsungzo  - 견적문의 카페 (다음)\n(아 그나저나 꼭 답변듣고싶으면 2천원 유료 질문하시면 놓치지않습니다 ㅋㅋㅋㅋ)",
+      "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+      "channel_name": "신성조의 pc공방",
+      "attempts": 1,
+      "last_error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The YouTube video cannot be processed: no supported video format is available for it.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+    }
+  ]
 }

@@ -1,0 +1,134 @@
+{
+  "id": "b2BVRZQdcio",
+  "title": "2026년 컴퓨터 견적 추천 TOP8! 감성 비용 1티스푼 넣고 예쁘게 만든 가성비 게임용 PC견적",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-04T08:30:29+00:00",
+  "analyzed_at": "2026-12-04T22:32:31+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 84439,
+  "analysis": {
+    "summary": "티와이 시스템(추남)에서 가상의 2026년 시점을 콘셉트로 차세대 그래픽카드(RTX 50 시리즈) 및 최신/가상 CPU(9800X3D, 7500X3D, 코어 울트라 등)를 매칭한 화이트 감성 가성비 게이밍 완제 견적 8종과 존버용 반본체 견적 2종(총 10종)을 소개한 영상입니다. 100만 원대 보급형 사양부터 600만 원대 하이엔드 어항케이스 튜닝 PC까지 폭넓게 다루며 게임별 가상 벤치마크 프레임을 제시합니다. 메인보드로는 ASUS PRIME 및 ROG STRIX, B850 라인업이 다수 채택되어 조립 견적의 안정성을 강조하고 있습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "2026년 차세대 PC 시장을 가정한 화이트 어항케이스 기반 가성비 게이밍 견적 8종 및 그래픽카드 재활용 존버용 반본체 2종 추천",
+      "ASUS 메인보드(PRIME A620M-A, ROG STRIX B860-G, PRIME A520M-K, B850M MAX GAMING WIFI 등)가 보급형부터 하이엔드/반본체까지 주요 보드로 채택",
+      "AMD 라이젠 CPU(5600, 7500F, 7800X3D, 9800X3D 등) 기반 구성이 게이밍 PC 견적의 대다수를 차지",
+      "TYPC만의 화이트 튜닝 감성과 케이스 팬 추가, 3년 무상 AS 및 프리 윈도우 세팅 혜택 강조"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "timestamp": "01:43",
+        "t": 103,
+        "sentiment": "긍정",
+        "evaluation": "가성비 게이밍 킹으로 소개되며 RTX 5070과 매칭하여 대부분의 고사양 게임을 원활히 구동하는 첫 번째 추천 CPU입니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비를 최대한 챙긴 게이밍 킹 조합으로 제시됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "timestamp": "03:04",
+        "t": 184,
+        "sentiment": "긍정",
+        "evaluation": "현시점 100만 원 초반대 가성비 1탑 CPU로 저사양 캐주얼 게임 및 배그 국민옵션 구동용과 80만 원대 반본체용으로 추천되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "100만 원 초반대 및 저예산 반본체 구성에서 최고의 가성비",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A620M-A",
+        "timestamp": "05:05",
+        "t": 305,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 7500F와 RTX 5060 Ti 조합의 210만 원대 베스트셀러 견적에 안정적인 가성비 보드로 채택되었습니다.",
+        "price_mentioned": "2,100,000원",
+        "value_comment": "가성비와 호환성을 모두 챙겨 오래 사용하기 좋은 조합",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG STRIX B860-G GAMING WIFI",
+        "timestamp": "07:21",
+        "t": 441,
+        "sentiment": "긍정",
+        "evaluation": "인텔 270K PLUS와 RTX 5070 조합의 390만 원대 작업 및 고사양 게이밍 견적에서 화이트 감성과 대장급 구성을 완성하는 핵심 메인보드로 사용되었습니다.",
+        "price_mentioned": "3,950,000원",
+        "value_comment": "감성 비용 대비 고급스러운 대장급 디자인 연출",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "08:25",
+        "t": 505,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5070 Ti와 조합되어 QHD 풀옵션 환경에서 높은 프레임을 방어하는 고성능 게이밍 완제 및 160만 원대 반본체의 메인 CPU로 추천되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "기존 세대 대비 업그레이드 시 성능 체감이 매우 큼",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "09:35",
+        "t": 575,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5080과 매칭된 680만 원대 화이트 가성비 끝판왕 PC의 최상급 게이밍 CPU로 원컴 방송, 작업, 모든 게임 풀옵션 종결용으로 소개되었습니다.",
+        "price_mentioned": "6,890,000원",
+        "value_comment": "성능 최상급과 감성을 모두 잡은 가성비 마지노선 끝판왕",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A520M-K",
+        "timestamp": "11:07",
+        "t": 667,
+        "sentiment": "긍정",
+        "evaluation": "80만 원대 라이젠 5600 기반 반본체 견적에서 합리적인 가격대로 기본기를 다져주는 메인보드로 채택되었습니다.",
+        "price_mentioned": "830,000원",
+        "value_comment": "그래픽카드 재활용 반본체용 극가성비 메인보드",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "B850M MAX GAMING WIFI",
+        "timestamp": "11:39",
+        "t": 699,
+        "sentiment": "긍정",
+        "evaluation": "7800X3D 기반 160만 원대 반본체 견적에 사용되어 기존 고성능 그래픽카드를 이식해 쓰기에 최적화된 안정적인 구성을 제공합니다.",
+        "price_mentioned": "1,690,000원",
+        "value_comment": "극가성비로 100% 성능을 내는데 문제없는 조합",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "티와이 시스템은 화이트 어항케이스 감성과 가성비를 결합한 조립 PC를 주력으로 판매하며, ASUS 메인보드(PRIME 및 ROG STRIX 화이트 라인업)를 적극 채택하고 있어 화이트 콘셉트의 ASUS 메인보드 공급 제안이 매우 효과적입니다.",
+      "견적 구성의 핵심 CPU로 AMD 라이젠(5600, 7500F, 7800X3D, 9800X3D 등) 비중이 압도적이므로 AMD CPU와 ASUS 메인보드 번들 프로모션을 제안하여 채널 내 입지를 강화할 수 있습니다.",
+      "최근 그래픽카드 단품 가격 상승으로 인한 '존버용 반본체' 문의 수요가 급증하여 별도 반본체 2종을 출시했으므로, 반본체 전용(CPU+ASUS보드+파워/케이스 연계) 특가 패키지 구성을 제안하기에 적절합니다."
+    ],
+    "trend_tags": [
+      "화이트어항케이스",
+      "RTX50시리즈견적",
+      "AMD게이밍PC",
+      "ASUS메인보드",
+      "반본체견적",
+      "가성비감성PC"
+    ]
+  }
+}

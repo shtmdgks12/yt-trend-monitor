@@ -1,5 +1,235 @@
 [
   {
+    "id": "rC7r3gwAQYU",
+    "title": "이건 저였어도 샀습니다",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-04T13:00:10+00:00",
+    "analyzed_at": "2026-12-04T22:43:01+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "까망이컴퓨터에서 유튜브 3주년을 맞아 가성비 화이트 어항 컨셉의 이벤트 PC 견적을 소개하고 직접 조립하는 영상입니다. AMD 라이젠7 7800X3D와 지포스 RTX 5060 Ti(화이트), 기가바이트 B850M 메인보드, 삼성 990 1TB SSD 등을 조합하여 209만 원(블랙 어항 선택 시 3만 원 할인)에 한정 수량으로 구성했습니다. 조립 편의성과 배선 정리를 고려한 다크플래시 DPH70M 어항 케이스와 아이구주 HATCH S400 Ultra V2 메쉬 케이스 옵션을 상세히 비교 설명합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "7800X3D",
+      "RTX5060Ti",
+      "화이트어항PC",
+      "DPH70M",
+      "가성비게이밍PC",
+      "이벤트견적"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "한 30만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "GeForce RTX 5060 Ti EAGLE OC ICE 8G",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B850M DS3H ICE",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 NVMe 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "darkFlash",
+        "model": "DPH70M ARGB (화이트)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "아이구주",
+        "model": "HATCH S400 ULTRA V2",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "darkFlash",
+        "model": "퍼펙트모스트 800W 80PLUS 브론즈 ATX3.1",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "DEEPCOOL",
+        "model": "AG400 G2 WH ARGB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "AGI",
+        "model": "DDR5-5600 CL46 UD238 (16GB)",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "마우스",
+        "brand": "VXE",
+        "model": "R1 무선 마우스",
+        "sentiment": "긍정",
+        "price_mentioned": "25,000원짜리 사은품",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "1oDs9xiwSo0",
+    "title": "9800X3D 에 EXPO 필수일까요? 내장빌런은 어디에나 있다 // 고고싱 라이브 QNA",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-04T09:06:56+00:00",
+    "analyzed_at": "2026-12-04T22:38:16+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "라이브 Q&A 방송으로, AMD X3D CPU(9800X3D 등) 환경에서 램 오버클럭(EXPO)의 실질적인 성능 향상 폭이 약 3% 내외로 미미하므로 무리하게 램오버에 신경 쓸 필요가 없다고 설명합니다. 또한 메인보드 QVL 목록에 없는 메모리 사용 및 블루스크린 발생 시 대처법을 안내하며, QVL은 호환성 보증 목록일 뿐 절대적인 불량 여부를 결정짓는 것은 아니라고 강조합니다. 마지막으로 외장 그래픽을 장착하고도 모니터 케이블을 메인보드 내장 그래픽 단자에 잘못 연결해 발생하는 '내장 그래픽 빌런' 실제 사례를 공유하며 올바른 연결을 당부합니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "AMD",
+      "9800X3D",
+      "X3D",
+      "램오버",
+      "EXPO",
+      "QVL",
+      "내장그래픽단자"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메모리",
+        "brand": "KLEVV",
+        "model": "DDR5",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "b2BVRZQdcio",
+    "title": "2026년 컴퓨터 견적 추천 TOP8! 감성 비용 1티스푼 넣고 예쁘게 만든 가성비 게임용 PC견적",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-04T08:30:29+00:00",
+    "analyzed_at": "2026-12-04T22:32:31+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "티와이 시스템(추남)에서 가상의 2026년 시점을 콘셉트로 차세대 그래픽카드(RTX 50 시리즈) 및 최신/가상 CPU(9800X3D, 7500X3D, 코어 울트라 등)를 매칭한 화이트 감성 가성비 게이밍 완제 견적 8종과 존버용 반본체 견적 2종(총 10종)을 소개한 영상입니다. 100만 원대 보급형 사양부터 600만 원대 하이엔드 어항케이스 튜닝 PC까지 폭넓게 다루며 게임별 가상 벤치마크 프레임을 제시합니다. 메인보드로는 ASUS PRIME 및 ROG STRIX, B850 라인업이 다수 채택되어 조립 견적의 안정성을 강조하고 있습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "화이트어항케이스",
+      "RTX50시리즈견적",
+      "AMD게이밍PC",
+      "ASUS메인보드",
+      "반본체견적",
+      "가성비감성PC"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A620M-A",
+        "sentiment": "긍정",
+        "price_mentioned": "2,100,000원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG STRIX B860-G GAMING WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "3,950,000원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "6,890,000원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A520M-K",
+        "sentiment": "긍정",
+        "price_mentioned": "830,000원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "B850M MAX GAMING WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "1,690,000원",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "1QY_Ntogbqw",
     "title": "12월 그래픽카드 가성비 비교표 (가장 가성비 좋은 그래픽카드는?)",
     "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
