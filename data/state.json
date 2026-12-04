@@ -325,17 +325,5 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": [
-    {
-      "id": "i1PkODV3qKQ",
-      "title": "이게 요즘 스타일 어항케이스 컴퓨터 견적 입니다. #shorts",
-      "published": "2026-12-03T14:31:20+00:00",
-      "channel_title": "추천하는남자",
-      "description": "Lian LI VISION M  역시 리안리 신상폼 미쳤당~~ \n\n#컴퓨터견적 #컴퓨터조립 #어항케이스",
-      "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
-      "channel_name": "티와이 시스템",
-      "attempts": 2,
-      "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quo"
-    }
-  ]
+  "queue": []
 }
