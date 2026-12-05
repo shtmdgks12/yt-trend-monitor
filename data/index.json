@@ -1,5 +1,52 @@
 [
   {
+    "id": "v3WKrblll1E",
+    "title": "9060XT vs 5060ti 전뭐사야되나요?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-05T02:17:26+00:00",
+    "analyzed_at": "2026-12-05T16:23:43+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "메인스트림 그래픽카드 선택 시 VRAM 용량 논란과 관련하여 사용자의 실제 게임 환경과 목적에 맞게 선택해야 한다는 점을 설명한 영상입니다. RTX 5060 Ti 8GB로 풀옵션 레이 트레이싱이나 4K 게이밍을 구동하려는 극단적인 설정 때문에 VRAM 부족 논란이 발생하는 현실을 꼬집었습니다. 소비자가 5060 Ti와 9060XT 사이에서 고민하다 결국 하이엔드인 RTX 5080으로 급발진 구매하는 해프닝을 경차(레이/스파크) 고민 후 우루스를 사는 것에 비유하며 유쾌하게 풀어냈습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "VRAM논란",
+      "RTX5060Ti",
+      "RX9060XT",
+      "RTX5080",
+      "게이밍견적",
+      "가성비GPU"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5060 Ti 8GB",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9060 XT",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5080",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "rC7r3gwAQYU",
     "title": "이건 저였어도 샀습니다",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
