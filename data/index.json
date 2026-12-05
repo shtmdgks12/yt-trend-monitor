@@ -1,5 +1,83 @@
 [
   {
+    "id": "U46EW2NGsFc",
+    "title": "요즘 컴퓨터 가격 실화냐? 100만원대 컴퓨터 견적! #shorts",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-05T12:30:32+00:00",
+    "analyzed_at": "2026-12-05T22:15:18+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "메모리와 그래픽카드 등 전반적인 PC 부품 가격 폭등 상황을 풍자하며 '100만 원대'를 표방하지만 실제 부품 가격 합산 시 약 192만 원에 달하는 가성비 게이밍 조립 PC 견적을 소개하는 쇼츠 영상입니다. 라이젠 5 7500F와 16GB 메모리, RTX 5060 Ti, 1TB DRAM 탑재 SSD 등을 조합하여 발로란트 풀옵션 400프레임, 배틀그라운드 국민옵션 200프레임 이상을 뽑아내는 탄탄한 구성을 제안합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "100만원대컴퓨터",
+      "라이젠7500F",
+      "부품가격폭등",
+      "게이밍PC견적",
+      "가성비조립PC"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "긍정",
+        "price_mentioned": "₩ 169,800",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B850M DS3H",
+        "sentiment": "긍정",
+        "price_mentioned": "₩ 154,800",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "TeamGroup",
+        "model": "DDR5 16GB",
+        "sentiment": "중립",
+        "price_mentioned": "₩ 364,780",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Colorful",
+        "model": "GeForce RTX 5060 Ti 8GB",
+        "sentiment": "긍정",
+        "price_mentioned": "₩ 768,000",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "SANDISK",
+        "model": "Optimus GX Pro 850X 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "₩ 319,000",
+        "is_our_brand": true
+      },
+      {
+        "category": "파워",
+        "brand": "MAXELITE",
+        "model": "GEMINI 750W 브론즈",
+        "sentiment": "긍정",
+        "price_mentioned": "₩ 65,280",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "darkFlash",
+        "model": "DS900M RGB",
+        "sentiment": "긍정",
+        "price_mentioned": "₩ 44,820",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "v3WKrblll1E",
     "title": "9060XT vs 5060ti 전뭐사야되나요?",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
