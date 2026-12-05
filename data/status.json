@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-05T04:16:48+09:00",
+  "last_run": "2026-12-05T10:34:11+09:00",
   "channels": [
     {
       "name": "영재컴퓨터",
@@ -83,12 +83,6 @@
     }
   ],
   "analyzed": 0,
-  "errors": [
-    {
-      "id": "XPROqEARdPY",
-      "title": "12월 4일 5080 가격 실화냐?! 5090은 내린게 1100..",
-      "error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
-    }
-  ],
+  "errors": [],
   "queue": 0
 }
