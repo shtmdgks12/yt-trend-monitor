@@ -1,5 +1,43 @@
 [
   {
+    "id": "OuiSxHDDA_U",
+    "title": "GTA6도 돌아가는 사양 상황에 맞는 맞춤 견적",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-05T23:40:20+00:00",
+    "analyzed_at": "2026-12-06T10:21:43+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "GTA6 출시 이슈에 맞추어 게임 구동이 가능한 맞춤 조립 PC 견적을 소개하는 영상입니다. 4K 해상도와 DLSS를 적용해 플레이하려면 차세대 RTX 5080급 그래픽카드가 필요할 것으로 보인다고 설명합니다. 영상 속 실제 출고 견적은 자녀 선물용 예산 부담을 고려하여 209만원 수준에 맞추어 구성되었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "GTA6",
+      "RTX5080",
+      "맞춤견적",
+      "200만원대PC",
+      "게이밍PC"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5080",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "까망이컴퓨터",
+        "model": "GTA6 맞춤 조립 PC",
+        "sentiment": "긍정",
+        "price_mentioned": "209만원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "U46EW2NGsFc",
     "title": "요즘 컴퓨터 가격 실화냐? 100만원대 컴퓨터 견적! #shorts",
     "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",

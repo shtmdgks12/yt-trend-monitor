@@ -1,0 +1,60 @@
+{
+  "id": "OuiSxHDDA_U",
+  "title": "GTA6도 돌아가는 사양 상황에 맞는 맞춤 견적",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-05T23:40:20+00:00",
+  "analyzed_at": "2026-12-06T10:21:43+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 5964,
+  "analysis": {
+    "summary": "GTA6 출시 이슈에 맞추어 게임 구동이 가능한 맞춤 조립 PC 견적을 소개하는 영상입니다. 4K 해상도와 DLSS를 적용해 플레이하려면 차세대 RTX 5080급 그래픽카드가 필요할 것으로 보인다고 설명합니다. 영상 속 실제 출고 견적은 자녀 선물용 예산 부담을 고려하여 209만원 수준에 맞추어 구성되었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "GTA6 게임 구동을 고려한 맞춤 견적 상담 내용 공유",
+      "4K 해상도 및 DLSS 옵션 적용 시 RTX 5080 필요성 언급",
+      "부모의 구매 부담을 고려해 200만원대 초반(209만원)으로 견적 타협"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5080",
+        "timestamp": "00:04",
+        "t": 4,
+        "sentiment": "중립",
+        "evaluation": "GTA6를 4K 해상도 및 DLSS 옵션을 켜고 원활히 구동하려면 5080급을 넣어야 할 것으로 언급함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "까망이컴퓨터",
+        "model": "GTA6 맞춤 조립 PC",
+        "timestamp": "00:24",
+        "t": 24,
+        "sentiment": "긍정",
+        "evaluation": "자녀 선물용으로 200만원이 넘어가면 부담이 커져 가성비를 고려해 209만원으로 세팅한 견적 PC.",
+        "price_mentioned": "209만원",
+        "value_comment": "200만원 선에 맞추어 부담을 줄인 견적",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "상담 브이로그 중심의 콘텐츠로 200만원대 실구매 고객 비중이 높으므로, 해당 가격대에 최적화된 AMD 라이젠 CPU 및 ASRock/ASUS 메인보드 가성비 패키지 제안이 유리합니다.",
+      "GTA6 등 대작 게임 대비 고사양 그래픽카드(RTX 50시리즈) 수요가 대두되고 있으므로, 만리(MANLI) 그래픽카드 공급 및 관련 견적 콘텐츠 협업을 타진할 수 있습니다.",
+      "예산 절감을 원하는 소비자 니즈에 맞춰 킹스톤/마이크론 메모리 및 SSD 등 합리적 가격대의 대원CTS 취급 부품 공급을 제안하기 적합합니다."
+    ],
+    "trend_tags": [
+      "GTA6",
+      "RTX5080",
+      "맞춤견적",
+      "200만원대PC",
+      "게이밍PC"
+    ]
+  }
+}
