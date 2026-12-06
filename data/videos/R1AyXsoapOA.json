@@ -1,0 +1,71 @@
+{
+  "id": "R1AyXsoapOA",
+  "title": "300hz 모니터로 가는 과정",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-06T09:38:05+00:00",
+  "analyzed_at": "2026-12-06T22:09:46+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 4397,
+  "analysis": {
+    "summary": "인텔 i5-13500과 RTX 4070 Ti 조합에서 배틀그라운드 및 서든어택 위주로 플레이할 때 적합한 모니터를 추천하는 상담 쇼츠 영상입니다. 진행자는 144Hz 이상의 FHD 모니터를 기본 추천하며, FHD 300Hz 모니터 사용 문의에 대해서도 현재 사양에서 300fps를 다 뽑지 못하더라도 향후 CPU 및 그래픽카드 업그레이드를 고려하면 충분히 구매할 가치가 있다고 조언합니다. 중간에 AMD 라이젠 CPU 장착 장면이 교차 편집으로 잠시 등장합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "i5-13500 + RTX 4070 Ti 사양에서 배그/서든용으로 144Hz 이상 FHD 모니터 추천",
+      "현재 PC 사양으로 300fps를 완전히 뽑아내지 못하더라도 추후 부품 업그레이드를 고려해 고주사율(300Hz) 모니터 선택 가능성 지지",
+      "모니터 크기와 패널은 사용자가 편안하게 느끼는 취향에 맞출 것을 권장"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-13500",
+        "timestamp": "00:00",
+        "t": 0,
+        "sentiment": "중립",
+        "evaluation": "고객 견적 상담의 기본 사양으로 언급되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "GeForce RTX 4070 Ti GAMING X TRIO",
+        "timestamp": "00:02",
+        "t": 2,
+        "sentiment": "중립",
+        "evaluation": "고객 견적 상담의 그래픽카드 부품으로 화면에 박스 및 외형이 노출되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen",
+        "timestamp": "00:22",
+        "t": 22,
+        "sentiment": "중립",
+        "evaluation": "업그레이드 예시 영상 화면에서 소켓에 장착되는 CPU로 잠시 노출되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "고고싱컴퓨터는 배그 등 인기 FPS 게임 유저를 위한 견적 상담이 활발하므로, 고주사율 게이밍 환경에 맞춘 AMD 라이젠 프로세서(X3D 라인업 등) 견적 연계 영업이 유효합니다.",
+      "추후 업그레이드를 고려하는 소비자를 타깃으로 삼는 채널 특성에 맞춰 확장성과 소켓 호환성이 뛰어난 메인보드(ASUS/ASRock AM5 등) 프로모션 제안이 적합합니다."
+    ],
+    "trend_tags": [
+      "게이밍모니터",
+      "FHD300Hz",
+      "배틀그라운드",
+      "PC업그레이드",
+      "RTX4070Ti"
+    ]
+  }
+}

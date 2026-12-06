@@ -1,5 +1,72 @@
 [
   {
+    "id": "vwWxFaQhnSY",
+    "title": "컴팩트한 어항 케이스 화이트 감성 조립의 정석",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-06T10:00:34+00:00",
+    "analyzed_at": "2026-12-06T22:11:26+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "까망이컴퓨터에서 컴팩트한 화이트 어항 케이스를 언박싱하고 화이트 감성의 PC를 조립하는 쇼츠 영상입니다. 정육면체 형태보다는 약간 직사각형 느낌으로 긴 케이스 디자인이 더 예쁘다고 평가했습니다. 내부 부품 및 쿨러 팬까지 화이트 톤과 RGB 조명으로 매칭하여 조립을 완성했습니다. 조립 후 완성된 비주얼을 감상하며 만족스러운 반응을 보였습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "화이트감성",
+      "어항케이스",
+      "미니타워",
+      "조립PC",
+      "화이트PC"
+    ],
+    "products": []
+  },
+  {
+    "id": "R1AyXsoapOA",
+    "title": "300hz 모니터로 가는 과정",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-06T09:38:05+00:00",
+    "analyzed_at": "2026-12-06T22:09:46+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "인텔 i5-13500과 RTX 4070 Ti 조합에서 배틀그라운드 및 서든어택 위주로 플레이할 때 적합한 모니터를 추천하는 상담 쇼츠 영상입니다. 진행자는 144Hz 이상의 FHD 모니터를 기본 추천하며, FHD 300Hz 모니터 사용 문의에 대해서도 현재 사양에서 300fps를 다 뽑지 못하더라도 향후 CPU 및 그래픽카드 업그레이드를 고려하면 충분히 구매할 가치가 있다고 조언합니다. 중간에 AMD 라이젠 CPU 장착 장면이 교차 편집으로 잠시 등장합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "게이밍모니터",
+      "FHD300Hz",
+      "배틀그라운드",
+      "PC업그레이드",
+      "RTX4070Ti"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-13500",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "GeForce RTX 4070 Ti GAMING X TRIO",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "OuiSxHDDA_U",
     "title": "GTA6도 돌아가는 사양 상황에 맞는 맞춤 견적",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
