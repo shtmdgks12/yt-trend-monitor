@@ -75,6 +75,8 @@
     },
     "UCNCZoEdHHuF76DZ78IBJvlQ": {
       "seen": [
+        "Q-cD6LhjCvQ",
+        "dVeqlgQJ42A",
         "1QY_Ntogbqw",
         "8Gce5RhJnUc",
         "hWrOidNWjSw",
@@ -112,6 +114,7 @@
     },
     "UCeLQZSYRW-WKaHOJwjVXYhA": {
       "seen": [
+        "nzKcfdHghVk",
         "R1AyXsoapOA",
         "v3WKrblll1E",
         "1oDs9xiwSo0",
@@ -212,6 +215,7 @@
     },
     "UCwtZFjYTZAy0m4G8bDEZ7mA": {
       "seen": [
+        "kArLGINaBEo",
         "U46EW2NGsFc",
         "b2BVRZQdcio",
         "i1PkODV3qKQ",
@@ -248,7 +252,6 @@
     },
     "UCH68EUyCP5Uv27gP-oucXCw": {
       "seen": [
-        "8ivn0rZJi34",
         "YY5qTVelBWU",
         "nd7tSWWjwqE",
         "9i_x7RisNkw",
@@ -263,6 +266,8 @@
         "Gm6cycchZnw",
         "6kV0YntC99Q",
         "NwTYhFCZlIw",
+        "0t22skN7B5E",
+        "8ivn0rZJi34",
         "oy3XgeOnpSU",
         "_QP6AWX1yPY",
         "eIXq_2zZSTE",
@@ -272,15 +277,15 @@
         "ojY3tjvXrD0",
         "U75Utv9HqR4",
         "tOID04yJrKU",
-        "4o3lPAANbow",
-        "0t22skN7B5E"
+        "4o3lPAANbow"
       ],
       "initialized": true,
       "since": "2026-11-08T06:11:48.933805+00:00"
     },
     "UCIWkZS_bVdG3YvSsnXhup2g": {
       "seen": [
-        "vwWxFaQhnSY",
+        "FiEfVb0xznc",
+        "-cRTJdJnzt0",
         "OuiSxHDDA_U",
         "rC7r3gwAQYU",
         "r7iNxqTTdv0",
@@ -294,6 +299,7 @@
         "yZ4adKFPkFo",
         "hm3UUdKNT_4",
         "yKbFm7GbdxM",
+        "vwWxFaQhnSY",
         "wHK9VklV3JI",
         "ScsKTe4U_n0",
         "Qj9lZ1eoPMU",
@@ -334,5 +340,72 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": []
+  "queue": [
+    {
+      "id": "Q-cD6LhjCvQ",
+      "title": "12월 7일  자막 달고 오느라 약간 늦었습니다!",
+      "published": "2026-12-07T12:57:04+00:00",
+      "channel_title": "신성조",
+      "description": "질문하실때  사용용도,예산등을 말해주세요 \n어지간하면 답해드리니 도배금지  후원링크 ( https://toon.at/donate/qorwhdghk118 )\nhttp://cafe.daum.net/sinsungzo  - 견적문의 카페 (다음)\n(아 그나저나 꼭 답변듣고싶으면 2천원 유료 질문하시면 놓치지않습니다 ㅋㅋㅋㅋ)",
+      "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+      "channel_name": "신성조의 pc공방",
+      "attempts": 1,
+      "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quo"
+    },
+    {
+      "id": "dVeqlgQJ42A",
+      "title": "1년간 그래픽카드/램/SSD 가격을 채크해보고, 가격이 더 오를지 내릴지 한번 정리해봤어요!",
+      "published": "2026-12-07T12:51:00+00:00",
+      "channel_title": "신성조",
+      "description": "가격 상승 하락은 전문가의 견해를 따라 작성이 되어있습니다\nㅈ문가도 틀리는 경우가 흔하기에 모든 결정은 심사숙고해서 하세요",
+      "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+      "channel_name": "신성조의 pc공방",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "nzKcfdHghVk",
+      "title": "추천해준 부품보다 더좋은 의견있는분??",
+      "published": "2026-12-07T10:21:25+00:00",
+      "channel_title": "고고싱컴퓨터",
+      "description": "조립컴퓨터 견적에서 B650보다 B850 메인보드를 사용하는 것이 좋을까요? 향후 그래픽카드 업그레이드까지 고려한다면 메인보드와 케이스는 어떻게 선택해야 할까요?\n\n컴퓨터 조립·판매 20년 차 고고싱컴퓨터에서 실제 견적을 바탕으로 부품 선택 기준을 설명해 드립니다.\n\n--------------------------------------------------------------------------------------------\n\n■ B650과 B850 메인보드는 성능 차이가 있을까요?\n\n동일한 CPU와 그래픽카드를 사용하고 정상적인 성능을 발휘할 수 있는 구성이라면, B650에서 B850으로 변경한다고 해서 게임 성능이 반드시 향상되는 것은 아닙니다.\n\n칩셋의 등급보다는 메인보드의 전원부, 확장성, 연결 단자, 지원 기능 등을 확인하는 것이 중요합니다.\n\n영상에서는 MSI PRO B650M-A WIFI 제품을 기준으로 메인보드 가격과 가성비를 비교합니다.\n\n\n\n■ M-ATX와 ATX 메인보드 중 무엇을 선택해야 할까요?\n\n일반적인 게이밍 컴퓨터라면 M-ATX 메인보드로도 충분히 구성할 수 있습니다.\n\n다만 향후 두꺼운 고성능 그래픽카드를 장착하거나 추가 확장 장치를 사용할 계획이라면 ATX 메인보드도 고려할 만합니다.\n\n그래픽카드 장착 위치와 두께, PCIe 슬롯 배치, 케이스 내부 공간까지 함께 확인하는 것이 좋습니다.\n\n\n\n■ 그래픽카드 업그레이드를 고려한 컴퓨터 케이스 선택 방법\n\n컴퓨터 케이스는 디자인뿐 아니라 내부 공간과 냉각 구조, 확장성까지 고려해야 합니다.\n\n하단 흡기 팬이 장착된 케이스는 그래픽카드에 외부 공기를 직접 공급해 냉각에 도움을 줄 수 있습니다.\n\n향후 크기가 큰 고성능 그래픽카드로 업그레이드할 계획이라면 다음 사항을 확인하시기 바랍니다.\n\n그래픽카드 최대 장착 가능 길이\n\n그래픽카드 두께 및 하단 여유 공간\n\n하단 흡기 팬 장착 여부\n\n내부 공기 순환 구조\n\n부품 장착 및 교체 편의성\n\n기존 darkFlash DLX21 케이스도 좋은 선택이지만, 향후 업그레이드 계획에 따라 내부 공간과 냉각 구조가 더 적합한 제품을 선택할 수 있습니다.\n\n\n\n■ 조립컴퓨터 견적에서 비용을 효율적으로 사용하는 방법\n\n무조건 최신 칩셋이나 상위 등급의 부품을 선택하기보다는 현재 사용 목적과 향후 업그레이드 계획에 맞춰 예산을 배분하는 것이 중요합니다.\n\n고고싱컴퓨터는 실제 컴퓨터 조립·판매 및 AS 경험을 바탕으로 소비자에게 필요한 컴퓨터 구매 정보와 부품 선택 방법, 문제 해결 방법을 전달합니다.\n\n--------------------------------------------------------------------------------------------\n견적 상담 문의 :: \n카카오톡 친구 추가하기 → ID 로 검색 →  \"gocom\" 검색 후 채팅\n혹은  http://pf.kakao.com/_xjQuLxj/chat\n\n컴퓨터 조립 20년차 저의 노하우가 살아있는 공간 \n고고싱 구독 하신 순간 컴퓨터 걱정이 사라집니다. \n조립 컴퓨터의 안좋은 인식과 수리가 힘들다고 생각했던 부정적인 인식을 바꾸기위한 곳입니다.\n\n오전 10시 ~ 오후 7시 까지 답변 드립니다\n(상황에 따라 유동적으로 운영하고 있습니다)\n\n***틱톡 및 인스타그램 DM 을 통한 상담 및 금전적인 요구는 하지 않고 있습니다!!\n사칭에 주의하세요***\n(틱톡은 계정 없음 // 인스타는 계정은 있지만 관리 안하는중)\n\n\n고고싱 찾아오는길 : https://naver.me/xtWJDHeE\n\n좀 더 많은 이야기는 블로그 : https://blog.naver.com/b200700\n\n👀 영상 보시다가 재밌던 부분 👀\n👇 댓글 제보 해주시면 참고하겠습니다 👇",
+      "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+      "channel_name": "고고싱컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "kArLGINaBEo",
+      "title": "리안리 신상! Lian Li VISION M 화이트 감성 어항케이스 컴퓨터 깔끔하게 조립해드렸습니다. 7800X3D RTX5070",
+      "published": "2026-12-07T10:23:36+00:00",
+      "channel_title": "추천하는남자",
+      "description": "TYPC 에서 출고되는 모든 조립PC는 완전무상 AS 3년, 엄격한 선정리가 기본입니다.\n\n-견적상담소\n카카오톡플친= http://pf.kakao.com/_UMSxmb\n카카오톡  \"@추천하는남자\"  검색하면되용 \n평일 10시~ 21시 빠르게답변가능한시간 \n이외의 시간에는 느릴수도,...♥ \n\n컴퓨터살래용? = https://mkt.shopping.naver.com/link/68391121881c5b310ec44156\n\n00:00 신상입니다.\n00:19 이번 빌드 견적은?\n03:20 신상 수랭쿨러! \n11:31 노답이에요 노답\n30:18 간ZI주세요! \n\n#컴퓨터조립 #LIANLI  #pcbuild #어항케이스 #whitepc",
+      "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+      "channel_name": "티와이 시스템",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "FiEfVb0xznc",
+      "title": "파워 브론즈, 실버, 골드가 뭐야",
+      "published": "2026-12-07T10:00:26+00:00",
+      "channel_title": "까망이컴퓨터",
+      "description": "#까망이컴퓨터 #AI컴퓨터 #컴퓨터조립 #파워등급 #파워",
+      "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+      "channel_name": "까망이컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "-cRTJdJnzt0",
+      "title": "컴팩트한 어항 케이스 화이트 감성 조립의 정석",
+      "published": "2026-12-07T03:04:25+00:00",
+      "channel_title": "까망이컴퓨터",
+      "description": "#어항케이스 #darkflash #컴퓨터조립",
+      "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+      "channel_name": "까망이컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    }
+  ]
 }
