@@ -1,0 +1,160 @@
+{
+  "id": "kArLGINaBEo",
+  "title": "리안리 신상! Lian Li VISION M 화이트 감성 어항케이스 컴퓨터 깔끔하게 조립해드렸습니다. 7800X3D RTX5070",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-07T10:23:36+00:00",
+  "analyzed_at": "2026-12-08T10:39:28+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 177130,
+  "analysis": {
+    "summary": "리안리의 신형 어항 케이스인 O11 VISION-M 화이트 모델을 기반으로 라이젠 7 7800X3D와 RTX 5070 조합의 화이트 감성 PC를 조립하는 영상입니다. 고가의 리안리 팬 대신 가성비 좋은 퍼스트플레이어 팬을 조합하고, 옥시푸스 시그마 L36 EX LCD 수랭쿨러 및 리안리 스트리머 케이블을 추가해 450만 원 상당의 화려한 화이트 빌드를 완성했습니다. O11 VISION-M 케이스는 완성 시 뛰어난 비율과 심미성을 자랑하지만, 콤팩트한 듀얼챔버 구조와 많은 팬 배선으로 인해 조립 및 선 정리 난이도가 매우 높다고 평가했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "리안리 신제품 O11 VISION-M 화이트 케이스와 옥시푸스 신형 LCD 수랭쿨러를 활용한 화이트 감성 빌드",
+      "라이젠 7800X3D + RTX 5070 기반으로 스트리머 무선 케이블까지 추가되어 출고가 450만 원 상당 구성",
+      "팬은 가성비 모델(1stPlayer)을 적용했으나 케이블 및 좁은 공간으로 인해 선 정리 난이도가 헬 수준으로 높음",
+      "조립은 까다롭지만 완성 후 비율과 LCD 디스플레이, 화이트 감성의 완성도가 매우 뛰어남"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "01:24",
+        "t": 84,
+        "sentiment": "긍정",
+        "evaluation": "게이밍용으로 뛰어난 성능을 제공하는 가성비 게이밍 CPU의 대표 격 제품으로 소개되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비 게이밍 CPU로 언급",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B650M-PLUS WIFI 7 W",
+        "timestamp": "01:07",
+        "t": 67,
+        "sentiment": "긍정",
+        "evaluation": "완전한 화이트라기보다는 은색 방열판 포인트가 들어간 화이트 테마 메인보드로 화이트 빌드에 잘 어울립니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SK hynix",
+        "model": "PC801 M.2 NVMe 1TB",
+        "timestamp": "01:43",
+        "t": 103,
+        "sentiment": "긍정",
+        "evaluation": "P41과 동급 스펙을 가지면서도 30만 원대로 저렴해 가성비로 사용하기 매우 좋은 OEM SSD입니다.",
+        "price_mentioned": "30만 원대",
+        "value_comment": "40만원 중후반대인 P41 대비 30만원대로 가성비가 뛰어남",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "TeamGroup",
+        "model": "T-Force DDR5-6000 CL30 Delta RGB 화이트 32GB (16Gx2)",
+        "timestamp": "02:22",
+        "t": 142,
+        "sentiment": "긍정",
+        "evaluation": "왕관 모양 디자인에 RGB가 예쁘게 들어오며, CL30 6000MHz 스펙으로 게이밍 프레임 확보에 탁월합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Ocypus",
+        "model": "Sigma L36 EX WH ARGB",
+        "timestamp": "03:21",
+        "t": 201,
+        "sentiment": "긍정",
+        "evaluation": "3.95인치 대형 IPS LCD 디스플레이와 아팔텍 펌프를 탑재했으며, 10만 원대 LCD 수랭쿨러 중 퀄리티와 마감이 독보적이라고 극찬했습니다.",
+        "price_mentioned": "10만 원대",
+        "value_comment": "10만원대 LCD 쿨러 중 최고의 퀄리티와 가성비",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "1stPlayer",
+        "model": "FC7 ARGB (정방향 2개 / 리버스 5개)",
+        "timestamp": "05:50",
+        "t": 350,
+        "sentiment": "중립",
+        "evaluation": "리안리 팬 대비 예산을 절약할 수 있는 가성비 팬이나, 전용 데이지체인 방식이 아니라 배선 정리가 매우 번거롭습니다.",
+        "price_mentioned": "",
+        "value_comment": "리안리 팬 대신 예산 절감을 위한 가성비 선택",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Lian Li",
+        "model": "O11 VISION-M Digital White",
+        "timestamp": "08:54",
+        "t": 534,
+        "sentiment": "긍정",
+        "evaluation": "비율과 심미성이 미쳤다고 할 정도로 훌륭하지만, 내부 공간이 빡빡하고 배선 관리가 까다로워 조립 난이도가 높습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "기타",
+        "brand": "Lian Li",
+        "model": "STRIMER WIRELESS 24핀 / 2x8 PIN WIDE",
+        "timestamp": "18:46",
+        "t": 1126,
+        "sentiment": "긍정",
+        "evaluation": "끝판왕 감성을 더해주는 화이트 슬리빙 무선 RGB 케이블로 빌드의 화려함을 극대화합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "지포스 RTX 5070 WHITE OC D7 12GB",
+        "timestamp": "19:31",
+        "t": 1171,
+        "sentiment": "긍정",
+        "evaluation": "깔끔한 올화이트 디자인의 RTX 5070 그래픽카드로 화이트 튜닝 PC에 잘 어울립니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "맥스엘리트",
+        "model": "STARS GEMINI 850W 80PLUS 브론즈 ATX3.1 화이트",
+        "timestamp": "23:28",
+        "t": 1408,
+        "sentiment": "중립",
+        "evaluation": "화이트 케이블이 적용된 가성비 파워이나, 풀 모듈러 방식이 아니어서 좁은 케이스에서의 선 정리 난이도를 높입니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비 파워",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "해당 매장은 하이엔드/감성 튜닝 PC 조립 비중이 매우 높으며, 이번 견적에서도 당사 유통 브랜드인 AMD 라이젠 7 7800X3D와 ASUS TUF B650M-PLUS WIFI 화이트 보드가 메인 플랫폼으로 채택되었습니다.",
+      "화이트 콘셉트 및 어항 케이스 조립이 활발하므로, ASUS 화이트 메인보드 라인업과 ASRock 화이트 메인보드 및 화이트 그래픽카드(MANLI Gallardo White 등)의 패키지 공급을 적극 제안할 수 있습니다.",
+      "케이블 선 정리에 많은 시간과 스트레스를 겪는 성향을 보이므로, 조립 편의성과 선정리가 용이한 풀모듈러 파워 및 CORSAIR, NZXT의 데이지체인/단일 케이블 시스템 쿨러 제품군 영업이 효과적일 것입니다."
+    ],
+    "trend_tags": [
+      "LianLi",
+      "VISION_M",
+      "7800X3D",
+      "RTX5070",
+      "어항케이스",
+      "화이트감성PC",
+      "LCD수랭쿨러",
+      "스트리머케이블"
+    ]
+  }
+}

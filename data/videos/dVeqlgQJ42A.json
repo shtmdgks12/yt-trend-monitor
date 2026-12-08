@@ -1,0 +1,146 @@
+{
+  "id": "dVeqlgQJ42A",
+  "title": "1년간 그래픽카드/램/SSD 가격을 채크해보고, 가격이 더 오를지 내릴지 한번 정리해봤어요!",
+  "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+  "channel_name": "신성조의 pc공방",
+  "published": "2026-12-07T12:51:00+00:00",
+  "analyzed_at": "2026-12-08T10:42:31+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 181750,
+  "analysis": {
+    "summary": "지난 1년간 그래픽카드, SSD, 메모리의 가상/미래 시점(2026~2027년) 가격 변동 추이와 국내외 전문 기관의 전망치를 바탕으로 향후 부품 가격 흐름을 분석한 영상입니다. 그래픽카드는 엔비디아 RTX 라인업의 전반적인 급등 속에서 RTX 5070 Ti나 라데온 RX 9070처럼 상대적으로 덜 오른 제품이 가성비 대안으로 꼽혔으며, 신제품 출시나 재고 누적에 따른 가격 인하 가능성은 낮다고 보았습니다. SSD는 낸드 공급 확대 및 완제품 PC/스마트폰 수요 부진으로 하락세가 예상되어 1TB 용량 위주의 구매를 권장했습니다. 메모리(DRAM)는 AI 수요 지속으로 당분간 고가 유지가 불가피하나 창신메모리 등 공급망 확대로 2027년 하반기 이후 완화될 것으로 전망하며 소비자 대응 전략을 제시했습니다.",
+    "video_type": "뉴스/루머",
+    "sponsored": false,
+    "key_points": [
+      "그래픽카드는 RTX 5080/5090 등 상위 라인업의 폭등세 대비 RTX 5070 Ti 및 라데온 RX 9070의 가격 상승률이 낮아 상대적 가성비 우수",
+      "SSD(NAND)는 공급 시설 가동 및 IT 완제품 판매 둔화로 가격 하락 가능성이 높아 대용량보다는 1TB 위주 구매 권장",
+      "메모리(DRAM)는 내년에도 타이트한 수급으로 고가 유지 전망이나, 중국 창신메모리 증설 효과가 나타나는 시점 이후 안정화 기대",
+      "엔비디아의 공급 조절 및 구형 칩셋 정책으로 인해 신제품 출시에 따른 기존 그래픽카드 가격 인하는 기대하기 어려움"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9070",
+        "timestamp": "06:29",
+        "t": 389,
+        "sentiment": "긍정",
+        "evaluation": "경쟁사 모델 대비 가격 상승폭이 20% 미만으로 가장 적게 올라 현시점에서 가장 현명하고 가성비 좋은 구매 선택지라고 평가했습니다.",
+        "price_mentioned": "92만~95만원 -> 111만원",
+        "value_comment": "지포스 계열 대비 가격 인상률이 매우 낮아 현시점 가성비가 가장 뛰어남",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9070 XT",
+        "timestamp": "06:45",
+        "t": 405,
+        "sentiment": "중립",
+        "evaluation": "가격이 약 50만원가량 상승했으나 엔비디아 동급 대비 상승률 자체는 상대적으로 양호한 편으로 분석했습니다.",
+        "price_mentioned": "95만원 -> 147만원",
+        "value_comment": "50% 이상 상승했으나 RTX 5070 Ti 가격 상승폭보다는 낮음",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5080",
+        "timestamp": "02:11",
+        "t": 131,
+        "sentiment": "부정",
+        "evaluation": "연초 대비 2배 이상 급등하여 가장 큰 폭으로 가격이 상승했으며, 중고 시장에서도 300만원대 초과 시 거래가 원활하지 않아 한계 가격에 도달했다고 보았습니다.",
+        "price_mentioned": "170만~177만원 -> 354만원",
+        "value_comment": "두 배 이상 급등하여 가성비가 극도로 악화됨",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5070 Ti",
+        "timestamp": "02:44",
+        "t": 164,
+        "sentiment": "긍정",
+        "evaluation": "가격이 상승했으나 RTX 5080과 성능 차이가 15% 내외이고 VRAM 용량(16GB)이 동일하여 하이엔드 라인업 중에서는 가장 합리적인 선택지로 꼽았습니다.",
+        "price_mentioned": "128만원 -> 220만원",
+        "value_comment": "RTX 5080 대비 가격 대비 성능 효율이 우수함",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5060 Ti 16GB",
+        "timestamp": "03:44",
+        "t": 224,
+        "sentiment": "부정",
+        "evaluation": "AI 수요 등으로 인해 가격이 거의 두 배 가까이 올라 게이밍 용도로는 16GB 모델의 구매를 비추천했습니다.",
+        "price_mentioned": "68만원 -> 122만원",
+        "value_comment": "8GB 모델 대비 가격 상승폭이 과도하여 게이밍용 가성비 부적합",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 3060 12GB",
+        "timestamp": "28:26",
+        "t": 1706,
+        "sentiment": "부정",
+        "evaluation": "출시된 지 수년이 지난 구형 제품임에도 단종 대신 재출시되며 50만원대 이상에 판매되고 있어 세대 교체에 따른 가격 하락을 기대하기 어렵다는 근거로 언급했습니다.",
+        "price_mentioned": "52만~55만원선",
+        "value_comment": "구형 모델임에도 가격 방어가 심해 가성비 메리트 부족",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "SK hynix",
+        "model": "Platinum P41 1TB",
+        "timestamp": "09:05",
+        "t": 545,
+        "sentiment": "중립",
+        "evaluation": "연초 급등 후 35~38만원 선을 유지하다 최근 10%가량 소폭 하향 안정세를 보이고 있으며 향후 추가 하락 가능성이 있다고 보았습니다.",
+        "price_mentioned": "35만~38만원",
+        "value_comment": "낸드 가격 하락 전망에 따라 고용량보다는 1TB 구성을 권장",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO 1TB",
+        "timestamp": "09:05",
+        "t": 545,
+        "sentiment": "중립",
+        "evaluation": "주요 플래그십 SSD 제품군 중 하나로 가격 급등 이후 최근 완만한 보합 및 하락 추세를 형성 중이라고 설명했습니다.",
+        "price_mentioned": "30만원대 중후반",
+        "value_comment": "향후 낸드 공급 증가로 점진적 하락세 예상",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Western Digital",
+        "model": "Black SN850X 1TB",
+        "timestamp": "09:05",
+        "t": 545,
+        "sentiment": "중립",
+        "evaluation": "3대 인기 SSD 라인업 중 하나로 언급되며 가격이 고점을 찍고 최근 소폭 조정 국면에 진입했다고 언급했습니다.",
+        "price_mentioned": "30만원대 중후반",
+        "value_comment": "현재 시점에서는 1TB 이상 고용량 추가 구매 시기 조율 권장",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "영상에서 AMD 라데온 그래픽카드(RX 9070 등)가 지포스 대비 인상폭이 적어 가성비 대안으로 강력 추천되고 있으므로, 당사 유통 라데온(PowerColor, ASRock) 제품의 가성비 견적 협업 콘텐츠나 기획전 노출을 적극 제안할 만함",
+      "채널 조회수가 높고 가성비 견적 추천 영향력이 큰 거래처이므로, 지포스 대비 가격 경쟁력이 있는 당사 유통 MANLI 지포스 라인업이나 ASRock 라데온 그래픽카드의 실시간 공급 단가 및 재고 안정성을 강조해 추천 견적 채택 유도 필요",
+      "SSD의 경우 고용량(2TB 이상) 구매를 보류하고 1TB 기본 세팅을 권장하는 추세이므로, 당사 유통 샌디스크/마이크론 1TB NVMe 주력 모델 중심의 단가 프로모션 및 번들 제안이 주효할 것임"
+    ],
+    "trend_tags": [
+      "부품가격전망",
+      "그래픽카드가격",
+      "라데온가성비",
+      "SSD가격하락",
+      "DRAM수급",
+      "소비자대응전략"
+    ]
+  }
+}

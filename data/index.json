@@ -1,5 +1,341 @@
 [
   {
+    "id": "x54UnviEWUc",
+    "title": "[까망이컴퓨터] 미니PC 활용방법",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-07T22:00:19+00:00",
+    "analyzed_at": "2026-12-08T10:48:40+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "까망이컴퓨터에서 미니 PC를 카페 등 외부에서 활용하는 상황을 유쾌하게 연출한 숏폼 영상입니다. 카페에서 큰 모니터와 함께 미니 PC 및 외장 그래픽카드를 꺼내어 배틀그라운드 게임을 하는 상황극을 보여줍니다. 휴대성이 높은 미니 PC의 특성을 과장된 상황극과 유머러스한 브이로그 형식으로 풀어냈습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "미니PC",
+      "게이밍PC",
+      "배틀그라운드",
+      "상황극",
+      "쇼츠"
+    ],
+    "products": []
+  },
+  {
+    "id": "dVeqlgQJ42A",
+    "title": "1년간 그래픽카드/램/SSD 가격을 채크해보고, 가격이 더 오를지 내릴지 한번 정리해봤어요!",
+    "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+    "channel_name": "신성조의 pc공방",
+    "published": "2026-12-07T12:51:00+00:00",
+    "analyzed_at": "2026-12-08T10:42:31+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "지난 1년간 그래픽카드, SSD, 메모리의 가상/미래 시점(2026~2027년) 가격 변동 추이와 국내외 전문 기관의 전망치를 바탕으로 향후 부품 가격 흐름을 분석한 영상입니다. 그래픽카드는 엔비디아 RTX 라인업의 전반적인 급등 속에서 RTX 5070 Ti나 라데온 RX 9070처럼 상대적으로 덜 오른 제품이 가성비 대안으로 꼽혔으며, 신제품 출시나 재고 누적에 따른 가격 인하 가능성은 낮다고 보았습니다. SSD는 낸드 공급 확대 및 완제품 PC/스마트폰 수요 부진으로 하락세가 예상되어 1TB 용량 위주의 구매를 권장했습니다. 메모리(DRAM)는 AI 수요 지속으로 당분간 고가 유지가 불가피하나 창신메모리 등 공급망 확대로 2027년 하반기 이후 완화될 것으로 전망하며 소비자 대응 전략을 제시했습니다.",
+    "video_type": "뉴스/루머",
+    "sponsored": false,
+    "tags": [
+      "부품가격전망",
+      "그래픽카드가격",
+      "라데온가성비",
+      "SSD가격하락",
+      "DRAM수급",
+      "소비자대응전략"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9070",
+        "sentiment": "긍정",
+        "price_mentioned": "92만~95만원 -> 111만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9070 XT",
+        "sentiment": "중립",
+        "price_mentioned": "95만원 -> 147만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5080",
+        "sentiment": "부정",
+        "price_mentioned": "170만~177만원 -> 354만원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5070 Ti",
+        "sentiment": "긍정",
+        "price_mentioned": "128만원 -> 220만원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5060 Ti 16GB",
+        "sentiment": "부정",
+        "price_mentioned": "68만원 -> 122만원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 3060 12GB",
+        "sentiment": "부정",
+        "price_mentioned": "52만~55만원선",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "SK hynix",
+        "model": "Platinum P41 1TB",
+        "sentiment": "중립",
+        "price_mentioned": "35만~38만원",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO 1TB",
+        "sentiment": "중립",
+        "price_mentioned": "30만원대 중후반",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Western Digital",
+        "model": "Black SN850X 1TB",
+        "sentiment": "중립",
+        "price_mentioned": "30만원대 중후반",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "kArLGINaBEo",
+    "title": "리안리 신상! Lian Li VISION M 화이트 감성 어항케이스 컴퓨터 깔끔하게 조립해드렸습니다. 7800X3D RTX5070",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-07T10:23:36+00:00",
+    "analyzed_at": "2026-12-08T10:39:28+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "리안리의 신형 어항 케이스인 O11 VISION-M 화이트 모델을 기반으로 라이젠 7 7800X3D와 RTX 5070 조합의 화이트 감성 PC를 조립하는 영상입니다. 고가의 리안리 팬 대신 가성비 좋은 퍼스트플레이어 팬을 조합하고, 옥시푸스 시그마 L36 EX LCD 수랭쿨러 및 리안리 스트리머 케이블을 추가해 450만 원 상당의 화려한 화이트 빌드를 완성했습니다. O11 VISION-M 케이스는 완성 시 뛰어난 비율과 심미성을 자랑하지만, 콤팩트한 듀얼챔버 구조와 많은 팬 배선으로 인해 조립 및 선 정리 난이도가 매우 높다고 평가했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "LianLi",
+      "VISION_M",
+      "7800X3D",
+      "RTX5070",
+      "어항케이스",
+      "화이트감성PC",
+      "LCD수랭쿨러",
+      "스트리머케이블"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B650M-PLUS WIFI 7 W",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SK hynix",
+        "model": "PC801 M.2 NVMe 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "30만 원대",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "TeamGroup",
+        "model": "T-Force DDR5-6000 CL30 Delta RGB 화이트 32GB (16Gx2)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Ocypus",
+        "model": "Sigma L36 EX WH ARGB",
+        "sentiment": "긍정",
+        "price_mentioned": "10만 원대",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "1stPlayer",
+        "model": "FC7 ARGB (정방향 2개 / 리버스 5개)",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Lian Li",
+        "model": "O11 VISION-M Digital White",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "기타",
+        "brand": "Lian Li",
+        "model": "STRIMER WIRELESS 24핀 / 2x8 PIN WIDE",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "지포스 RTX 5070 WHITE OC D7 12GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "맥스엘리트",
+        "model": "STARS GEMINI 850W 80PLUS 브론즈 ATX3.1 화이트",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "nzKcfdHghVk",
+    "title": "추천해준 부품보다 더좋은 의견있는분??",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-07T10:21:25+00:00",
+    "analyzed_at": "2026-12-08T10:38:32+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "시청자의 9800X3D 기반 조립 PC 견적 상담에서 메인보드와 케이스 두 가지 부품의 변경을 추천하는 영상입니다. 메인보드는 B850M 대신 가성비 좋은 B650M을 추천하거나, 향후 두꺼운 그래픽카드 업그레이드를 염두에 둔다면 약 5만 원을 더 투자해 ATX 규격인 ASUS TUF Gaming B850-PLUS WIFI로 올라갈 것을 제안합니다. 케이스는 기존 darkFlash DLX21 대신 그래픽카드 쿨링에 유리한 하단 팬 구조와 확장성을 갖춘 Antec FLUX 시리즈를 추천합니다. 영상 전반에서 무조건적인 신형 칩셋 선택보다는 실질적인 사용 환경과 추후 업그레이드 확장성에 맞춘 부품 선택을 강조합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "B650 vs B850",
+      "ATX 메인보드",
+      "그래픽카드 쿨링",
+      "하단흡기 케이스",
+      "9800X3D 견적",
+      "조립PC 견적"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850M-PLUS WIFI7 STCOM",
+        "sentiment": "중립",
+        "price_mentioned": "265,790원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "PRO B650M-A WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "177,570원",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850-PLUS WIFI STCOM",
+        "sentiment": "긍정",
+        "price_mentioned": "312,160원",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "darkFlash",
+        "model": "DLX21 MESH",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Antec",
+        "model": "FLUX MESH BTF",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "FiEfVb0xznc",
+    "title": "파워 브론즈, 실버, 골드가 뭐야",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-07T10:00:26+00:00",
+    "analyzed_at": "2026-12-08T10:33:13+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "컴퓨터 매장에서 파워서플라이의 80 PLUS 인증 등급(브론즈, 실버, 골드)에 따른 차이점을 설명하는 영상입니다. 교류 전기를 직류로 변환할 때 발생하는 전력 손실(로스)과 효율에 대해 알기 쉽게 풀어서 설명합니다. 브론즈 등급은 약 83~90%, 골드 등급은 약 85~95% 수준의 효율을 보이며 등급이 높을수록 전력 손실률이 적다는 점을 짚어줍니다.",
+    "video_type": "튜토리얼",
+    "sponsored": false,
+    "tags": [
+      "파워서플라이",
+      "80PLUS",
+      "파워등급",
+      "브론즈",
+      "골드",
+      "전력효율"
+    ],
+    "products": []
+  },
+  {
+    "id": "-cRTJdJnzt0",
+    "title": "컴팩트한 어항 케이스 화이트 감성 조립의 정석",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-07T03:04:25+00:00",
+    "analyzed_at": "2026-12-08T10:29:34+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "컴팩트한 다크플래쉬 화이트 어항 케이스를 활용해 감성적인 화이트 PC를 조립하는 영상입니다. 완전 정사각형 형태보다는 약간 직사각형 느낌으로 길이감이 있는 컴팩트 디자인을 선택해 빌드를 진행했습니다. 조립 완성 후 RGB 튜닝과 화이트 부품들이 어우러진 깔끔한 비주얼에 만족감을 나타냅니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "어항케이스",
+      "화이트감성",
+      "컴팩트PC",
+      "PC조립",
+      "darkFlash"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "darkFlash",
+        "model": "화이트 어항 케이스",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "vwWxFaQhnSY",
     "title": "컴팩트한 어항 케이스 화이트 감성 조립의 정석",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",

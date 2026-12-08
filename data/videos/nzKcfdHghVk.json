@@ -1,0 +1,98 @@
+{
+  "id": "nzKcfdHghVk",
+  "title": "추천해준 부품보다 더좋은 의견있는분??",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-07T10:21:25+00:00",
+  "analyzed_at": "2026-12-08T10:38:32+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 7675,
+  "analysis": {
+    "summary": "시청자의 9800X3D 기반 조립 PC 견적 상담에서 메인보드와 케이스 두 가지 부품의 변경을 추천하는 영상입니다. 메인보드는 B850M 대신 가성비 좋은 B650M을 추천하거나, 향후 두꺼운 그래픽카드 업그레이드를 염두에 둔다면 약 5만 원을 더 투자해 ATX 규격인 ASUS TUF Gaming B850-PLUS WIFI로 올라갈 것을 제안합니다. 케이스는 기존 darkFlash DLX21 대신 그래픽카드 쿨링에 유리한 하단 팬 구조와 확장성을 갖춘 Antec FLUX 시리즈를 추천합니다. 영상 전반에서 무조건적인 신형 칩셋 선택보다는 실질적인 사용 환경과 추후 업그레이드 확장성에 맞춘 부품 선택을 강조합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "B850 메인보드로 간다고 해서 실질적인 성능 차이를 체감할 수 있는 것은 아님",
+      "M-ATX 보드를 유지할 경우 MSI PRO B650M-A WIFI 등 가성비 제품이 약 9만 원가량 저렴함",
+      "추후 고성능 두꺼운 그래픽카드 업그레이드를 고려한다면 M-ATX보다는 ATX 규격(ASUS TUF Gaming B850-PLUS WIFI)으로 5만 원 투자 추천",
+      "케이스는 하단 팬으로 그래픽카드 쿨링이 유리하고 확장성이 뛰어난 Antec FLUX 시리즈 추천"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850M-PLUS WIFI7 STCOM",
+        "timestamp": "00:09",
+        "t": 9,
+        "sentiment": "중립",
+        "evaluation": "견적에 포함된 B850 M-ATX 보드이나, 단순히 B850 칩셋이라고 해서 체감 성능 차이가 나지 않으므로 애매한 포지션으로 평가됨.",
+        "price_mentioned": "265,790원",
+        "value_comment": "B650 M-ATX 보드와 비교 시 약 9만 원 차이가 남",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "PRO B650M-A WIFI",
+        "timestamp": "00:09",
+        "t": 9,
+        "sentiment": "긍정",
+        "evaluation": "M-ATX 보드를 선택할 것이라면 B850M 대신 가성비가 뛰어난 이 제품을 추천함.",
+        "price_mentioned": "177,570원",
+        "value_comment": "B850M 대비 9만 원 가까이 저렴하여 합리적임",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850-PLUS WIFI STCOM",
+        "timestamp": "00:27",
+        "t": 27,
+        "sentiment": "긍정",
+        "evaluation": "추후 두꺼운 고성능 그래픽카드 업그레이드를 염두에 둔다면 M-ATX보다는 ATX 규격인 이 제품으로 5만 원 더 투자해 넘어가는 것을 추천함.",
+        "price_mentioned": "312,160원",
+        "value_comment": "B850M 대비 약 5만 원 추가 투자로 확장성 및 공간 확보 가능",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "darkFlash",
+        "model": "DLX21 MESH",
+        "timestamp": "00:34",
+        "t": 34,
+        "sentiment": "중립",
+        "evaluation": "기존에 많이 쓰이고 나쁘지 않은 케이스이나, 최신 고성능 그래픽카드 대비 확장성과 쿨링에서는 아쉬움이 있음.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Antec",
+        "model": "FLUX MESH BTF",
+        "timestamp": "00:36",
+        "t": 36,
+        "sentiment": "긍정",
+        "evaluation": "하단 흡기 팬이 기본 장착되어 그래픽카드 쿨링에 매우 유리하며 확장성이 뛰어난 케이스로 변경 추천됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "해당 거래처는 100~200만 원대 및 9800X3D 기반 견적에서 칩셋 세대 차이보다 실질적인 가성비와 폼팩터(ATX vs M-ATX) 확장성을 중시함",
+      "B850 칩셋 중에서는 애매한 가격대의 B850M보다는 풀사이즈 ASUS TUF Gaming B850-PLUS 모델에 대한 추천 선호도가 높으므로 해당 ATX 라인업 공급 및 프로모션 제안이 효과적임",
+      "ASUS의 B650 메인스트림 라인업(TUF Gaming B650M 등)의 가성비 가격 정책을 제시하여 MSI B650M-A 대비 경쟁력을 확보하는 영업 접근 필요"
+    ],
+    "trend_tags": [
+      "B650 vs B850",
+      "ATX 메인보드",
+      "그래픽카드 쿨링",
+      "하단흡기 케이스",
+      "9800X3D 견적",
+      "조립PC 견적"
+    ]
+  }
+}
