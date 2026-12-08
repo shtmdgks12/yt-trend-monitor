@@ -1,0 +1,47 @@
+{
+  "id": "zraeZFFNiwA",
+  "title": "[까망이컴퓨터] 요즘 뜬다던 미니PC",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-08T11:00:29+00:00",
+  "analyzed_at": "2026-12-09T04:15:25+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 4568,
+  "analysis": {
+    "summary": "영상에서는 요즘 주목받고 있는 Minisforum의 고성능 미니PC인 ELITEMINI UM890 Pro 제품을 언박싱하며 소개합니다. 한 손에 잡히는 매우 작은 크기로 가방에 휴대하거나 여행, 캠핑 등 야외에서 활용하기 좋다는 점을 강조합니다. 또한 기본 구성품으로 제공되는 어댑터, 케이블, 모니터 후면에 장착 가능한 VESA 마운트 브라켓 등을 상세히 확인합니다.",
+    "video_type": "언박싱",
+    "sponsored": false,
+    "key_points": [
+      "Minisforum ELITEMINI UM890 Pro 미니PC 언박싱",
+      "콤팩트한 휴대성으로 여행 및 캠핑용, 거실용 등으로 활용 가능",
+      "VESA 마운트 브라켓 지원으로 모니터 후면 장착 가능"
+    ],
+    "products": [
+      {
+        "category": "완제품PC",
+        "brand": "Minisforum",
+        "model": "ELITEMINI UM890 Pro",
+        "timestamp": "00:06",
+        "t": 6,
+        "sentiment": "긍정",
+        "evaluation": "가방에 들어갈 정도로 매우 작은 크기로 휴대가 간편하며, 거실 인테리어용이나 여행·캠핑용 컴퓨터로 활용하기 좋습니다.",
+        "price_mentioned": "₩1,743,982",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "채널에서 고성능 콤팩트 미니PC에 대한 높은 관심도를 보이고 있으므로, AMD 기반 소형 폼팩터 시스템이나 ASUS NUC/미니PC 라인업 제품 제안을 고려해볼 수 있습니다.",
+      "미니PC 및 휴대용 셋업과 함께 사용할 수 있는 고용량/초소형 외장 SSD(SanDisk, Kingston) 또는 모니터 후면 결합용 VESA 호환 주변기기 번들 프로모션을 제안할 수 있습니다."
+    ],
+    "trend_tags": [
+      "미니PC",
+      "Minisforum",
+      "UM890 Pro",
+      "휴대용PC",
+      "소형PC"
+    ]
+  }
+}

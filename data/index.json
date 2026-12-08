@@ -1,5 +1,35 @@
 [
   {
+    "id": "zraeZFFNiwA",
+    "title": "[까망이컴퓨터] 요즘 뜬다던 미니PC",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-08T11:00:29+00:00",
+    "analyzed_at": "2026-12-09T04:15:25+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "영상에서는 요즘 주목받고 있는 Minisforum의 고성능 미니PC인 ELITEMINI UM890 Pro 제품을 언박싱하며 소개합니다. 한 손에 잡히는 매우 작은 크기로 가방에 휴대하거나 여행, 캠핑 등 야외에서 활용하기 좋다는 점을 강조합니다. 또한 기본 구성품으로 제공되는 어댑터, 케이블, 모니터 후면에 장착 가능한 VESA 마운트 브라켓 등을 상세히 확인합니다.",
+    "video_type": "언박싱",
+    "sponsored": false,
+    "tags": [
+      "미니PC",
+      "Minisforum",
+      "UM890 Pro",
+      "휴대용PC",
+      "소형PC"
+    ],
+    "products": [
+      {
+        "category": "완제품PC",
+        "brand": "Minisforum",
+        "model": "ELITEMINI UM890 Pro",
+        "sentiment": "긍정",
+        "price_mentioned": "₩1,743,982",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "tp32qIEHMOY",
     "title": "업그레이드 뭐부터 해야되나요? CPU VS 그래픽카드 // 고고싱 라이브 QNA",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
@@ -73,6 +103,44 @@
         "brand": "NVIDIA",
         "model": "GeForce RTX 5060",
         "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "6GiH4DroZTg",
+    "title": "Ctrl + C , Ctrl + V = RTX 5090 ??",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-08T08:19:19+00:00",
+    "analyzed_at": "2026-12-09T04:14:09+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "영상은 과거 라이브 방송 중 차세대 그래픽카드인 RTX 5090과 관련해 농담 삼아 나눈 '복사' 시나리오를 쇼츠 형태로 편집한 내용입니다. 출연자는 대출을 받아 RTX 5090을 정가나 초기에 다량 구매한 뒤 가격 폭등 시점에 일부를 되팔아 원금을 갚고 무료로 제품을 챙기는 상상을 유쾌하게 풉니다. 그래픽카드 시장의 가격 변동성과 품귀 현상에 대한 게이머들의 씁쓸한 현실을 풍자적으로 다루고 있습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "RTX5090",
+      "그래픽카드",
+      "고고싱컴퓨터",
+      "쇼츠",
+      "가격폭등풍자"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5090",
+        "sentiment": "중립",
+        "price_mentioned": "장당 700에 판매 가능(가정)",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5070",
+        "sentiment": "중립",
         "price_mentioned": "",
         "is_our_brand": false
       }
