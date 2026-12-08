@@ -1,0 +1,123 @@
+{
+  "id": "tp32qIEHMOY",
+  "title": "업그레이드 뭐부터 해야되나요? CPU VS 그래픽카드 // 고고싱 라이브 QNA",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-08T08:30:12+00:00",
+  "analyzed_at": "2026-12-08T22:31:43+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 37596,
+  "analysis": {
+    "summary": "블루스크린 원인 진단의 복잡성과 출장 수리 시 주의점을 짚고, 일반 사용자에게는 CPU보다 그래픽카드 교체 업그레이드가 훨씬 수월하다고 조언합니다. 라이젠 5600 사용자의 업그레이드 고민에 대해 단품 5800X3D 가격(약 63만 원) 대비 7500F+B650+DDR5 세트(약 73만 원)로 AM5 플랫폼으로 넘어가는 것이 장기적으로 훨씬 이득이라고 분석합니다. 또한 라이젠 5600에는 RTX 5060을 조합하는 것을 기본 추천하며, 7800X3D에서 9800X3D로의 변경은 특정 게임(스타2 등) 외 일반 AAA급 게임에서는 체감 차이가 적다고 설명합니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "key_points": [
+      "블루스크린은 단순 윈도우 문제가 아닌 메모리, CPU, 메인보드 등 다양한 하드웨어 원인이 있어 섣부른 진단 주의 필요",
+      "일반 사용자 기준 업그레이드 난이도와 공임비를 고려할 때 CPU 교체보다는 그래픽카드 교체를 권장",
+      "라이젠 5600에서 5800X3D(약 63만 원) 단품 업그레이드보다 10만 원 더 들여 7500F 기반 AM5 플랫폼(약 73만 원) 전환 강력 추천",
+      "라이젠 5600 기반 스타크래프트/롤 유저용 그래픽카드로는 RTX 5060 조합 추천",
+      "7800X3D 대비 9800X3D는 종합 평균 약 5.1% 향상 수준이며, 스타크래프트2 등 CPU 의존도가 높은 특정 게임(24.3% 상승) 외 AAA급 게임 체감은 미미"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 5800X3D",
+        "timestamp": "02:35",
+        "t": 155,
+        "sentiment": "부정",
+        "evaluation": "현재 단품 가격이 63만 원 수준까지 올라 기존 AM4 시스템 유지용으로 단독 구매하기에는 가격 메리트가 떨어집니다.",
+        "price_mentioned": "631,100원",
+        "value_comment": "단품 가격이 너무 비싸 10만 원만 보태면 AM5 세트로 갈 수 있어 비추천",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "03:01",
+        "t": 181,
+        "sentiment": "긍정",
+        "evaluation": "B650 보드 및 DDR5 16GB와 함께 구성해 AM5 플랫폼으로 진입하기 가장 좋은 가성비 선택지로 추천됩니다.",
+        "price_mentioned": "192,790원",
+        "value_comment": "메인보드/RAM 포함 73만 원대로 최신 규격 진입 가능",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "PRO B650M-A",
+        "timestamp": "03:05",
+        "t": 185,
+        "sentiment": "긍정",
+        "evaluation": "7500F와 함께 가성비 AM5 구성용 메인보드로 견적 화면에 제시되었습니다.",
+        "price_mentioned": "156,120원",
+        "value_comment": "7500F 시스템용 기본 메인보드로 활용",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "KLEVV",
+        "model": "DDR5-5600 CL46 파인인포 (16GB)",
+        "timestamp": "03:03",
+        "t": 183,
+        "sentiment": "중립",
+        "evaluation": "AM5 견적 구성 시 기본 16GB 메모리로 견적 화면에 포함되었습니다.",
+        "price_mentioned": "50,700원",
+        "value_comment": "AM5 플랫폼 전환 견적에 포함",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "05:28",
+        "t": 328,
+        "sentiment": "중립",
+        "evaluation": "7800X3D 대비 종합 5.1% 성능 향상이며, 스타2 같은 CPU 집중 게임에서는 큰 차이가 나지만 AAA 게임에서는 업그레이드 체감이 크지 않습니다.",
+        "price_mentioned": "약 40만원(특가 언급)",
+        "value_comment": "7800X3D 보유자라면 일반적인 게임 환경에서 굳이 넘어갈 필요는 없음",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "05:28",
+        "t": 328,
+        "sentiment": "긍정",
+        "evaluation": "여전히 현역으로 훌륭한 게임 성능을 보여주며 9800X3D로 굳이 무리해서 바꿀 필요가 없다고 평가됩니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5060",
+        "timestamp": "04:22",
+        "t": 262,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 5600 기반 시스템에서 스타/롤 등 캐주얼 게임 및 기본 게이밍 용도로 가장 무난한 추천 모델로 언급되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "가장 기본으로 무난하게 선택하기 좋음",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "고고싱컴퓨터는 100~200만원대 견적을 주력으로 다루며, AM4(5800X3D) 대신 AM5(7500F) 전환을 적극 유도하고 있으므로 라이젠 7500F와 보급형 B650 메인보드(ASRock/ASUS 등 대원 유통 라인업) 묶음 프로모션 제안이 효과적입니다.",
+      "구형 시스템 업그레이드 문의 고객에게 AM5 전환 논리를 적극 활용하고 있으므로, 합리적 가격대의 대원 취급 DDR5 메모리 및 메인보드 패키지 공급을 제안하기 적합합니다.",
+      "9800X3D 출시에 따른 7800X3D와의 비교 수요 및 게임별 성능 차이를 고객 상담에 활용 중이므로, AMD 신규 프로세서 입고 일정 및 프로모션 정보를 신속히 공유하여 하이엔드 견적 상담을 지원할 필요가 있습니다."
+    ],
+    "trend_tags": [
+      "AM5업그레이드",
+      "라이젠7500F",
+      "9800X3D",
+      "5800X3D단종수순",
+      "RTX5060",
+      "블루스크린원인"
+    ]
+  }
+}

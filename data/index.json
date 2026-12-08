@@ -1,5 +1,84 @@
 [
   {
+    "id": "tp32qIEHMOY",
+    "title": "업그레이드 뭐부터 해야되나요? CPU VS 그래픽카드 // 고고싱 라이브 QNA",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-08T08:30:12+00:00",
+    "analyzed_at": "2026-12-08T22:31:43+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "블루스크린 원인 진단의 복잡성과 출장 수리 시 주의점을 짚고, 일반 사용자에게는 CPU보다 그래픽카드 교체 업그레이드가 훨씬 수월하다고 조언합니다. 라이젠 5600 사용자의 업그레이드 고민에 대해 단품 5800X3D 가격(약 63만 원) 대비 7500F+B650+DDR5 세트(약 73만 원)로 AM5 플랫폼으로 넘어가는 것이 장기적으로 훨씬 이득이라고 분석합니다. 또한 라이젠 5600에는 RTX 5060을 조합하는 것을 기본 추천하며, 7800X3D에서 9800X3D로의 변경은 특정 게임(스타2 등) 외 일반 AAA급 게임에서는 체감 차이가 적다고 설명합니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "AM5업그레이드",
+      "라이젠7500F",
+      "9800X3D",
+      "5800X3D단종수순",
+      "RTX5060",
+      "블루스크린원인"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 5800X3D",
+        "sentiment": "부정",
+        "price_mentioned": "631,100원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "긍정",
+        "price_mentioned": "192,790원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "PRO B650M-A",
+        "sentiment": "긍정",
+        "price_mentioned": "156,120원",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "KLEVV",
+        "model": "DDR5-5600 CL46 파인인포 (16GB)",
+        "sentiment": "중립",
+        "price_mentioned": "50,700원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "중립",
+        "price_mentioned": "약 40만원(특가 언급)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5060",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "x54UnviEWUc",
     "title": "[까망이컴퓨터] 미니PC 활용방법",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",

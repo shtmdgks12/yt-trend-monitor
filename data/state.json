@@ -75,6 +75,7 @@
     },
     "UCNCZoEdHHuF76DZ78IBJvlQ": {
       "seen": [
+        "3bb9bQRk93Q",
         "dVeqlgQJ42A",
         "1QY_Ntogbqw",
         "8Gce5RhJnUc",
@@ -114,6 +115,8 @@
     },
     "UCeLQZSYRW-WKaHOJwjVXYhA": {
       "seen": [
+        "tp32qIEHMOY",
+        "6GiH4DroZTg",
         "nzKcfdHghVk",
         "R1AyXsoapOA",
         "v3WKrblll1E",
@@ -284,6 +287,7 @@
     },
     "UCIWkZS_bVdG3YvSsnXhup2g": {
       "seen": [
+        "zraeZFFNiwA",
         "x54UnviEWUc",
         "FiEfVb0xznc",
         "-cRTJdJnzt0",
@@ -341,5 +345,39 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": []
+  "queue": [
+    {
+      "id": "3bb9bQRk93Q",
+      "title": "12월 8일  생각보다 제 말듣고 오르기전에 사신분이 많았네요?",
+      "published": "2026-12-08T12:31:24+00:00",
+      "channel_title": "신성조",
+      "description": "질문하실때  사용용도,예산등을 말해주세요 \n어지간하면 답해드리니 도배금지  후원링크 ( https://toon.at/donate/qorwhdghk118 )\nhttp://cafe.daum.net/sinsungzo  - 견적문의 카페 (다음)\n(아 그나저나 꼭 답변듣고싶으면 2천원 유료 질문하시면 놓치지않습니다 ㅋㅋㅋㅋ)",
+      "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+      "channel_name": "신성조의 pc공방",
+      "attempts": 1,
+      "last_error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The YouTube video cannot be processed: no supported video format is available for it.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+    },
+    {
+      "id": "6GiH4DroZTg",
+      "title": "Ctrl + C , Ctrl + V = RTX 5090 ??",
+      "published": "2026-12-08T08:19:19+00:00",
+      "channel_title": "고고싱컴퓨터",
+      "description": "--------------------------------------------------------------------------------------------\n\n\n\n\n--------------------------------------------------------------------------------------------\n견적 상담 문의 :: \n카카오톡 친구 추가하기 → ID 로 검색 →  \"gocom\" 검색 후 채팅\n혹은  http://pf.kakao.com/_xjQuLxj/chat\n\n컴퓨터 조립 20년차 저의 노하우가 살아있는 공간 \n고고싱 구독 하신 순간 컴퓨터 걱정이 사라집니다. \n조립 컴퓨터의 안좋은 인식과 수리가 힘들다고 생각했던 부정적인 인식을 바꾸기위한 곳입니다.\n\n오전 10시 ~ 오후 7시 까지 답변 드립니다\n(상황에 따라 유동적으로 운영하고 있습니다)\n\n***틱톡 및 인스타그램 DM 을 통한 상담 및 금전적인 요구는 하지 않고 있습니다!!\n사칭에 주의하세요***\n(틱톡은 계정 없음 // 인스타는 계정은 있지만 관리 안하는중)\n\n\n고고싱 찾아오는길 : https://naver.me/xtWJDHeE\n\n좀 더 많은 이야기는 블로그 : https://blog.naver.com/b200700\n\n👀 영상 보시다가 재밌던 부분 👀\n👇 댓글 제보 해주시면 참고하겠습니다 👇",
+      "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+      "channel_name": "고고싱컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    },
+    {
+      "id": "zraeZFFNiwA",
+      "title": "[까망이컴퓨터] 요즘 뜬다던 미니PC",
+      "published": "2026-12-08T11:00:29+00:00",
+      "channel_title": "까망이컴퓨터",
+      "description": "#까망이컴퓨터 #컴퓨터조립 #미니컴퓨터 #미니pc #minisforum #minipc",
+      "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+      "channel_name": "까망이컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    }
+  ]
 }
