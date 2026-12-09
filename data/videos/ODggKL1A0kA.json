@@ -1,0 +1,148 @@
+{
+  "id": "ODggKL1A0kA",
+  "title": "작음! CH160 PLUS 공랭셋팅 영상편집 컴퓨터 깔끔하게 조립해드렸습니다. 인텔 250K",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-09T10:00:01+00:00",
+  "analyzed_at": "2026-12-10T05:58:22+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 144246,
+  "analysis": {
+    "summary": "DeepCool CH160 PLUS 미니 케이스에 인텔 코어 울트라 5 250K Plus와 이엠텍 RTX 5060, 32GB 램을 탑재한 영상 편집(캡컷 등)용 PC 조립 영상입니다. 콤팩트한 케이스 내부 공간과 비모듈러 파워로 인해 선 정리 및 팬 간섭 등 조립 난이도가 매우 높았으나 깔끔하게 완성했습니다. 쿨러 팬을 Thermalright 링팬으로 튜닝해 특유의 화이트 링팬 감성을 구현했으며, 풀로드 쿨링 테스트 결과도 안정적으로 나타났습니다. 총 견적은 283만 원대에 출고되었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "인텔 코어 울트라 5 250K Plus와 RTX 5060 기반의 283만 원대 캡컷 영상 편집용 미니 PC 구성",
+      "DeepCool CH160 PLUS 케이스 특성상 조립 공간이 협소하여 비모듈러 파워 사용 시 선 정리에 상당한 난이도 발생",
+      "ASUS B860M AYW GAMING WIFI 보드를 가성비 좋은 엔트리~중급형 메인보드로 소개",
+      "Thermalright TL-S12W 링팬을 활용해 쿨러 및 케이스 팬을 통일하여 화이트 링팬 감성 연출 및 발열 해소 확인"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "코어 울트라 5 250K Plus",
+        "timestamp": "01:46",
+        "t": 106,
+        "sentiment": "긍정",
+        "evaluation": "캡컷 템플릿 작업 및 영상 편집용으로 적합하며, 이전 세대 대비 온도와 최대 온도가 많이 개선되어 공랭으로도 발열 해소가 잘 됩니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "B860M AYW GAMING WIFI",
+        "timestamp": "01:18",
+        "t": 78,
+        "sentiment": "긍정",
+        "evaluation": "인텔 15세대에 새롭게 추가된 AYW 라인업으로 Wi-Fi와 블루투스를 기본 지원하는 17만~18만 원대 가성비 메인보드로 평가했습니다.",
+        "price_mentioned": "17만원대",
+        "value_comment": "17만~18만 원대 형성으로 가성비가 뛰어남",
+        "is_our_brand": true
+      },
+      {
+        "category": "메모리",
+        "brand": "ADATA",
+        "model": "DDR5-5600 CL46-45-45 32GB (16GBx2)",
+        "timestamp": "03:02",
+        "t": 182,
+        "sentiment": "중립",
+        "evaluation": "기본 32GB 듀얼 채널 구성으로 장착되었으며, 최근 DDR5 기본 램 가격이 보합세를 유지하고 있다고 언급했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "SK hynix",
+        "model": "Platinum P41 M.2 NVMe 1TB",
+        "timestamp": "03:41",
+        "t": 221,
+        "sentiment": "긍정",
+        "evaluation": "영상 편집 및 메인 스토리지용으로 1TB 용량의 고성능 NVMe SSD를 탑재했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "3RSYS",
+        "model": "Socoool RC1900 ARGB",
+        "timestamp": "04:26",
+        "t": 266,
+        "sentiment": "긍정",
+        "evaluation": "듀얼 타워 공랭 쿨러로 성능이 뛰어나며, 고객 요청에 따라 외부 팬 1개를 서멀라이트 링팬으로 교체해 빌드했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Thermalright",
+        "model": "TL-S12W",
+        "timestamp": "04:36",
+        "t": 276,
+        "sentiment": "긍정",
+        "evaluation": "테두리 링만 깔끔하게 점등되는 감성 링팬으로, CPU 쿨러 전면 및 케이스 팬으로 통일해 미려한 비주얼을 제공합니다.",
+        "price_mentioned": "개당 9천원짜리",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "DeepCool",
+        "model": "CH160 PLUS",
+        "timestamp": "09:15",
+        "t": 555,
+        "sentiment": "중립",
+        "evaluation": "손잡이가 달린 미니 케이스로 외관과 감성은 뛰어나지만, 내부 공간이 협소하여 선 정리와 부품 배치 난이도가 매우 높다고 토로했습니다.",
+        "price_mentioned": "7만원대",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "MaxElite",
+        "model": "STARS GEMINI 750W 80PLUS 브론즈 ATX 3.1",
+        "timestamp": "12:44",
+        "t": 764,
+        "sentiment": "중립",
+        "evaluation": "750W 브론즈 파워로 가성비는 좋으나, CH160 PLUS 같은 미니 케이스에서는 비모듈러 케이블 때문에 선 정리가 매우 힘들다며 풀모듈러나 SFX 파워를 권장했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "이엠텍",
+        "model": "RTX 5060 MIRACLE WHITE D7 8GB",
+        "timestamp": "20:33",
+        "t": 1233,
+        "sentiment": "긍정",
+        "evaluation": "화이트 콘셉트에 잘 어울리는 가성비 그래픽카드로, 영상 편집 작업용으로 충분한 성능을 발휘합니다.",
+        "price_mentioned": "77만원",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "ASUS B860M AYW GAMING WIFI 보드를 가성비 모델로 적극 활용 중이므로, 해당 메인보드 및 ASUS 인텔 B860/Z890 라인업에 대한 안정적인 공급 단가 제안과 재고 확보 지원이 유효합니다.",
+      "미니 ITX/SFF 빌드 시 비모듈러 파워로 인한 선 정리 고충을 크게 토로하였으므로, 당사 유통 브랜드인 CORSAIR의 SFX 시리즈(SF750/SF850) 또는 풀모듈러 파워서플라이를 대체 솔루션으로 제안하기 적합합니다.",
+      "화이트 콘셉트 및 미니멀 감성 빌드에 관심이 많으므로 NZXT의 화이트 케이스/팬 제품군이나 CORSAIR 화이트 컴포넌트 프로모션을 함께 연계 제안할 수 있습니다."
+    ],
+    "trend_tags": [
+      "CH160PLUS",
+      "미니PC",
+      "인텔250K",
+      "ASUS_B860M",
+      "RTX5060",
+      "화이트감성",
+      "영상편집컴퓨터",
+      "SFF조립"
+    ]
+  }
+}

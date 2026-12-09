@@ -1,5 +1,180 @@
 [
   {
+    "id": "ODggKL1A0kA",
+    "title": "작음! CH160 PLUS 공랭셋팅 영상편집 컴퓨터 깔끔하게 조립해드렸습니다. 인텔 250K",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-09T10:00:01+00:00",
+    "analyzed_at": "2026-12-10T05:58:22+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "DeepCool CH160 PLUS 미니 케이스에 인텔 코어 울트라 5 250K Plus와 이엠텍 RTX 5060, 32GB 램을 탑재한 영상 편집(캡컷 등)용 PC 조립 영상입니다. 콤팩트한 케이스 내부 공간과 비모듈러 파워로 인해 선 정리 및 팬 간섭 등 조립 난이도가 매우 높았으나 깔끔하게 완성했습니다. 쿨러 팬을 Thermalright 링팬으로 튜닝해 특유의 화이트 링팬 감성을 구현했으며, 풀로드 쿨링 테스트 결과도 안정적으로 나타났습니다. 총 견적은 283만 원대에 출고되었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "CH160PLUS",
+      "미니PC",
+      "인텔250K",
+      "ASUS_B860M",
+      "RTX5060",
+      "화이트감성",
+      "영상편집컴퓨터",
+      "SFF조립"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "코어 울트라 5 250K Plus",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "B860M AYW GAMING WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "17만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "메모리",
+        "brand": "ADATA",
+        "model": "DDR5-5600 CL46-45-45 32GB (16GBx2)",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "SK hynix",
+        "model": "Platinum P41 M.2 NVMe 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "3RSYS",
+        "model": "Socoool RC1900 ARGB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Thermalright",
+        "model": "TL-S12W",
+        "sentiment": "긍정",
+        "price_mentioned": "개당 9천원짜리",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "DeepCool",
+        "model": "CH160 PLUS",
+        "sentiment": "중립",
+        "price_mentioned": "7만원대",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "MaxElite",
+        "model": "STARS GEMINI 750W 80PLUS 브론즈 ATX 3.1",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "이엠텍",
+        "model": "RTX 5060 MIRACLE WHITE D7 8GB",
+        "sentiment": "긍정",
+        "price_mentioned": "77만원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "RH4B5QPVYCQ",
+    "title": "X3D CPU 메모리클럭 상관관계",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-09T09:35:42+00:00",
+    "analyzed_at": "2026-12-10T05:56:48+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "AMD 라이젠 X3D 프로세서 사용 시 메모리 오버클럭 및 고클럭 램 사용에 따른 성능 차이를 분석한 영상입니다. 벤치마크 결과 DDR5 4800MHz CL40 대비 6000MHz CL26 세팅 시 평균 게임 성능 향상은 약 3% 수준에 불과했습니다. 따라서 X3D CPU 사용자라면 복잡한 램 오버클럭이나 비싼 튜닝 램보다는 안정성과 가격 효율성을 우선시하는 것을 권장하고 있습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "tags": [
+      "AMD",
+      "X3D",
+      "DDR5",
+      "램오버클럭",
+      "게이밍PC",
+      "메모리벤치마크"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen X3D 시리즈",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
+    "id": "5mluUEYUGFI",
+    "title": "존스보(JONSBO)의 디지트(DIGITAL) 2열 수랭 컴팩트 PC / PC 포장 방법",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-09T08:25:18+00:00",
+    "analyzed_at": "2026-12-10T05:54:07+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "기존 대형 수랭 시스템에서 컴팩트한 케이스로 변경을 원하는 고객의 의뢰로 존스보 D34 DIGITAL BTF 케이스 기반 빌드를 진행합니다. 케이스 디자인과 전면부 디스플레이 정보 표기, 통풍 구조 및 BTF 규격 지원에 대해 호평합니다. 시스템 팬과 수랭 쿨러 팬의 블레이드 및 프레임 디자인 통일감을 위해 꼼꼼하게 팬을 선정하고 조립을 완성합니다. 마지막에는 완성된 수랭 PC의 완충재를 정밀하게 커팅하여 내부를 보호하는 꼼꼼한 포장 방식을 소개합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "JONSBO",
+      "D34DIGITAL",
+      "BTF케이스",
+      "2열수랭",
+      "컴팩트PC",
+      "PC포장노하우"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "JONSBO",
+        "model": "D34 DIGITAL BTF",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "JONSBO",
+        "model": "TG-240",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "아이구주",
+        "model": "GX120",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "zraeZFFNiwA",
     "title": "[까망이컴퓨터] 요즘 뜬다던 미니PC",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",

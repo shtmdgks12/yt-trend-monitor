@@ -1,0 +1,74 @@
+{
+  "id": "5mluUEYUGFI",
+  "title": "존스보(JONSBO)의 디지트(DIGITAL) 2열 수랭 컴팩트 PC / PC 포장 방법",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-09T08:25:18+00:00",
+  "analyzed_at": "2026-12-10T05:54:07+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 44628,
+  "analysis": {
+    "summary": "기존 대형 수랭 시스템에서 컴팩트한 케이스로 변경을 원하는 고객의 의뢰로 존스보 D34 DIGITAL BTF 케이스 기반 빌드를 진행합니다. 케이스 디자인과 전면부 디스플레이 정보 표기, 통풍 구조 및 BTF 규격 지원에 대해 호평합니다. 시스템 팬과 수랭 쿨러 팬의 블레이드 및 프레임 디자인 통일감을 위해 꼼꼼하게 팬을 선정하고 조립을 완성합니다. 마지막에는 완성된 수랭 PC의 완충재를 정밀하게 커팅하여 내부를 보호하는 꼼꼼한 포장 방식을 소개합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "JONSBO D34 DIGITAL BTF 케이스를 활용한 컴팩트 M-ATX 수랭 PC 조립",
+      "케이스 전면부 디지털 디스플레이를 통한 시간, CPU/GPU 온도, 점유율, 클럭 실시간 모니터링",
+      "케이스 팬과 쿨러 팬 디자인 매칭(원형 프레임, 팬 블레이드 형태)에 신경 씀",
+      "완제품 수랭 PC 안전 배송을 위한 맞춤형 수작업 완충 포장 노하우 공유"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "JONSBO",
+        "model": "D34 DIGITAL BTF",
+        "timestamp": "01:09",
+        "t": 69,
+        "sentiment": "긍정",
+        "evaluation": "컴팩트한 크기임에도 쿨링 홀이 크게 뚫려 있어 발열 관리에 유리하며, 전면 디지털 디스플레이와 자석식 패널, BTF 지원 등 편의성과 디자인이 모두 훌륭하다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "JONSBO",
+        "model": "TG-240",
+        "timestamp": "02:32",
+        "t": 152,
+        "sentiment": "긍정",
+        "evaluation": "2열 수랭 쿨러로 워터블록에 액정과 온도가 표시되며 디자인이 깔끔하고 웬만한 CPU 발열 제어에 충분하다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "아이구주",
+        "model": "GX120",
+        "timestamp": "02:52",
+        "t": 172,
+        "sentiment": "긍정",
+        "evaluation": "존스보 쿨러 팬과 외형 디자인(원형 프레임 및 스크류 형태 블레이드)이 매우 흡사하여 이질감 없이 잘 어울린다고 만족해했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "브이로그 형식으로 매장 일상과 꼼꼼한 부품 빌드 과정을 보여주므로, 비주얼과 통일감이 뛰어난 ASUS BTF 메인보드 및 화이트/블랙 계열 부품 제안 시 좋은 반응을 기대할 수 있습니다.",
+      "팬 하나를 고를 때도 프레임 형태와 날개 모양의 일체감을 매우 중요하게 고려하므로, 디자인 완성도가 높은 커세어(CORSAIR)나 NZXT의 통일된 팬/수랭 쿨러 라인업을 추천하기에 적합합니다.",
+      "완제품 완충 포장을 직접 수작업으로 꼼꼼히 진행하여 우체국 택배로 출고하는 매장이므로 배송 안정성과 마감 품질에 민감한 샵입니다."
+    ],
+    "trend_tags": [
+      "JONSBO",
+      "D34DIGITAL",
+      "BTF케이스",
+      "2열수랭",
+      "컴팩트PC",
+      "PC포장노하우"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "RH4B5QPVYCQ",
+  "title": "X3D CPU 메모리클럭 상관관계",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-09T09:35:42+00:00",
+  "analyzed_at": "2026-12-10T05:56:48+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 4731,
+  "analysis": {
+    "summary": "AMD 라이젠 X3D 프로세서 사용 시 메모리 오버클럭 및 고클럭 램 사용에 따른 성능 차이를 분석한 영상입니다. 벤치마크 결과 DDR5 4800MHz CL40 대비 6000MHz CL26 세팅 시 평균 게임 성능 향상은 약 3% 수준에 불과했습니다. 따라서 X3D CPU 사용자라면 복잡한 램 오버클럭이나 비싼 튜닝 램보다는 안정성과 가격 효율성을 우선시하는 것을 권장하고 있습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "key_points": [
+      "X3D CPU는 대용량 L3 캐시 덕분에 메모리 클럭 및 타이밍의 영향이 상대적으로 적음",
+      "4800MHz CL40 대비 6000MHz CL26 오버클럭 시 게임 성능 향상 폭은 약 3%에 불과",
+      "수많은 노력과 비용 대비 성능 향상이 적으므로 일반 유저는 무리한 램 오버클럭 비권장"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen X3D 시리즈",
+        "timestamp": "00:01",
+        "t": 1,
+        "sentiment": "긍정",
+        "evaluation": "대용량 L3 캐시 덕분에 램 클럭이나 세부 타이밍에 따른 게임 성능 영향을 거의 받지 않아 고클럭 램 없이도 우수한 게임 성능을 냅니다.",
+        "price_mentioned": "",
+        "value_comment": "비싼 튜닝 램 대신 기본 메모리를 장착해도 성능 저하가 없어 시스템 구성 가성비가 뛰어남",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "100~200만원대 주력 매장에서 AMD X3D 프로세서 견적 구성 시 고가의 튜닝 램 대신 기본 DDR5 표준 메모리를 패키징하여 가격 경쟁력과 마진을 동시에 확보하도록 제안",
+      "고객 상담 시 램 오버클럭으로 인한 시스템 불안정성 위험을 줄이고 기본 메모리로도 충분한 게임 성능이 나온다는 점을 세일즈 토크로 활용하도록 안내"
+    ],
+    "trend_tags": [
+      "AMD",
+      "X3D",
+      "DDR5",
+      "램오버클럭",
+      "게이밍PC",
+      "메모리벤치마크"
+    ]
+  }
+}
