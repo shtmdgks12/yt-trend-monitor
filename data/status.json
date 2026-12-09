@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-09T04:10:25+09:00",
+  "last_run": "2026-12-09T10:29:02+09:00",
   "channels": [
     {
       "name": "영재컴퓨터",
@@ -82,13 +82,7 @@
       "new": 0
     }
   ],
-  "analyzed": 2,
-  "errors": [
-    {
-      "id": "3bb9bQRk93Q",
-      "title": "12월 8일  생각보다 제 말듣고 오르기전에 사신분이 많았네요?",
-      "error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
-    }
-  ],
+  "analyzed": 0,
+  "errors": [],
   "queue": 0
 }
