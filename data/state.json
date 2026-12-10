@@ -115,6 +115,8 @@
     },
     "UCeLQZSYRW-WKaHOJwjVXYhA": {
       "seen": [
+        "G2AqNu_lM6I",
+        "QSNQXw8kO_A",
         "RH4B5QPVYCQ",
         "tp32qIEHMOY",
         "6GiH4DroZTg",
@@ -348,5 +350,28 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": []
+  "queue": [
+    {
+      "id": "G2AqNu_lM6I",
+      "title": "12/10 내년도 컴퓨터가격이 이렇다면.... 하 ㅠ // 고고싱 컴퓨터 QNA 라이브",
+      "published": "2026-12-10T12:31:47+00:00",
+      "channel_title": "고고싱컴퓨터",
+      "description": "----------------------------------------------\n\n컴퓨터 견적, 트러블 질문 받습니다.\n\n투네이션후원 : https://toon.at/donate/gogosing\n\n----------------------------------------------",
+      "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+      "channel_name": "고고싱컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The YouTube video cannot be processed: no supported video format is available for it.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+    },
+    {
+      "id": "QSNQXw8kO_A",
+      "title": "차 안에서 컴퓨터를 조립한다고요?",
+      "published": "2026-12-10T09:21:28+00:00",
+      "channel_title": "고고싱컴퓨터",
+      "description": "조립컴퓨터를 구매하면 직접 방문해서 조립해 주는 업체도 있을까요?\n\n컴퓨터 조립·판매 20년 차 고고싱컴퓨터의 실제 원주 출장 조립 현장입니다.\n\n이번 영상에서는 고객이 있는 지역까지 직접 이동하여 차량 내부에서 컴퓨터를 조립하는 과정을 보여드립니다.\n--------------------------------------------------------------------------------------------\n견적 상담 문의 :: \n카카오톡 친구 추가하기 → ID 로 검색 →  \"gocom\" 검색 후 채팅\n혹은  http://pf.kakao.com/_xjQuLxj/chat\n\n컴퓨터 조립 20년차 저의 노하우가 살아있는 공간 \n고고싱 구독 하신 순간 컴퓨터 걱정이 사라집니다. \n조립 컴퓨터의 안좋은 인식과 수리가 힘들다고 생각했던 부정적인 인식을 바꾸기위한 곳입니다.\n\n오전 10시 ~ 오후 7시 까지 답변 드립니다\n(상황에 따라 유동적으로 운영하고 있습니다)\n\n***틱톡 및 인스타그램 DM 을 통한 상담 및 금전적인 요구는 하지 않고 있습니다!!\n사칭에 주의하세요***\n(틱톡은 계정 없음 // 인스타는 계정은 있지만 관리 안하는중)\n\n\n고고싱 찾아오는길 : https://naver.me/xtWJDHeE\n\n좀 더 많은 이야기는 블로그 : https://blog.naver.com/b200700\n\n\n\n\n--------------------------------------------------------------------------------------------\n\n👀 영상 보시다가 재밌던 부분 👀\n👇 댓글 제보 해주시면 참고하겠습니다 👇",
+      "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+      "channel_name": "고고싱컴퓨터",
+      "attempts": 1,
+      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    }
+  ]
 }
