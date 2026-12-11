@@ -1,0 +1,159 @@
+{
+  "id": "abqUVhxBVfA",
+  "title": "2026년 컴퓨터 견적 총결산! 극가성비 VS 감성 끝판왕",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-11T08:30:08+00:00",
+  "analyzed_at": "2026-12-11T18:21:35+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 69319,
+  "analysis": {
+    "summary": "동일한 핵심 부품(CPU 및 그래픽카드) 스펙을 기준으로 '극가성비(성능파)'와 어항 케이스·RGB·화이트 등을 적용한 '감성파' 견적 3종(총 6개 구성)을 비교 분석한 영상입니다. 14400F+RTX 5060(163만 원 vs 180만 원), 7800X3D+RTX 5060 Ti(222만 원 vs 254만 원), 9800X3D+RTX 5080(619만 원 vs 880만 원)으로 구성되어 감성 투자에 따른 가격 차이(17만 원~261만 원)와 게임 벤치마크 결과를 제시합니다. 구매자의 사용 목적과 데스크테리어 취향에 맞게 현명하게 선택할 것을 권장하며 추천 모니터 및 게이밍 기어도 함께 소개합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "동일 성능 기반 극가성비 vs 감성몰빵 3단계 비교(100만 원대, 200만 원대, 600~800만 원대)",
+      "i5-14400F + RTX 5060 조합: 성능파 163만 원 vs 감성 화이트 180만 원 (17만 원 차이)",
+      "7800X3D + RTX 5060 Ti 조합: 성능파 222만 원 vs 어항 수랭 감성 254만 원 (32만 원 차이)",
+      "9800X3D + RTX 5080 하이엔드: 성능파 619만 원 vs 블랙 어항 LCD 감성 끝판왕 880만 원 (261만 원 차이)",
+      "게임용 고사양 환경 및 FPS 중심 사용 시 7800X3D/9800X3D 기반 시스템 적극 추천"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "03:10",
+        "t": 190,
+        "sentiment": "긍정",
+        "evaluation": "발로란트, 배틀그라운드 등 CPU 성능 영향을 많이 받는 FPS 게임에 적합한 가성비 게이밍 CPU로 추천했습니다.",
+        "price_mentioned": "",
+        "value_comment": "CPU 가격이 안정세에 접어들어 게이밍 PC 구성 시 투자 가치가 높음",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "05:33",
+        "t": 333,
+        "sentiment": "긍정",
+        "evaluation": "현시점 게임용 최고 스펙 CPU로 극강의 프레임 방어력을 보여주는 끝판왕 제품으로 소개했습니다.",
+        "price_mentioned": "",
+        "value_comment": "하이엔드 게이밍을 위한 최고의 선택",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "B850M-X R2.0",
+        "timestamp": "03:10",
+        "t": 190,
+        "sentiment": "긍정",
+        "evaluation": "7800X3D 가성비 게이밍 견적의 메인보드로 채택되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비 뛰어난 B850 칩셋 보드로 추천",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850M-E WIFI",
+        "timestamp": "05:33",
+        "t": 333,
+        "sentiment": "긍정",
+        "evaluation": "9800X3D와 RTX 5080을 탑재한 성능 위주 하이엔드 견적의 안정적인 메인보드로 사용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "안정성과 Wi-Fi 기능을 갖춘 탄탄한 구성",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B850M DS3H ICE",
+        "timestamp": "04:06",
+        "t": 246,
+        "sentiment": "긍정",
+        "evaluation": "화이트 감성 세팅을 위해 채택된 화이트 기판 메인보드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "X870E AORUS ELITE X3D",
+        "timestamp": "06:36",
+        "t": 396,
+        "sentiment": "긍정",
+        "evaluation": "880만 원대 최고급 감성 견적에 들어간 플래그십급 X870E 메인보드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "GeForce RTX 5060 DUAL D7 8GB",
+        "timestamp": "01:17",
+        "t": 77,
+        "sentiment": "긍정",
+        "evaluation": "PC방급 사양의 기본 견적 그래픽카드로 활용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비 위주 세팅에 적합",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ZOTAC",
+        "model": "GAMING GeForce RTX 5080 SOLID OC D7 16GB",
+        "timestamp": "05:33",
+        "t": 333,
+        "sentiment": "긍정",
+        "evaluation": "QHD 고주사율 및 4K 게이밍까지 커버하는 하이엔드 그래픽카드로 추천되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Lian Li",
+        "model": "HydroShift II OLED Curved 360TL",
+        "timestamp": "06:36",
+        "t": 396,
+        "sentiment": "긍정",
+        "evaluation": "디스플레이 및 감성 튜닝의 끝판왕 수랭 쿨러로 고가 감성 견적의 핵심으로 사용되었습니다.",
+        "price_mentioned": "70만 원",
+        "value_comment": "단품 가격이 70만 원에 달하는 프리미엄 부품",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "HYTE",
+        "model": "Y70 Touch Infinite",
+        "timestamp": "06:36",
+        "t": 396,
+        "sentiment": "긍정",
+        "evaluation": "터치스크린이 장착된 어항 케이스 끝판왕 1황으로 극찬받았습니다.",
+        "price_mentioned": "60만 원",
+        "value_comment": "케이스 단품만 60만 원 상당의 초고가 감성 제품",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "티와이 시스템은 하이엔드 및 커스텀 감성 튜닝 PC 출고 비중이 높은 거래처이므로, 9800X3D 및 고성능 X870E/B850 라인업의 지속적인 수급 지원과 번들 프로모션 제안이 효과적입니다.",
+      "200만 원대 가성비 견적에 ASRock B850M-X R2.0, 600만 원대 고사양 견적에 ASUS TUF Gaming B850M-E WIFI를 채택 중이므로, 대원CTS 취급 메인보드(ASUS, ASRock)의 공급 안정화 및 화이트 감성 빌드용 화이트 보드(ASUS AYW, ASRock Steel Legend 등) 대체 제안을 적극 권장합니다.",
+      "초고가 수랭쿨러 및 튜닝 부품 수요가 확인되므로, 당사 유통 브랜드 중 NZXT 수랭 쿨러(Kraken Elite 등) 및 케이스 라인업을 하이엔드 감성 견적 옵션으로 교체 제안해볼 만합니다."
+    ],
+    "trend_tags": [
+      "가성비VS감성",
+      "어항케이스",
+      "Ryzen 7800X3D",
+      "Ryzen 9800X3D",
+      "RTX 5080",
+      "화이트감성PC"
+    ]
+  }
+}

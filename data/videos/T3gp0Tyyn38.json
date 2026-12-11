@@ -1,0 +1,174 @@
+{
+  "id": "T3gp0Tyyn38",
+  "title": "12월 게이밍컴퓨터 추천견적｜조립PC·컴퓨터 견적·조립컴퓨터·게이밍PC｜가격대별 사양과 게임별 맞춤 구성",
+  "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
+  "channel_name": "마인드피씨",
+  "published": "2026-12-11T08:00:13+00:00",
+  "analyzed_at": "2026-12-11T18:16:40+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 42297,
+  "analysis": {
+    "summary": "마인드피씨에서 12월 추천 조립 PC 견적 6종을 소개하며 예산과 플레이 게임 및 모니터 환경에 따른 선택 가이드를 제시합니다. 122만 원대 가성비 온라인 게임용(라이젠 5600)부터 140~190만 원대 RTX 5060 Ti 탑재 라인업(i5-14400F, 라이젠 7500F, 7500X3D, 7800X3D), 255만 원대 QHD 고사양(7800X3D + MANLI RTX 5070)까지 구성되었습니다. 전 제품 윈도우 설치 및 완제 테스트 출고, 전국 무료 배송, 3년 무상 AS(1년 출장 포함) 및 중고 보상판매 혜택을 강조합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "동일한 RTX 5060 Ti 그래픽카드 기반이라도 CPU(인텔 14400F vs 라이젠 7500F, 7500X3D, 7800X3D) 및 플랫폼 구성에 따라 147만 원부터 199만 원대까지 맞춤 선택 가능",
+      "배틀그라운드나 아이온2 등 프레임 드랍이 민감한 게임에는 3D V-캐시가 탑재된 X3D 라인업 권장",
+      "QHD 고사양 게이밍을 원할 경우 MANLI RTX 5070 12GB가 탑재된 255만 원 완제 PC 추천",
+      "150만 원 예산에서 60Hz 모니터 사용자라면 본체에 122만 원(라이젠 5600)을 쓰고 남은 예산으로 고주사율 모니터 구매를 제안",
+      "전 제품 기본 세팅 완료 및 무상 3년 AS(1년 전국 출장) 지원과 기존 PC 보상판매 진행"
+    ],
+    "products": [
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "인텔 게이밍 에디션 PC",
+        "timestamp": "00:31",
+        "t": 31,
+        "sentiment": "긍정",
+        "evaluation": "i5-14400F와 DDR4를 채택해 구성 비용을 낮추면서도 RTX 5060 Ti를 탑재해 150만 원 이하 예산에서 그래픽 성능을 극대화한 가성비 견적입니다.",
+        "price_mentioned": "147만 원",
+        "value_comment": "DDR4 기반으로 비용을 낮춰 RTX 5060 Ti를 140만 원대에 누릴 수 있는 최적의 가성비",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "메인스트림 게이밍 PC",
+        "timestamp": "01:09",
+        "t": 69,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 7500F와 DDR5 메모리, RTX 5060 Ti 구성으로 추후 메인보드 변경 없이 CPU 업그레이드가 용이한 12월 베스트셀러 모델입니다.",
+        "price_mentioned": "168만 원",
+        "value_comment": "인텔 에디션 대비 21만 원 추가로 차세대 CPU 업그레이드 확장성 확보",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "X3D 밸런스 게이밍 PC",
+        "timestamp": "02:01",
+        "t": 121,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 7500X3D를 탑재하여 배틀그라운드나 아이온2 등 교전 시 순간 프레임 저하를 효과적으로 방어해주는 구성입니다.",
+        "price_mentioned": "186만 원",
+        "value_comment": "메인스트림 견적 대비 18만 원 추가로 하위 1% 프레임 방어력 향상",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "퍼포먼스 게이밍 PC",
+        "timestamp": "03:08",
+        "t": 188,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 7800X3D와 Wi-Fi 메인보드, 듀얼타워 공랭 쿨러를 적용하여 CPU 의존도가 높은 고사양 게임에서 최상의 프레임을 제공합니다.",
+        "price_mentioned": "199만 9천원",
+        "value_comment": "200만 원 예산 내에서 최상급 게이밍 CPU와 쿨링, 무선 환경까지 종결하는 구성",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "QHD 고사양 게이밍 PC",
+        "timestamp": "04:15",
+        "t": 255,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 7800X3D에 그래픽카드를 MANLI 지포스 RTX 5070 12GB로 격상하여 QHD 해상도에서도 최신 고사양 스팀 게임을 쾌적하게 구동합니다.",
+        "price_mentioned": "255만 원",
+        "value_comment": "퍼포먼스 대비 약 55만 원 추가로 QHD 환경 게이밍 옵션 타협 없는 성능 확보",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "온라인 게임 실속 PC",
+        "timestamp": "05:23",
+        "t": 323,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 5600과 RTX 5050 8GB를 매칭해 롤, 발로란트, 메이플, FC온라인 등 캐주얼 및 온라인 게임을 FHD 환경에서 완벽히 구동합니다.",
+        "price_mentioned": "122만 원",
+        "value_comment": "본체 가격을 122만 원으로 줄여 남는 예산으로 고주사율 모니터 세팅이 가능한 실속 견적",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "timestamp": "05:26",
+        "t": 326,
+        "sentiment": "긍정",
+        "evaluation": "122만 원대 온라인 실속 PC의 핵심 CPU로 가격 부담 없이 온라인 게임을 원활히 지원합니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비 게이밍 PC 구성을 위한 검증된 스테디셀러",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "01:12",
+        "t": 72,
+        "sentiment": "긍정",
+        "evaluation": "DDR5 플랫폼 지원과 준수한 게임 성능으로 향후 업그레이드까지 대비 가능한 표준 게이밍 CPU입니다.",
+        "price_mentioned": "",
+        "value_comment": "메인스트림 게이밍 견적의 핵심 가성비 프로세서",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "03:13",
+        "t": 193,
+        "sentiment": "긍정",
+        "evaluation": "퍼포먼스 및 QHD 고사양 PC에 탑재되어 CPU 영향을 크게 받는 환경에서 압도적인 게이밍 성능을 냅니다.",
+        "price_mentioned": "",
+        "value_comment": "하이엔드 게이밍 시스템 구축 시 최고의 만족도를 주는 CPU",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "지포스 RTX 5070 Nebula D7 12GB",
+        "timestamp": "04:24",
+        "t": 264,
+        "sentiment": "긍정",
+        "evaluation": "QHD 고사양 게이밍 PC 견적에 채택되어 QHD 모니터 환경에서 스팀 대작 게임 구동 시 확실한 성능 체감을 선사합니다.",
+        "price_mentioned": "",
+        "value_comment": "QHD 게이밍 환경을 위한 핵심 그래픽카드",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A520M-K",
+        "timestamp": "05:26",
+        "t": 326,
+        "sentiment": "긍정",
+        "evaluation": "온라인 실속 PC(라이젠 5600)의 기반 메인보드로 안정적인 구성을 지원합니다.",
+        "price_mentioned": "",
+        "value_comment": "AM4 가성비 보드의 표준",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "마인드피씨는 대원씨티에스 유통 제품인 'ASUS PRIME A520M-K'와 'MANLI RTX 5070 Nebula', 그리고 AMD 라이젠 전 라인업(5600, 7500F, 7800X3D)을 적극 채용 중인 우수 거래처입니다.",
+      "B650 메인보드 영역에서 기가바이트(타 유통사) 제품 비중이 높으므로, 라이젠 7500F 및 X3D 견적에 맞춘 ASRock B650M-HDV/M.2 또는 ASUS PRIME B650M 시리즈의 가격 메리트를 제안하여 보드 공급 점유율을 확대할 필요가 있습니다.",
+      "현재 견적들의 SSD가 YMTC 및 ADATA 위주로 편성되어 있으므로, 500GB/1TB 세그먼트에 맞춘 Crucial(Micron) 또는 Kingston NVMe SSD 패키지 프로모션을 번들 제안하기에 적합합니다.",
+      "중고 보상판매 프로모션을 적극 전개하고 있어 회전율이 높고 가성비 견적 문의가 많은 만큼, 라이젠 7500F+B650 번들 및 MANLI 그래픽카드 추가 수량에 대한 수량별 인센티브 구조를 제시하면 효과적일 것입니다."
+    ],
+    "trend_tags": [
+      "조립PC견적",
+      "12월추천견적",
+      "RTX5060Ti",
+      "RTX5070",
+      "7800X3D",
+      "7500F",
+      "라이젠5600",
+      "게이밍PC"
+    ]
+  }
+}

@@ -1,5 +1,221 @@
 [
   {
+    "id": "abqUVhxBVfA",
+    "title": "2026년 컴퓨터 견적 총결산! 극가성비 VS 감성 끝판왕",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-11T08:30:08+00:00",
+    "analyzed_at": "2026-12-11T18:21:35+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "동일한 핵심 부품(CPU 및 그래픽카드) 스펙을 기준으로 '극가성비(성능파)'와 어항 케이스·RGB·화이트 등을 적용한 '감성파' 견적 3종(총 6개 구성)을 비교 분석한 영상입니다. 14400F+RTX 5060(163만 원 vs 180만 원), 7800X3D+RTX 5060 Ti(222만 원 vs 254만 원), 9800X3D+RTX 5080(619만 원 vs 880만 원)으로 구성되어 감성 투자에 따른 가격 차이(17만 원~261만 원)와 게임 벤치마크 결과를 제시합니다. 구매자의 사용 목적과 데스크테리어 취향에 맞게 현명하게 선택할 것을 권장하며 추천 모니터 및 게이밍 기어도 함께 소개합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "가성비VS감성",
+      "어항케이스",
+      "Ryzen 7800X3D",
+      "Ryzen 9800X3D",
+      "RTX 5080",
+      "화이트감성PC"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "B850M-X R2.0",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850M-E WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B850M DS3H ICE",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "X870E AORUS ELITE X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "GeForce RTX 5060 DUAL D7 8GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ZOTAC",
+        "model": "GAMING GeForce RTX 5080 SOLID OC D7 16GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Lian Li",
+        "model": "HydroShift II OLED Curved 360TL",
+        "sentiment": "긍정",
+        "price_mentioned": "70만 원",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "HYTE",
+        "model": "Y70 Touch Infinite",
+        "sentiment": "긍정",
+        "price_mentioned": "60만 원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "T3gp0Tyyn38",
+    "title": "12월 게이밍컴퓨터 추천견적｜조립PC·컴퓨터 견적·조립컴퓨터·게이밍PC｜가격대별 사양과 게임별 맞춤 구성",
+    "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
+    "channel_name": "마인드피씨",
+    "published": "2026-12-11T08:00:13+00:00",
+    "analyzed_at": "2026-12-11T18:16:40+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "마인드피씨에서 12월 추천 조립 PC 견적 6종을 소개하며 예산과 플레이 게임 및 모니터 환경에 따른 선택 가이드를 제시합니다. 122만 원대 가성비 온라인 게임용(라이젠 5600)부터 140~190만 원대 RTX 5060 Ti 탑재 라인업(i5-14400F, 라이젠 7500F, 7500X3D, 7800X3D), 255만 원대 QHD 고사양(7800X3D + MANLI RTX 5070)까지 구성되었습니다. 전 제품 윈도우 설치 및 완제 테스트 출고, 전국 무료 배송, 3년 무상 AS(1년 출장 포함) 및 중고 보상판매 혜택을 강조합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "조립PC견적",
+      "12월추천견적",
+      "RTX5060Ti",
+      "RTX5070",
+      "7800X3D",
+      "7500F",
+      "라이젠5600",
+      "게이밍PC"
+    ],
+    "products": [
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "인텔 게이밍 에디션 PC",
+        "sentiment": "긍정",
+        "price_mentioned": "147만 원",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "메인스트림 게이밍 PC",
+        "sentiment": "긍정",
+        "price_mentioned": "168만 원",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "X3D 밸런스 게이밍 PC",
+        "sentiment": "긍정",
+        "price_mentioned": "186만 원",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "퍼포먼스 게이밍 PC",
+        "sentiment": "긍정",
+        "price_mentioned": "199만 9천원",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "QHD 고사양 게이밍 PC",
+        "sentiment": "긍정",
+        "price_mentioned": "255만 원",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "마인드피씨",
+        "model": "온라인 게임 실속 PC",
+        "sentiment": "긍정",
+        "price_mentioned": "122만 원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "지포스 RTX 5070 Nebula D7 12GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A520M-K",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "ODggKL1A0kA",
     "title": "작음! CH160 PLUS 공랭셋팅 영상편집 컴퓨터 깔끔하게 조립해드렸습니다. 인텔 250K",
     "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
