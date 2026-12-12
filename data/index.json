@@ -1,5 +1,100 @@
 [
   {
+    "id": "fGBIrFj1Xnk",
+    "title": "포장은 이렇게",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-12T22:00:22+00:00",
+    "analyzed_at": "2026-12-13T07:11:10+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "완제품 PC 배송 중 파손을 방지하기 위한 까망이컴퓨터의 꼼꼼한 내부 완충 포장 노하우를 소개하는 영상입니다. 존스보(JONSBO) 디지트 케이스 기반의 2열 수랭 콤팩트 PC 내부 부품 사이에 맞춤형 완충재를 레고 블록 쌓듯이 채워 넣어 고정하는 방식을 보여줍니다. 기존 우레탄 폼 방식보다 이런 수작업 블록 완충 방식이 배송 중 하자 발생률이 가장 낮았다고 설명합니다. 이후 완충 포장된 본체를 직접 우체국으로 가져가 접수하며 안전 배송에 집중하는 모습을 담았습니다.",
+    "video_type": "튜토리얼",
+    "sponsored": false,
+    "tags": [
+      "PC포장노하우",
+      "완제품배송",
+      "존스보",
+      "수랭PC",
+      "까망이컴퓨터"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "JONSBO",
+        "model": "D-지트(DIGITAL) 2열 수랭 컴팩트 PC 케이스",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "r51qLlHPM3E",
+    "title": "NZXT가 드디어 작정했습니다! 84,900원 신형 H5와 H7",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-12T10:01:43+00:00",
+    "analyzed_at": "2026-12-13T07:09:52+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "대원씨티에스가 주관한 2026 NZXT 신제품 발표회 현장을 방문하여 신형 수랭쿨러와 케이스 라인업을 살펴본 영상입니다. 케이블 정리 편의성을 크게 개선한 신형 '크라켄 플러스 360 RGB V3'와 가성비 중심의 '크라켄 코어' 수랭쿨러 시리즈가 소개되었습니다. 케이스 부문에서는 곡면 강화유리와 툴리스 설계를 적용하고 84,900원이라는 파격적인 가격으로 출시된 'H5 RGB+'와 확장성 및 편의성을 극대화한 'H7 RGB+'가 중점적으로 다뤄졌습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "NZXT",
+      "대원씨티에스",
+      "H5",
+      "H7",
+      "크라켄플러스",
+      "크라켄코어",
+      "어항케이스",
+      "툴리스케이스"
+    ],
+    "products": [
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "Kraken Plus 360 RGB V3 (2026)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "Kraken Core 360 (2026)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "Kraken Core 420 (2026)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "H5 RGB+ (2026)",
+        "sentiment": "긍정",
+        "price_mentioned": "84,900원",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "H7 RGB+ (2026)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "ZrtyuiB1KoI",
     "title": "본체 앞에 액정이?",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
@@ -25,6 +120,86 @@
         "model": "디지트(DIGITAL) 시리즈 케이스",
         "sentiment": "긍정",
         "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "czlmVydAOEI",
+    "title": "CPU 가성비 비교표!! 아니 또 내렸다고?? (환율 하락으로 내림세)",
+    "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+    "channel_name": "신성조의 pc공방",
+    "published": "2026-12-11T12:53:54.111907+00:00",
+    "analyzed_at": "2026-12-13T07:07:19+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "12월 환율 하락분이 유통 시장에 반영되면서 주요 CPU 가격이 조정된 현황을 반본체(CPU+쿨러+메인보드+RAM) 기준 가성비 비교표로 분석한 영상입니다. 게이밍 영역에서는 가격이 34만원대까지 급락한 Ryzen 7 7800X3D가 압도적인 가성비로 최우선 추천되며, 최상급 성능으로는 Ryzen 7 9800X3D가 꼽힙니다. 작업용 영역에서는 50만원 이하로 가격이 매력적인 Intel Core Ultra 7 265K가 추천되었으며, 보급형 게이밍/사무용에서는 가격이 크게 내린 i5-13400F/14400F 벌크와 i3-14100이 언급되었습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "tags": [
+      "CPU가성비",
+      "7800X3D",
+      "9800X3D",
+      "코어울트라265K",
+      "환율하락",
+      "반본체견적",
+      "AM5"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "34만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "54만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 9600X",
+        "sentiment": "부정",
+        "price_mentioned": "26만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "부정",
+        "price_mentioned": "15만6천원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 5800X3D",
+        "sentiment": "부정",
+        "price_mentioned": "59만~67만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core Ultra 7 265K",
+        "sentiment": "긍정",
+        "price_mentioned": "40만원대 후반~50만원 미만",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-13400F",
+        "sentiment": "긍정",
+        "price_mentioned": "15만원",
         "is_our_brand": false
       }
     ]

@@ -1,0 +1,125 @@
+{
+  "id": "czlmVydAOEI",
+  "title": "CPU 가성비 비교표!! 아니 또 내렸다고?? (환율 하락으로 내림세)",
+  "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+  "channel_name": "신성조의 pc공방",
+  "published": "2026-12-11T12:53:54.111907+00:00",
+  "analyzed_at": "2026-12-13T07:07:19+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 178603,
+  "analysis": {
+    "summary": "12월 환율 하락분이 유통 시장에 반영되면서 주요 CPU 가격이 조정된 현황을 반본체(CPU+쿨러+메인보드+RAM) 기준 가성비 비교표로 분석한 영상입니다. 게이밍 영역에서는 가격이 34만원대까지 급락한 Ryzen 7 7800X3D가 압도적인 가성비로 최우선 추천되며, 최상급 성능으로는 Ryzen 7 9800X3D가 꼽힙니다. 작업용 영역에서는 50만원 이하로 가격이 매력적인 Intel Core Ultra 7 265K가 추천되었으며, 보급형 게이밍/사무용에서는 가격이 크게 내린 i5-13400F/14400F 벌크와 i3-14100이 언급되었습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "key_points": [
+      "CPU 단독 가격이 아닌 쿨러, 메인보드, DDR4/DDR5 메모리까지 합산한 반본체 기준으로 실질 가성비 산출",
+      "Ryzen 7 7800X3D가 환율 하락분 반영으로 34만원대까지 인하되며 전체 게이밍 CPU 중 압도적 가성비 1순위로 등극",
+      "Ryzen 7 9800X3D는 최고급 게이밍 PC 시장에서 높은 점유율을 유지하며 플래그십 게이밍 수요를 견인",
+      "작업 및 다목적 고성능 용도로는 50만원 미만의 인텔 코어 울트라 7 265K/265KF가 가성비 1~2위로 부각",
+      "구형 5800X3D, 7500X3D, 9700X, 9950X 등은 현재 가격대비 성능 격차로 인해 비추천"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "06:05",
+        "t": 365,
+        "sentiment": "긍정",
+        "evaluation": "환율 하락 및 기존 재고 소진 후 34만원대까지 가격이 내려와 게이밍 반본체 가성비 3위에 랭크되었으며, 현시점 게이밍 PC 구성 및 추후 업그레이드 대비용으로 가장 강력 추천하는 제품입니다.",
+        "price_mentioned": "34만원",
+        "value_comment": "30만원대 중반 가격으로 최상급 게이밍 프레임 방어가 가능하여 실질 구매 메리트가 극대화됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "02:08",
+        "t": 128,
+        "sentiment": "긍정",
+        "evaluation": "현존 최고 수준의 게이밍 성능을 내며, 매장 판매 PC의 30~40% 비중을 차지할 만큼 하이엔드 게이머들에게 절대적인 지지를 받는 플래그십 제품입니다.",
+        "price_mentioned": "54만원",
+        "value_comment": "9950X3D 등 상위 라인업 대비 15만원 이상 저렴하면서 게임 성능 차이가 없어 하이엔드 게이밍 가성비 우수",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 9600X",
+        "timestamp": "11:46",
+        "t": 706,
+        "sentiment": "부정",
+        "evaluation": "단독 반본체 계산 시 가성비 순위가 높아 보이지만, 그래픽카드와 SSD를 포함한 전체 본체 기준이나 7800X3D와의 가격 차이(약 8만원)를 고려하면 하위 프레임 방어력이 떨어져 현시점 구매 메리트가 떨어집니다.",
+        "price_mentioned": "26만원대",
+        "value_comment": "7800X3D와의 가격 차이가 너무 좁아 그래픽카드 등급이 낮지 않은 이상 추천하기 애매함",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "21:20",
+        "t": 1280,
+        "sentiment": "부정",
+        "evaluation": "CPU 단품 가격은 15만원대로 저렴해 보이나 DDR5 구성 반본체 가격으로 따지면 7800X3D 대비 게임 성능(최소 프레임)이 20~30% 이상 크게 떨어져 상위 글카 조합 시 비추천합니다.",
+        "price_mentioned": "15만6천원",
+        "value_comment": "전체 견적 비용 차이는 10% 미만인데 성능 격차가 심해 가성비 역전 현상 발생",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 5800X3D",
+        "timestamp": "14:52",
+        "t": 892,
+        "sentiment": "부정",
+        "evaluation": "DDR4 메모리를 쓸 수 있다는 장점이 있으나, CPU 단품 가격이 50~60만원대에 달해 현행 7800X3D나 9800X3D에 비해 메리트가 전혀 없으므로 절대 비추천합니다.",
+        "price_mentioned": "59만~67만원",
+        "value_comment": "중고가도 40만원에 육박하여 신규 또는 업그레이드용으로 가성비가 없음",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core Ultra 7 265K",
+        "timestamp": "09:39",
+        "t": 579,
+        "sentiment": "긍정",
+        "evaluation": "50만원 미만 가격대에서 멀티 성능과 싱글 성능이 최상위권이며, 285K 대비 가격은 절반 수준이라 렌더링/인코딩 등 고성능 작업용 가성비 1순위로 추천됩니다.",
+        "price_mentioned": "40만원대 후반~50만원 미만",
+        "value_comment": "100만원 이하 CPU 중 종합 작업 성능 가성비 1~2위 랭크",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-13400F",
+        "timestamp": "24:30",
+        "t": 1470,
+        "sentiment": "긍정",
+        "evaluation": "벌크 단가가 15만원 수준까지 내려와 DDR4 메모리를 활용한 100만원 안팎 보급형 게이밍 PC 구성 시 가성비가 우수합니다.",
+        "price_mentioned": "15만원",
+        "value_comment": "DDR4 반본체 저가 구성이 가능해 가성비 입문 견적용으로 적합",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "신성조 채널에서 7800X3D를 '34만원대 진입으로 12월 최고 추천 CPU'로 집중 조명하고 있으므로, 당사 유통 AMD Ryzen 7 7800X3D 물량과 ASRock/ASUS 메인보드(B650 라인업) 패키지 프로모션을 적극 제안하기에 최적기입니다.",
+      "소비자들 사이에서 7500F와 9600X 대비 7800X3D로 상향 구매하려는 분위기가 채널 영향으로 형성되고 있으므로, 7800X3D 집중 출고 전략 및 재고 우선 배정 제안이 효과적입니다.",
+      "i5-13400F/14400F 기반 DDR4 보급형 견적이 언급되고 있으나, 당사의 7500F 또는 차세대 엔트리 라인업과 비교해 게이밍 성능 및 플랫폼 확장성(AM5) 우위를 어필할 수 있는 반박 및 대안 견적 자료를 제공할 필요가 있습니다.",
+      "채널 특성상 반본체(CPU+M/B+RAM+쿨러) 합산 비용 기준 분석을 신뢰하므로, 당사 취급 ASRock 메인보드 및 마이크론/대원 유통 메모리를 묶은 'AMD AM5 실속 반본체 번들 특가'를 구성해 거래처 견적에 노출하도록 유도할 수 있습니다."
+    ],
+    "trend_tags": [
+      "CPU가성비",
+      "7800X3D",
+      "9800X3D",
+      "코어울트라265K",
+      "환율하락",
+      "반본체견적",
+      "AM5"
+    ]
+  }
+}

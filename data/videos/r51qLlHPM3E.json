@@ -1,0 +1,100 @@
+{
+  "id": "r51qLlHPM3E",
+  "title": "NZXT가 드디어 작정했습니다! 84,900원 신형 H5와 H7",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-12T10:01:43+00:00",
+  "analyzed_at": "2026-12-13T07:09:52+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 40711,
+  "analysis": {
+    "summary": "대원씨티에스가 주관한 2026 NZXT 신제품 발표회 현장을 방문하여 신형 수랭쿨러와 케이스 라인업을 살펴본 영상입니다. 케이블 정리 편의성을 크게 개선한 신형 '크라켄 플러스 360 RGB V3'와 가성비 중심의 '크라켄 코어' 수랭쿨러 시리즈가 소개되었습니다. 케이스 부문에서는 곡면 강화유리와 툴리스 설계를 적용하고 84,900원이라는 파격적인 가격으로 출시된 'H5 RGB+'와 확장성 및 편의성을 극대화한 'H7 RGB+'가 중점적으로 다뤄졌습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "key_points": [
+      "크라켄 플러스 360 RGB V3: 펌프 헤드 디자인 개선, 노출 케이블 대폭 축소, 측면 LED 라인 적용",
+      "크라켄 코어 360 / 420: 논LCD 가성비 라인업으로 케이블 단순화 및 회전 가능한 자석식 로고 캡 적용",
+      "H5 RGB+: 상단/곡면 유리 패널, 툴리스 개폐, 하단 에어플로우 설계, 팬 5개 기본 제공 및 84,900원의 공격적인 공급가",
+      "H7 RGB+: 420mm 규격 지원, 하단 각도 조절 팬 브라켓 기본 장착, 측면 라디에이터/팬 분리 설치 구조로 조립 편의성 1위 평가"
+    ],
+    "products": [
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "Kraken Plus 360 RGB V3 (2026)",
+        "timestamp": "00:58",
+        "t": 58,
+        "sentiment": "긍정",
+        "evaluation": "기존 V2 대비 펌프 디자인이 변경되고 복잡하던 선을 뒤쪽으로 숨겨 케이블 노출을 획기적으로 줄여 조립 시 매우 깔끔합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "Kraken Core 360 (2026)",
+        "timestamp": "01:32",
+        "t": 92,
+        "sentiment": "긍정",
+        "evaluation": "LCD를 제외해 단가를 낮춘 실속형 수랭쿨러로, 선이 2가닥으로 단순화되고 로고 캡 방향을 자석으로 쉽게 바꿀 수 있어 편의성이 높습니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비 라인업으로 소개됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "Kraken Core 420 (2026)",
+        "timestamp": "01:40",
+        "t": 100,
+        "sentiment": "긍정",
+        "evaluation": "420mm 대형 라디에이터를 채택한 가성비 수랭쿨러로 신형 대형 케이스와 우수한 호환성을 보입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "H5 RGB+ (2026)",
+        "timestamp": "03:01",
+        "t": 181,
+        "sentiment": "긍정",
+        "evaluation": "상단 유리 패널과 깔끔한 툴리스 설계, 데스크 위 사용자를 배려한 하단 I/O 포트가 돋보이며 팬 5개가 기본 탑재되어 완성도가 높습니다.",
+        "price_mentioned": "84,900원",
+        "value_comment": "NZXT 브랜드 최초의 10만원 언더(84,900원) 제품으로 가성비가 매우 뛰어나다고 호평",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "H7 RGB+ (2026)",
+        "timestamp": "04:52",
+        "t": 292,
+        "sentiment": "긍정",
+        "evaluation": "조립 편의성 1위로 꼽을 만큼 툴리스 구조와 내부 선 정리가 훌륭하며, 하단 쿨러 브라켓과 420 규격 호환 등 커스텀 자유도가 뛰어납니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "고고싱컴퓨터의 주력 가격대(100~200만원대)에 NZXT 특유의 깔끔한 감성을 84,900원이라는 파격적 가격의 H5 RGB+ 케이스로 녹여내어 '가성비 감성 조립PC' 메인 기획 상품으로 제안 가능",
+      "기존 크라켄 수랭쿨러의 배선 문제를 대폭 개선한 신형 크라켄 플러스 V3 및 보급형 크라켄 코어 라인업을 함께 묶어 NZXT 화이트 빌드 패키지 견적 구성 제안",
+      "대원씨티에스 발표회 현장에서 담당자와 직접 제품 장점을 확인하고 긍정적 반응을 보였으므로, H5/H7 케이스 출시 초도 물량 확보 및 매장 전시/리뷰용 샘플 지원 프로모션 연계 추천"
+    ],
+    "trend_tags": [
+      "NZXT",
+      "대원씨티에스",
+      "H5",
+      "H7",
+      "크라켄플러스",
+      "크라켄코어",
+      "어항케이스",
+      "툴리스케이스"
+    ]
+  }
+}
