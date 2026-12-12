@@ -1,0 +1,72 @@
+{
+  "id": "hUKNyWQLvbw",
+  "title": "LCD 원픽 수냉쿨러 어떤거 사야되나요?",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-11T08:48:39+00:00",
+  "analyzed_at": "2026-12-12T14:58:28+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 6383,
+  "analysis": {
+    "summary": "화면이 크고 성능과 소음, 긴 보증기간 및 품질까지 갖춘 LCD 수랭쿨러는 가격이 비쌀 수밖에 없다고 설명합니다. 발키리나 앱코 등 10~20만 원대 저가형 LCD 수랭쿨러는 고급 브랜드에 비해 불량률이 높다고 지적합니다. 화려한 LCD에 집착하기보다는 LCD 없이 깔끔하고 쿨링 본연의 품질에 집중한 제품(녹투아 기반 수랭쿨러 등)을 원픽으로 추천합니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "key_points": [
+      "제대로 된 LCD 수랭쿨러는 성능과 내구성, 보증기간 확보를 위해 단가가 높음",
+      "10~20만 원대 저가형 LCD 수랭쿨러는 상대적으로 불량률이 높은 편임",
+      "화려한 LCD보다 쿨링 본연의 신뢰성과 저소음 품질을 갖춘 논-LCD 수랭쿨러를 선호"
+    ],
+    "products": [
+      {
+        "category": "CPU쿨러",
+        "brand": "Valkyrie",
+        "model": "LCD 수냉쿨러",
+        "timestamp": "00:15",
+        "t": 15,
+        "sentiment": "부정",
+        "evaluation": "10~20만 원대에 LCD가 장착되어 있으나 고급 브랜드에 비해 불량률이 높은 편이라고 평가함.",
+        "price_mentioned": "10만원 20만원",
+        "value_comment": "가격은 저렴하나 불량률에 대한 우려 언급",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "ABKO",
+        "model": "LCD 수냉쿨러",
+        "timestamp": "00:15",
+        "t": 15,
+        "sentiment": "부정",
+        "evaluation": "저렴한 가격대에 LCD가 포함된 수랭쿨러지만 고급 브랜드 대비 불량률 이슈가 있음을 지적함.",
+        "price_mentioned": "10만원 20만원",
+        "value_comment": "저렴한 편이지만 신뢰성 문제 지적",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Noctua",
+        "model": "수냉쿨러",
+        "timestamp": "00:33",
+        "t": 33,
+        "sentiment": "긍정",
+        "evaluation": "LCD와 같은 부가 기능보다 쿨링 성능과 내구성, 품질 본연에 집중한 제품으로 개인적인 원픽 수랭으로 꼽음.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "거래처가 저가형 LCD 수랭쿨러의 누수/고장 및 불량률에 대해 부정적인 인식을 갖고 있으므로, AS율이 낮고 신뢰도가 높은 프리미엄 쿨러 라인업(NZXT Kraken, CORSAIR 등) 제안이 효과적입니다.",
+      "100~200만원대 견적에서는 무리한 저가 LCD 쿨러 탑재보다 소음과 성능이 검증된 논-LCD 수랭쿨러나 프리미엄 공랭쿨러 구성을 선호하므로 관련 제품군 중심의 프로모션 제안이 유리합니다.",
+      "수랭쿨러 선정 시 긴 보증기간과 철저한 누수 보상 정책을 최우선 기준으로 보므로, 대원씨티에스의 안정적인 유통 보증 정책을 강조하여 상담할 필요가 있습니다."
+    ],
+    "trend_tags": [
+      "수랭쿨러",
+      "LCD수냉",
+      "쿨러불량률",
+      "녹투아",
+      "PC쿨링"
+    ]
+  }
+}

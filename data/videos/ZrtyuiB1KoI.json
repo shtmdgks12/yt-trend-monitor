@@ -1,0 +1,47 @@
+{
+  "id": "ZrtyuiB1KoI",
+  "title": "본체 앞에 액정이?",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-12T00:13:22+00:00",
+  "analyzed_at": "2026-12-12T15:00:42+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 4567,
+  "analysis": {
+    "summary": "전면에 디지털 액정 디스플레이가 탑재된 존스보(JONSBO) 케이스를 소개하는 영상입니다. 액정을 통해 CPU 온도, GPU 온도, 사용률, 클럭, 현재 시간 등의 정보를 실시간으로 확인할 수 있는 기능을 보여줍니다. 작업관리자를 별도로 켜지 않고도 시스템 상태를 한눈에 확인할 수 있어 편리하며 케이스가 마음에 든다고 긍정적으로 평가합니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "key_points": [
+      "존스보 전면 디지털 액정 디스플레이 케이스 소개",
+      "CPU/GPU 온도, CPU 사용률, 클럭, 현재 시간 실시간 모니터링 기능 확인",
+      "별도 프로그램 실행 없이 외관에서 직관적으로 상태 파악 가능하여 만족스러움 표현"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "JONSBO",
+        "model": "디지트(DIGITAL) 시리즈 케이스",
+        "timestamp": "00:00",
+        "t": 0,
+        "sentiment": "긍정",
+        "evaluation": "전면 액정에 시간, CPU/GPU 온도, 사용률, 클럭이 표시되어 작업관리자를 안 켜도 확인 가능하며 케이스가 마음에 든다고 호평함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "브이로그 형식으로 독특한 기믹이나 디스플레이가 탑재된 튜닝 케이스 및 부품 조립을 자주 다루므로, 자사 NZXT의 LCD 탑재 수랭쿨러(Kraken 시리즈)나 스마트 디스플레이 관련 제품군 매칭 제안이 효과적입니다.",
+      "디지털 모니터링 기능을 중시하는 조립 성향에 맞춰 내부 온도/상태 모니터링이 강점인 메인보드(ASUS ROG/TUF 시리즈 등) 연계 견적을 제안해볼 수 있습니다."
+    ],
+    "trend_tags": [
+      "존스보",
+      "디지털케이스",
+      "하드웨어모니터링",
+      "조립PC",
+      "PC케이스"
+    ]
+  }
+}

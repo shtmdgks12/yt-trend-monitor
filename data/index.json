@@ -1,5 +1,81 @@
 [
   {
+    "id": "ZrtyuiB1KoI",
+    "title": "본체 앞에 액정이?",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-12T00:13:22+00:00",
+    "analyzed_at": "2026-12-12T15:00:42+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "전면에 디지털 액정 디스플레이가 탑재된 존스보(JONSBO) 케이스를 소개하는 영상입니다. 액정을 통해 CPU 온도, GPU 온도, 사용률, 클럭, 현재 시간 등의 정보를 실시간으로 확인할 수 있는 기능을 보여줍니다. 작업관리자를 별도로 켜지 않고도 시스템 상태를 한눈에 확인할 수 있어 편리하며 케이스가 마음에 든다고 긍정적으로 평가합니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "tags": [
+      "존스보",
+      "디지털케이스",
+      "하드웨어모니터링",
+      "조립PC",
+      "PC케이스"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "JONSBO",
+        "model": "디지트(DIGITAL) 시리즈 케이스",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "hUKNyWQLvbw",
+    "title": "LCD 원픽 수냉쿨러 어떤거 사야되나요?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-11T08:48:39+00:00",
+    "analyzed_at": "2026-12-12T14:58:28+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "화면이 크고 성능과 소음, 긴 보증기간 및 품질까지 갖춘 LCD 수랭쿨러는 가격이 비쌀 수밖에 없다고 설명합니다. 발키리나 앱코 등 10~20만 원대 저가형 LCD 수랭쿨러는 고급 브랜드에 비해 불량률이 높다고 지적합니다. 화려한 LCD에 집착하기보다는 LCD 없이 깔끔하고 쿨링 본연의 품질에 집중한 제품(녹투아 기반 수랭쿨러 등)을 원픽으로 추천합니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "tags": [
+      "수랭쿨러",
+      "LCD수냉",
+      "쿨러불량률",
+      "녹투아",
+      "PC쿨링"
+    ],
+    "products": [
+      {
+        "category": "CPU쿨러",
+        "brand": "Valkyrie",
+        "model": "LCD 수냉쿨러",
+        "sentiment": "부정",
+        "price_mentioned": "10만원 20만원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "ABKO",
+        "model": "LCD 수냉쿨러",
+        "sentiment": "부정",
+        "price_mentioned": "10만원 20만원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Noctua",
+        "model": "수냉쿨러",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "abqUVhxBVfA",
     "title": "2026년 컴퓨터 견적 총결산! 극가성비 VS 감성 끝판왕",
     "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
@@ -212,6 +288,36 @@
         "sentiment": "긍정",
         "price_mentioned": "",
         "is_our_brand": true
+      }
+    ]
+  },
+  {
+    "id": "QSNQXw8kO_A",
+    "title": "차 안에서 컴퓨터를 조립한다고요?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-10T09:21:28+00:00",
+    "analyzed_at": "2026-12-12T14:56:14+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "고고싱컴퓨터가 강원도 원주로 직접 출장하여 차량 내부에서 고객의 PC를 직접 조립하는 타임어택 현장을 담은 쇼츠 영상입니다. 당일 결제 완료 후 고객의 퇴근 시간 전까지 차 안에서 조립을 마쳐 직접 전달하는 이색적인 서비스 과정을 보여줍니다. 차량 내 좁은 공간에서 화이트 컨셉의 부품들을 조립하며 부품 불량이나 부팅 실패 없이 시간 내 완성을 목표로 작업합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "출장조립",
+      "타임어택",
+      "화이트PC",
+      "RTX4070",
+      "고고싱"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "GeForce RTX 4070 AERO",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
       }
     ]
   },
