@@ -117,6 +117,7 @@
     },
     "UCeLQZSYRW-WKaHOJwjVXYhA": {
       "seen": [
+        "c94_Q4ErJRU",
         "r51qLlHPM3E",
         "hUKNyWQLvbw",
         "QSNQXw8kO_A",
@@ -368,7 +369,7 @@
       "description": "질문하실때  사용용도,예산등을 말해주세요 \n어지간하면 답해드리니 도배금지  후원링크 ( https://toon.at/donate/qorwhdghk118 )\nhttp://cafe.daum.net/sinsungzo  - 견적문의 카페 (다음)\n(아 그나저나 꼭 답변듣고싶으면 2천원 유료 질문하시면 놓치지않습니다 ㅋㅋㅋㅋ)",
       "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
       "channel_name": "신성조의 pc공방",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The input token count exceeds the maximum number of tokens allowed (1048576); input token count: 1125938.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
     }
   ]
