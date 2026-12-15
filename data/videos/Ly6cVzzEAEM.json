@@ -1,0 +1,171 @@
+{
+  "id": "Ly6cVzzEAEM",
+  "title": "AORUS! HYTE Y70 TOUCH 블랙골드 감성 끝판왕 어항케이스 컴퓨터 깔끔하게 조립해드렸습니다. 9800X3D RTX5080 XTREME",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-14T11:46:01+00:00",
+  "analyzed_at": "2026-12-15T19:10:11+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 139819,
+  "analysis": {
+    "summary": "AMD 라이젠 7 9800X3D와 기가바이트 지포스 RTX 5080 XTREME 워터포스를 탑재한 총 880만 원 상당의 초고사양 하이엔드 게이밍 PC 조립 영상입니다. HYTE Y70 터치 인피니트 어항 케이스와 리안리 HydroShift II 수랭 쿨러, 무선 스트리머 케이블 등을 활용하여 블랙·골드 테마의 어로스(AORUS) 감성을 완성했습니다. 워터포스 수랭 그래픽카드의 라디에이터는 측면 배기 구성을 추천하며, 꼼꼼한 선정리와 팬 허브 연결 팁을 상세히 공유합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "총 견적 880만 원에 출고된 라이젠 7 9800X3D + RTX 5080 XTREME 워터포스 기반 최상급 빌드",
+      "HYTE Y70 터치 케이스 내부를 블랙 & 골드 어로스 테마 RGB와 전용 LCD 그래픽으로 커스텀",
+      "워터포스 수랭 글카 사용 시 외부 공기 유입 후 내부 쿨링 효율을 위해 측면 라디에이터는 배기 세팅 권장",
+      "리안리 무선 허브 및 스트리머 케이블을 조합하여 튜브 노출을 시각적으로 가리고 깔끔한 선정리 진행"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 7 9800X3D",
+        "timestamp": "01:08",
+        "t": 68,
+        "sentiment": "긍정",
+        "evaluation": "최상급 게이밍 구성을 위해 채택된 최신 3D V-Cache 프로세서입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "X870E AORUS ELITE X3D",
+        "timestamp": "00:41",
+        "t": 41,
+        "sentiment": "긍정",
+        "evaluation": "백플레이트가 적용된 묵직하고 완성도 높은 상급 메인보드로 어로스 감성 빌드에 적합합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "SK hynix",
+        "model": "Platinum P41 M.2 NVMe 1TB",
+        "timestamp": "01:25",
+        "t": 85,
+        "sentiment": "긍정",
+        "evaluation": "안정적인 고성능 PCIe 4.0 NVMe SSD로 장착되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "ESSENCORE",
+        "model": "KLEVV DDR5-6000 CL30 CRAS V RGB 블랙 32GB",
+        "timestamp": "01:44",
+        "t": 104,
+        "sentiment": "긍정",
+        "evaluation": "CL30 고성능 타이밍과 RGB 튜닝 효과를 갖춘 32GB 메모리 킷입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Lian Li",
+        "model": "HydroShift II LCD-S 360TL",
+        "timestamp": "02:16",
+        "t": 136,
+        "sentiment": "긍정",
+        "evaluation": "네모난 LCD 디스플레이와 깔끔한 튜브 라인이 특징이며, TL 팬이 기본 장착되어 조립 편의성이 높습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Lian Li",
+        "model": "UNI FAN TL LCD FLEX 120",
+        "timestamp": "02:58",
+        "t": 178,
+        "sentiment": "긍정",
+        "evaluation": "LCD가 탑재되어 다양한 정보 및 커스텀 이미지를 표시할 수 있는 고급 시스템 팬입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Arctic",
+        "model": "P12 Pro PST",
+        "timestamp": "03:08",
+        "t": 188,
+        "sentiment": "긍정",
+        "evaluation": "케이스 하단 흡기용으로 가성비와 쿨링 성능이 우수한 120mm 팬 3개가 사용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "AORUS 지포스 RTX 5080 XTREME 워터포스 D7 16GB",
+        "timestamp": "05:38",
+        "t": 338,
+        "sentiment": "긍정",
+        "evaluation": "일체형 수랭 방식이라 온도가 매우 착한 최상급 그래픽카드이나, 케이블 일체형 구조와 간헐적인 재고 부족이 아쉬운 점으로 언급되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "재고가 귀해 영상 업로드 시점 문의 시 품절일 가능성이 높은 제품",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "HYTE",
+        "model": "Y70 Touch Infinite",
+        "timestamp": "09:00",
+        "t": 540,
+        "sentiment": "긍정",
+        "evaluation": "전면 모서리 통합 터치스크린 LCD로 튜닝 끝판왕 감성을 자랑하는 프리미엄 어항 케이스입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "SuperFlower",
+        "model": "SF-1000F14XP LEADEX VII PRO PLATINUM ATX3.1",
+        "timestamp": "16:46",
+        "t": 1006,
+        "sentiment": "긍정",
+        "evaluation": "플래티넘 등급의 고효율 1000W 파워서플라이로 하이엔드 시스템의 전력을 안정적으로 공급합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "기타",
+        "brand": "Lian Li",
+        "model": "STRIMER WIRELESS 24핀 + EDGE HUB V2",
+        "timestamp": "16:09",
+        "t": 969,
+        "sentiment": "중립",
+        "evaluation": "무선 방식으로 선 정리는 깔끔해졌으나 허브 및 전원 케이블 결착에 손이 많이 간다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "티와이 시스템은 800만 원대 이상의 초고가 하이엔드 튜닝 쇼케이스 PC 조립 수요가 꾸준한 거래처이므로, 라이젠 7 9800X3D CPU의 안정적인 물량 공급 및 패키지 번들 제안이 유효합니다.",
+      "화려한 어항 케이스 및 LCD 커스텀 튜닝을 중시하므로, 대원씨티에스 취급 브랜드 중 NZXT H시리즈/Kraken 엘리트 쿨러 라인업이나 ASUS ROG 시리즈 하이엔드 보드/글카의 대안 견적 제안을 시도해볼 만합니다.",
+      "워터포스나 수랭 일체형 글카는 재고 확보가 매우 어렵다고 직접 언급했으므로, 향후 고성능 수랭/플래그십 그래픽카드(ASUS ROG Strix/Matrix 등) 입고 시 사전 선점 및 입고 알림을 제공하면 거래 신뢰도를 크게 높일 수 있습니다."
+    ],
+    "trend_tags": [
+      "9800X3D",
+      "RTX5080워터포스",
+      "HYTEY70터치",
+      "어로스감성",
+      "블랙골드PC",
+      "하이엔드조립PC",
+      "리안리하이드로시프트"
+    ]
+  }
+}

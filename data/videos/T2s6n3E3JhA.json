@@ -1,0 +1,46 @@
+{
+  "id": "T2s6n3E3JhA",
+  "title": "메인보드는 몇겹일까?",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-14T04:51:00+00:00",
+  "analyzed_at": "2026-12-15T19:05:17+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 4133,
+  "analysis": {
+    "summary": "영상에서는 메인보드가 단일 기판이 아닌 여러 겹의 레이어로 구성되어 있다는 PC 상식을 설명합니다. 메인보드는 보통 8~10겹(레이어)으로 이루어져 있으며, 배선 간의 신호 간섭을 방지하기 위해 층 구조로 제작된다고 전합니다. 작업대 위에는 GIGABYTE AORUS 시리즈 메인보드 박스와 그래픽카드 박스 등이 놓여 있습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "key_points": [
+      "메인보드는 한 판이 아니라 8~10겹(레이어)의 다층 기판 구조로 되어 있음",
+      "회로와 전선이 많아 신호 간섭(노이즈)을 방지하기 위해 층 구조를 사용함"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "AORUS 시리즈 메인보드",
+        "timestamp": "00:03",
+        "t": 3,
+        "sentiment": "중립",
+        "evaluation": "메인보드 기판의 두께와 레이어 구조를 설명하는 예시 제품으로 보여줍니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "브이로그 및 쇼츠 형태로 PC 부품 기초 상식 및 꿀팁 콘텐츠를 자주 제작하므로, PCB 레이어 설계(예: 8레이어/2온스 구리 기판 등)가 우수한 대원씨티에스 취급 메인보드(ASUS, ASRock) 제품의 기술적 특장점을 콘텐츠 소재로 제안해볼 수 있습니다.",
+      "B850 등 최신 메인보드 관련 해시태그를 활용하고 있으므로 신규 칩셋 메인보드 입고 시 쇼츠 촬영용 샘플 대여나 프로모션을 연계하면 효과적인 홍보가 가능합니다."
+    ],
+    "trend_tags": [
+      "메인보드",
+      "PCB레이어",
+      "컴퓨터조립",
+      "PC상식",
+      "B850"
+    ]
+  }
+}

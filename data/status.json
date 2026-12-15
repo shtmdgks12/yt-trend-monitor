@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-14T16:50:21+09:00",
+  "last_run": "2026-12-15T19:02:52+09:00",
   "channels": [
     {
       "name": "영재컴퓨터",
@@ -7,8 +7,8 @@
       "ok": true,
       "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
       "title": "YJMOD x 영재컴퓨터",
-      "via": "채널 페이지",
-      "latest": "2026-12-01T07:50:58.144171+00:00",
+      "via": "RSS",
+      "latest": "2026-11-30T09:42:05+00:00",
       "new": 0
     },
     {
@@ -17,8 +17,8 @@
       "ok": true,
       "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
       "title": "양컴",
-      "via": "채널 페이지",
-      "latest": "2026-11-30T07:51:35.853862+00:00",
+      "via": "RSS",
+      "latest": "2026-11-30T09:58:17+00:00",
       "new": 0
     },
     {
@@ -37,9 +37,9 @@
       "ok": true,
       "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
       "title": "고고싱컴퓨터",
-      "via": "채널 페이지",
-      "latest": "2026-12-13T07:52:25.258482+00:00",
-      "new": 0
+      "via": "RSS",
+      "latest": "2026-12-14T09:41:12+00:00",
+      "new": 1
     },
     {
       "name": "마인드피씨",
@@ -47,8 +47,8 @@
       "ok": true,
       "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
       "title": "마인드피씨",
-      "via": "채널 페이지",
-      "latest": "2026-12-12T07:53:03.128535+00:00",
+      "via": "RSS",
+      "latest": "2026-12-11T08:00:13+00:00",
       "new": 0
     },
     {
@@ -57,9 +57,9 @@
       "ok": true,
       "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
       "title": "추천하는남자",
-      "via": "채널 페이지",
-      "latest": "2026-12-12T07:53:40.855901+00:00",
-      "new": 0
+      "via": "RSS",
+      "latest": "2026-12-14T11:46:01+00:00",
+      "new": 1
     },
     {
       "name": "웰메이드컴퓨터",
@@ -67,8 +67,8 @@
       "ok": true,
       "channel_id": "UCH68EUyCP5Uv27gP-oucXCw",
       "title": "웰메이드컴퓨터 TV",
-      "via": "채널 페이지",
-      "latest": "2026-11-14T07:54:18.554787+00:00",
+      "via": "RSS",
+      "latest": "2026-11-18T11:00:31+00:00",
       "new": 0
     },
     {
@@ -77,23 +77,12 @@
       "ok": true,
       "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
       "title": "까망이컴퓨터",
-      "via": "채널 페이지",
-      "latest": "2026-12-12T07:54:56.400408+00:00",
-      "new": 1
+      "via": "RSS",
+      "latest": "2026-12-15T10:00:18+00:00",
+      "new": 4
     }
   ],
-  "analyzed": 0,
-  "errors": [
-    {
-      "id": "KGivKFfjtOo",
-      "title": "12월 11일  신생아 보실래유?",
-      "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The input token count exceeds the maximum number of tokens allowed (1048576); input token count: 1125938.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
-    },
-    {
-      "id": "QY5X685l3CQ",
-      "title": "이거 어떻게 하는거야",
-      "error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
-    }
-  ],
+  "analyzed": 6,
+  "errors": [],
   "queue": 0
 }

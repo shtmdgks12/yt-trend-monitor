@@ -1,0 +1,59 @@
+{
+  "id": "oA989u523Xo",
+  "title": "[까망이컴퓨터] 화이트 글카 추천",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-15T02:00:37+00:00",
+  "analyzed_at": "2026-12-15T19:14:55+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 5166,
+  "analysis": {
+    "summary": "화이트 그래픽카드 브랜드에 대한 견해를 밝히는 영상입니다. 과거에는 갤럭시와 이엠텍이 화이트 그래픽카드를 주로 제작했으나 현재는 컬러풀, 기가바이트, ASUS 등 다양한 브랜드에서 출시하고 있다고 설명합니다. 특히 화이트 그래픽카드 중에서는 ASUS 제품을 최고로 꼽으면서도, 영상에서 개봉 중인 컬러풀 제품 역시 디자인 완성도가 뛰어나다고 평가합니다.",
+    "video_type": "언박싱",
+    "sponsored": false,
+    "key_points": [
+      "과거 화이트 그래픽카드는 갤럭시와 이엠텍 위주였으나 현재는 컬러풀, 기가바이트, ASUS 등 선택지 다양화",
+      "화이트 그래픽카드 중 최고(갑)로는 ASUS 제품을 언급",
+      "컬러풀 화이트 그래픽카드 제품도 디자인 면에서 충분히 경쟁력 있다고 평가"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "화이트 그래픽카드",
+        "timestamp": "00:01",
+        "t": 1,
+        "sentiment": "긍정",
+        "evaluation": "화이트 그래픽카드 분야에서 독보적인 최고('갑') 브랜드로 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "COLORFUL",
+        "model": "iGame Ultra 화이트",
+        "timestamp": "00:05",
+        "t": 5,
+        "sentiment": "긍정",
+        "evaluation": "이 정도면 디자인적으로 충분히 먹어주는 만족스러운 제품이라고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "해당 거래처는 화이트 그래픽카드 중 ASUS 제품의 퀄리티와 상징성을 가장 높게 평가하고 있으므로, 대원씨티에스 유통 ASUS 화이트 라인업(ROG Strix White, TUF White 등)의 재고 및 프로모션을 적극 제안하기에 매우 적합합니다.",
+      "화이트 콘셉트 조립 PC 및 부품에 대한 관심이 높은 거래처이므로, 대원씨티에스 취급 브랜드 중 NZXT, 파워컬러(Hellhound White 등)의 화이트 PC 부품들을 패키지 형태로 연계 제안하면 긍정적인 반응을 얻을 수 있습니다."
+    ],
+    "trend_tags": [
+      "화이트그래픽카드",
+      "화이트감성",
+      "ASUS",
+      "컬러풀",
+      "PC조립"
+    ]
+  }
+}

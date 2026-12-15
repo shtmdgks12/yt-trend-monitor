@@ -1,0 +1,59 @@
+{
+  "id": "2yID09bJN8Y",
+  "title": "5080 비추 이유",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-15T10:00:18+00:00",
+  "analyzed_at": "2026-12-15T19:17:03+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 4439,
+  "analysis": {
+    "summary": "영상은 상단 패널을 유리로 교체할 수 있는 어항형 PC 케이스 키트를 소개합니다. 진행자는 상단을 유리로 덮을 경우 공기가 통하지 않아 열 배출이 원활하지 않다고 설명합니다. 이에 따라 발열량이 높은 차세대 고성능 그래픽카드인 RTX 5080에는 상단 유리 구성을 비추천하고, RTX 5090의 경우에는 절대 비추천한다고 강조합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "상단을 유리로 교체할 수 있는 어항 케이스 키트 소개",
+      "상단 유리 장착 시 통풍이 차단되어 내부 열 배출에 불리함",
+      "고발열 그래픽카드인 RTX 5080에는 비추천, RTX 5090에는 절대 비추천"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5080",
+        "timestamp": "00:02",
+        "t": 2,
+        "sentiment": "부정",
+        "evaluation": "상단이 유리로 막힌 어항 케이스 방식에서는 열이 잘 빠져나가지 않아 사용을 비추천한다고 평가함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5090",
+        "timestamp": "00:27",
+        "t": 27,
+        "sentiment": "부정",
+        "evaluation": "발열 해소가 중요한 상단 유리 밀폐형 케이스에서는 절대 장착을 비추천한다고 평가함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "해당 매장은 고발열 하이엔드 GPU(5080/5090) 견적 시 쿨링 및 공기 흐름을 매우 중요하게 고려하므로, 통풍 성능이 뛰어난 NZXT의 메시(Flow) 케이스 라인업을 적극 제안하기에 적합합니다.",
+      "RTX 50 시리즈 등 고발열 그래픽카드 장착을 염두에 둔 고객을 위해 강력한 쿨링 설루션을 갖춘 ASUS, MANLI 고성능 그래픽카드 및 NZXT 일체형 수랭 쿨러 번들 구성을 안내하면 효과적입니다."
+    ],
+    "trend_tags": [
+      "RTX5080",
+      "RTX5090",
+      "어항케이스",
+      "PC쿨링",
+      "통풍이슈"
+    ]
+  }
+}

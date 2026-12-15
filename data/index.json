@@ -1,5 +1,282 @@
 [
   {
+    "id": "2yID09bJN8Y",
+    "title": "5080 비추 이유",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-15T10:00:18+00:00",
+    "analyzed_at": "2026-12-15T19:17:03+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "영상은 상단 패널을 유리로 교체할 수 있는 어항형 PC 케이스 키트를 소개합니다. 진행자는 상단을 유리로 덮을 경우 공기가 통하지 않아 열 배출이 원활하지 않다고 설명합니다. 이에 따라 발열량이 높은 차세대 고성능 그래픽카드인 RTX 5080에는 상단 유리 구성을 비추천하고, RTX 5090의 경우에는 절대 비추천한다고 강조합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "RTX5080",
+      "RTX5090",
+      "어항케이스",
+      "PC쿨링",
+      "통풍이슈"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5080",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5090",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "oA989u523Xo",
+    "title": "[까망이컴퓨터] 화이트 글카 추천",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-15T02:00:37+00:00",
+    "analyzed_at": "2026-12-15T19:14:55+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "화이트 그래픽카드 브랜드에 대한 견해를 밝히는 영상입니다. 과거에는 갤럭시와 이엠텍이 화이트 그래픽카드를 주로 제작했으나 현재는 컬러풀, 기가바이트, ASUS 등 다양한 브랜드에서 출시하고 있다고 설명합니다. 특히 화이트 그래픽카드 중에서는 ASUS 제품을 최고로 꼽으면서도, 영상에서 개봉 중인 컬러풀 제품 역시 디자인 완성도가 뛰어나다고 평가합니다.",
+    "video_type": "언박싱",
+    "sponsored": false,
+    "tags": [
+      "화이트그래픽카드",
+      "화이트감성",
+      "ASUS",
+      "컬러풀",
+      "PC조립"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "화이트 그래픽카드",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "COLORFUL",
+        "model": "iGame Ultra 화이트",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "Ly6cVzzEAEM",
+    "title": "AORUS! HYTE Y70 TOUCH 블랙골드 감성 끝판왕 어항케이스 컴퓨터 깔끔하게 조립해드렸습니다. 9800X3D RTX5080 XTREME",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-14T11:46:01+00:00",
+    "analyzed_at": "2026-12-15T19:10:11+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "AMD 라이젠 7 9800X3D와 기가바이트 지포스 RTX 5080 XTREME 워터포스를 탑재한 총 880만 원 상당의 초고사양 하이엔드 게이밍 PC 조립 영상입니다. HYTE Y70 터치 인피니트 어항 케이스와 리안리 HydroShift II 수랭 쿨러, 무선 스트리머 케이블 등을 활용하여 블랙·골드 테마의 어로스(AORUS) 감성을 완성했습니다. 워터포스 수랭 그래픽카드의 라디에이터는 측면 배기 구성을 추천하며, 꼼꼼한 선정리와 팬 허브 연결 팁을 상세히 공유합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "9800X3D",
+      "RTX5080워터포스",
+      "HYTEY70터치",
+      "어로스감성",
+      "블랙골드PC",
+      "하이엔드조립PC",
+      "리안리하이드로시프트"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "X870E AORUS ELITE X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "SK hynix",
+        "model": "Platinum P41 M.2 NVMe 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "ESSENCORE",
+        "model": "KLEVV DDR5-6000 CL30 CRAS V RGB 블랙 32GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Lian Li",
+        "model": "HydroShift II LCD-S 360TL",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Lian Li",
+        "model": "UNI FAN TL LCD FLEX 120",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Arctic",
+        "model": "P12 Pro PST",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "AORUS 지포스 RTX 5080 XTREME 워터포스 D7 16GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "HYTE",
+        "model": "Y70 Touch Infinite",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "SuperFlower",
+        "model": "SF-1000F14XP LEADEX VII PRO PLATINUM ATX3.1",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "기타",
+        "brand": "Lian Li",
+        "model": "STRIMER WIRELESS 24핀 + EDGE HUB V2",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "uV6j4NesDhU",
+    "title": "메인보드 고장 이유",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-14T10:00:23+00:00",
+    "analyzed_at": "2026-12-15T19:08:42+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "메인보드를 고정할 때 나사를 너무 세게 조이면 고장이 발생하는 원인을 설명하는 튜토리얼 쇼츠 영상입니다. 메인보드는 절연층과 구리 회로선, 접지(그라운드)층이 여러 겹으로 겹쳐진 다층 기판 구조로 이루어져 있습니다. 나사를 과도한 힘으로 조일 경우 내부 절연층이 눌려 회로선 간에 합선(쇼트)이 발생해 컴퓨터가 작동하지 않을 수 있으므로 적당한 힘으로 조여야 한다고 당부합니다.",
+    "video_type": "튜토리얼",
+    "sponsored": false,
+    "tags": [
+      "메인보드조립",
+      "쇼트방지",
+      "컴퓨터조립팁",
+      "다층PCB",
+      "조립주의사항"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "AORUS",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "COLORFUL",
+        "model": "GeForce RTX 5070 Ti",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "6TbH4Tbkd2U",
+    "title": "출장 조립 중 갑자기 발생한 쿨러 소음",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-14T09:41:12+00:00",
+    "analyzed_at": "2026-12-15T19:06:48+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "출장 컴퓨터 조립 현장에서 발생한 쿨링팬 소음 문제와 해결 팁을 다룬 쇼츠 영상입니다. 조립 후 전원을 켰을 때 팬에서 발생하는 소음이 무조건 부품 불량 때문은 아니라고 설명합니다. 팬 고정 나사를 양쪽에서 과도하게 꽉 조이면 블레이드와 프레임이 간섭되어 소음이 발생할 수 있습니다. 나사를 살짝 풀어주는 것만으로도 간섭 소음이 해결되는 모습을 보여줍니다.",
+    "video_type": "튜토리얼",
+    "sponsored": false,
+    "tags": [
+      "출장조립",
+      "쿨러소음",
+      "팬간섭",
+      "조립팁",
+      "트러블슈팅"
+    ],
+    "products": []
+  },
+  {
+    "id": "T2s6n3E3JhA",
+    "title": "메인보드는 몇겹일까?",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-14T04:51:00+00:00",
+    "analyzed_at": "2026-12-15T19:05:17+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "영상에서는 메인보드가 단일 기판이 아닌 여러 겹의 레이어로 구성되어 있다는 PC 상식을 설명합니다. 메인보드는 보통 8~10겹(레이어)으로 이루어져 있으며, 배선 간의 신호 간섭을 방지하기 위해 층 구조로 제작된다고 전합니다. 작업대 위에는 GIGABYTE AORUS 시리즈 메인보드 박스와 그래픽카드 박스 등이 놓여 있습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "메인보드",
+      "PCB레이어",
+      "컴퓨터조립",
+      "PC상식",
+      "B850"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "AORUS 시리즈 메인보드",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "c94_Q4ErJRU",
     "title": "컴퓨터 가격 떨어지면 산다고요?",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",

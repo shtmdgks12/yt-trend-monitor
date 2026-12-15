@@ -1,0 +1,59 @@
+{
+  "id": "uV6j4NesDhU",
+  "title": "메인보드 고장 이유",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-14T10:00:23+00:00",
+  "analyzed_at": "2026-12-15T19:08:42+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 9056,
+  "analysis": {
+    "summary": "메인보드를 고정할 때 나사를 너무 세게 조이면 고장이 발생하는 원인을 설명하는 튜토리얼 쇼츠 영상입니다. 메인보드는 절연층과 구리 회로선, 접지(그라운드)층이 여러 겹으로 겹쳐진 다층 기판 구조로 이루어져 있습니다. 나사를 과도한 힘으로 조일 경우 내부 절연층이 눌려 회로선 간에 합선(쇼트)이 발생해 컴퓨터가 작동하지 않을 수 있으므로 적당한 힘으로 조여야 한다고 당부합니다.",
+    "video_type": "튜토리얼",
+    "sponsored": false,
+    "key_points": [
+      "메인보드 나사를 과도하게 세게 조이면 기판 손상 및 쇼트(합선)로 고장 발생 가능",
+      "메인보드는 절연층, 구리 배선층, 그라운드(접지)층이 겹겹이 쌓인 다층 PCB 구조",
+      "과도한 조임 토크로 인해 내부 배선이 눌려 단락이 발생하지 않도록 조립 시 주의 필요"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "AORUS",
+        "timestamp": "00:03",
+        "t": 3,
+        "sentiment": "중립",
+        "evaluation": "기판 다층 구조 및 나사 체결 시연용 제품으로 화면에 노출되었으며 별도의 제품 성능 평가는 다루지 않음.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "COLORFUL",
+        "model": "GeForce RTX 5070 Ti",
+        "timestamp": "00:00",
+        "t": 0,
+        "sentiment": "중립",
+        "evaluation": "작업대 배경에 패키지 박스로 노출되었으며 별도 언급이나 평가는 없음.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "실제 조립 현장에서 발생하는 기판 손상 및 쇼트 주의점을 다루는 채널이므로, 당사 취급 메인보드(ASUS, ASRock)의 견고한 고다층 PCB 설계 및 조립 편의 기능(EZ-Latch 등)을 홍보 포인트로 어필해 협업 콘텐츠 제안 가능",
+      "메인보드 조립 불량/과토크 파손 관련 AS 처리 기준과 대원씨티에스의 안정적인 공식 사후지원 혜택을 안내하며 거래처 신뢰 구축 필요"
+    ],
+    "trend_tags": [
+      "메인보드조립",
+      "쇼트방지",
+      "컴퓨터조립팁",
+      "다층PCB",
+      "조립주의사항"
+    ]
+  }
+}
