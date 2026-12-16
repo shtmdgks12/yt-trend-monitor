@@ -1,0 +1,109 @@
+{
+  "id": "2KfIPYdDLK4",
+  "title": "5060Ti 8GB vs 9060XT 16GB 뭐가 더 좋은 선택일까요? // 고고싱 라이브 QNA",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-15T10:57:15.522025+00:00",
+  "analyzed_at": "2026-12-16T15:02:06+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 27643,
+  "analysis": {
+    "summary": "라이브 Q&A 방송 하이라이트로, 가상의 차세대/미출시 네이밍을 섞어 그래픽카드 VRAM 용량(8GB vs 16GB)에 따른 게임별 선택 기준을 설명했습니다. 또한 디램리스 SSD(삼성 990 EVO Plus)에 대한 평가와 예산에 맞춘 구매 기준, 콜 오브 듀티 플레이를 위한 고사양 CPU/GPU 추천 견적(9800X3D, 7800X3D 등)을 다루었습니다. 마지막으로 에즈락(ASRock) 메인보드의 과거 실험적 이미지와 최근 AM5 플랫폼에서의 이슈로 인한 소비자 인식에 대해 설명했습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "key_points": [
+      "플레이하는 게임 종류와 옵션 설정에 따라 그래픽카드 VRAM 용량(8GB vs 16GB) 선택 기준이 달라짐",
+      "디램리스 SSD(삼성 990 EVO Plus)는 예산이 한정적이고 특성을 알고 대비한다면 충분히 사용할 수 있음",
+      "콜 오브 듀티 등 서양 FPS 게임은 라데온 그래픽카드와의 궁합이 좋으며, QHD 플레이용으로 고성능 CPU/GPU 조합 추천",
+      "ASRock 메인보드는 과거 참신한 시도로 '연구소'라는 호평을 받았으나, 최근 AM5 보드 이슈로 인식이 저하된 측면이 있음"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "RTX 5060 Ti 8GB",
+        "timestamp": "00:20",
+        "t": 20,
+        "sentiment": "중립",
+        "evaluation": "배그, 오버워치, 롤 등 일반 게임에는 충분하지만, 고사양 AAA 게임 풀옵션이나 레이 트레이싱 적용 시 VRAM 8GB가 부족할 수 있다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "일반 온라인 게임 위주라면 괜찮은 선택지",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "RX 9060 XT 16GB",
+        "timestamp": "01:06",
+        "t": 66,
+        "sentiment": "긍정",
+        "evaluation": "포르자 호라이즌 등 고사양 및 높은 VRAM을 요구하는 패키지 게임을 구동할 때 16GB 용량 덕분에 더 유리하다고 언급했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 EVO Plus 1TB",
+        "timestamp": "02:27",
+        "t": 147,
+        "sentiment": "중립",
+        "evaluation": "디램리스 제품이라 아쉬운 점은 맞지만, 예산이 한정적인 상황에서 특성을 이해하고 대비한다면 나쁘지 않은 선택이라고 설명했습니다.",
+        "price_mentioned": "",
+        "value_comment": "예산 제약이 있을 때 선택할 수 있는 대안",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "03:05",
+        "t": 185,
+        "sentiment": "긍정",
+        "evaluation": "모던워페어 등 고사양 FPS 게임을 QHD 환경에서 원활하게 구동하기 위한 추천 CPU로 제시되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "03:13",
+        "t": 193,
+        "sentiment": "긍정",
+        "evaluation": "예산을 조금 낮춰 구성할 때 여전히 훌륭한 게임 성능을 발휘하는 대안 CPU로 추천했습니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비와 예산 조절을 위한 추천",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "AM5 메인보드",
+        "timestamp": "04:12",
+        "t": 252,
+        "sentiment": "부정",
+        "evaluation": "과거 실험적인 설계로 호평받았으나 최근 AM5 보드에서 발생한 이슈로 인해 소비자들 사이에서 이미지가 다소 깎였다고 언급했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "ASRock 메인보드에 대한 소비자의 부정적 인식을 불식시키기 위해, 대원씨티에스의 신속한 AS 보증 정책 및 최신 바이오스 안정성 업데이트 현황을 거래처에 안내할 필요가 있습니다.",
+      "FPS 게임 유저 대상 견적 상담 시 라데온 그래픽카드(PowerColor 등)와 AMD Ryzen X3D CPU(7800X3D, 9800X3D) 번들 프로모션을 제안하여 100~200만원대 게이밍 PC 견적으로 유도하기 적합합니다.",
+      "디램리스 SSD에 대한 고객 거부감이 있을 수 있으므로, 안정성과 성능을 겸비한 당사 유통 SSD 라인업(Crucial/SanDisk/Kingston 등)을 대안으로 제안하는 영업 전략이 유효합니다."
+    ],
+    "trend_tags": [
+      "VRAM용량",
+      "디램리스SSD",
+      "FPS추천견적",
+      "X3D프로세서",
+      "ASRock메인보드"
+    ]
+  }
+}

@@ -1,5 +1,172 @@
 [
   {
+    "id": "tty3oqBwJxo",
+    "title": "지금 주목해야 할 PC콤포넌트 ep.6 - 가구처럼 사용할 수 있는 고급  PC케이스 fractal Design Summit",
+    "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
+    "channel_name": "영재컴퓨터",
+    "published": "2026-12-15T11:40:44+00:00",
+    "analyzed_at": "2026-12-16T15:04:06+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "프랙탈 디자인의 최신 프리미엄 PC 케이스 'Summit' 시리즈(특히 Summit Ambience Blackout TG Light Tint)의 원목 디자인, 확장성, 쿨링 성능을 분석하고 실제 하이엔드 시스템을 빌드한 영상입니다. 리얼 원목 마감과 전면 ARGB 간접 조명으로 가구 같은 인테리어 효과를 내지만, 35만 원대의 고가에도 후면 팬과 RGB 컨트롤러가 미포함된 점은 단점으로 지적되었습니다. 게이머스 넥서스 벤치마크 기준 쿨링 성능은 동사 Meshify 3보다 소폭 열세이나 데스크테리어 감성을 중시한다면 훌륭한 선택지이며, 빌드에는 AMD 라이젠 7 9800X3D와 ASUS RTX 5080, ASUS TUF B850M 메인보드가 사용되었습니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "tags": [
+      "프랙탈디자인",
+      "Summit",
+      "우드케이스",
+      "RTX5080",
+      "9800X3D",
+      "B850",
+      "TUF메인보드",
+      "데스크테리어"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "Fractal Design",
+        "model": "Summit Ambience Blackout TG Light Tint",
+        "sentiment": "긍정",
+        "price_mentioned": "359,000원 (최저가 표기 365,440원)",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Fractal Design",
+        "model": "Summit Blackout TG Light Tint",
+        "sentiment": "긍정",
+        "price_mentioned": "299,000원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "PRIME GeForce RTX 5080 OC 16GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B850M-PLUS WIFI7",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Cooler Master",
+        "model": "MasterLiquid 360 Atmos II Stealth",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "AGI",
+        "model": "DDR5-6000 CL30 TURBOJET 32GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Western Digital",
+        "model": "WD BLACK SN850X 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Cooler Master",
+        "model": "ELITE GOLD 1000W",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "2KfIPYdDLK4",
+    "title": "5060Ti 8GB vs 9060XT 16GB 뭐가 더 좋은 선택일까요? // 고고싱 라이브 QNA",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-15T10:57:15.522025+00:00",
+    "analyzed_at": "2026-12-16T15:02:06+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "라이브 Q&A 방송 하이라이트로, 가상의 차세대/미출시 네이밍을 섞어 그래픽카드 VRAM 용량(8GB vs 16GB)에 따른 게임별 선택 기준을 설명했습니다. 또한 디램리스 SSD(삼성 990 EVO Plus)에 대한 평가와 예산에 맞춘 구매 기준, 콜 오브 듀티 플레이를 위한 고사양 CPU/GPU 추천 견적(9800X3D, 7800X3D 등)을 다루었습니다. 마지막으로 에즈락(ASRock) 메인보드의 과거 실험적 이미지와 최근 AM5 플랫폼에서의 이슈로 인한 소비자 인식에 대해 설명했습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "VRAM용량",
+      "디램리스SSD",
+      "FPS추천견적",
+      "X3D프로세서",
+      "ASRock메인보드"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "RTX 5060 Ti 8GB",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "RX 9060 XT 16GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 EVO Plus 1TB",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "AM5 메인보드",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "2yID09bJN8Y",
     "title": "5080 비추 이유",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
