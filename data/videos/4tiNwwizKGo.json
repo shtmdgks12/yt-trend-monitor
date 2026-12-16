@@ -1,0 +1,110 @@
+{
+  "id": "4tiNwwizKGo",
+  "title": "[까망이컴퓨터] 초가성비 사무용 PC",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-16T10:00:28+00:00",
+  "analyzed_at": "2026-12-17T02:20:02+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 33983,
+  "analysis": {
+    "summary": "까망이컴퓨터에서 70만 원 예산의 초가성비 사무 및 주식용 PC 2대를 조립하는 과정을 다룬 영상입니다. 인텔 F 시리즈 CPU에 GIGABYTE H610M 보드, GT 730 그래픽카드, 컬러풀 256GB SSD, 마하 III 500W 파워, 아이구주 미니 케이스 등으로 구성했습니다. 저가형 엔트리 부품 위주로 구성되어 배틀그라운드 같은 고사양 게임에는 부적합하지만 리그 오브 레전드 및 일반 사무/주식 거래용으로는 충분한 성능을 냅니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "70만 원대 저예산 사무 및 주식용 초가성비 PC 조립",
+      "GIGABYTE H610M 보드와 GT 730 외장 그래픽카드 조합 구성",
+      "게임 목적 고객에게는 중고 그래픽카드(GTX 1650/RTX 2060 이상) 또는 상위 사양 권장",
+      "컴팩트한 아이구주 상단 파워 케이스를 활용한 선정리 및 조립"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "H610M H V2 DDR4",
+        "timestamp": "00:44",
+        "t": 44,
+        "sentiment": "긍정",
+        "evaluation": "저가 견적에 맞춘 보드로, 8페이즈 전원부를 갖춰 60~65W급 CPU를 구동하는 데 전혀 무리가 없습니다.",
+        "price_mentioned": "",
+        "value_comment": "70만 원 견적에 맞춘 보급형 가성비 보드",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce GT 730",
+        "timestamp": "00:54",
+        "t": 54,
+        "sentiment": "중립",
+        "evaluation": "성능은 매우 떨어지고 QHD 해상도 정도만 지원하지만 기본 사무 및 화면 출력용으로는 문제없이 동작합니다.",
+        "price_mentioned": "",
+        "value_comment": "초저가 사무용 세팅용 그래픽카드",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "Samsung",
+        "model": "DDR4",
+        "timestamp": "01:08",
+        "t": 68,
+        "sentiment": "긍정",
+        "evaluation": "SEC 칩셋이 탑재된 삼성 정품 메모리로 3년 워런티를 제공합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "옵티머스",
+        "model": "MACH III 500K 83+",
+        "timestamp": "01:21",
+        "t": 81,
+        "sentiment": "중립",
+        "evaluation": "83+ 자체 인증을 표기한 500W 정격 파워입니다.",
+        "price_mentioned": "",
+        "value_comment": "저예산 견적용 보급형 파워",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "아이구주",
+        "model": "HATCH M10",
+        "timestamp": "01:53",
+        "t": 113,
+        "sentiment": "긍정",
+        "evaluation": "컴팩트한 크기의 상단 파워 장착 방식 보급형 케이스입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Colorful",
+        "model": "NVMe M.2 256GB",
+        "timestamp": "01:59",
+        "t": 119,
+        "sentiment": "긍정",
+        "evaluation": "PCIe 3.0 규격의 256GB SSD로 가벼운 게임과 사무용에 적합하며 용량이 더 필요할 경우 500GB를 권장합니다.",
+        "price_mentioned": "",
+        "value_comment": "저예산 사무용에 맞춘 보급형 용량",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "초가성비 사무용 PC 수요가 꾸준히 발생하는 매장이므로, 단가 경쟁력이 있는 ASRock 보급형 메인보드나 Kingston NVMe SSD 라인업을 대안으로 제안하기 적합합니다.",
+      "외장 그래픽(GT 730 등)을 추가하는 대신 내장 그래픽 성능이 뛰어난 AMD 라이젠 APU(G 시리즈) 기반 견적 구성을 제안하면 부품 간소화 및 마진 개선에 도움이 될 수 있습니다.",
+      "워런티(AS 3년 등)를 신경 쓰는 성향이 확인되므로 대원씨티에스 정품 유통 제품의 확실한 사후 지원 혜택을 강조한 영업 접근이 효과적입니다."
+    ],
+    "trend_tags": [
+      "사무용PC",
+      "초가성비견적",
+      "H610M",
+      "GT730",
+      "주식용PC",
+      "조립PC"
+    ]
+  }
+}

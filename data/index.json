@@ -1,5 +1,76 @@
 [
   {
+    "id": "4tiNwwizKGo",
+    "title": "[까망이컴퓨터] 초가성비 사무용 PC",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-16T10:00:28+00:00",
+    "analyzed_at": "2026-12-17T02:20:02+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "까망이컴퓨터에서 70만 원 예산의 초가성비 사무 및 주식용 PC 2대를 조립하는 과정을 다룬 영상입니다. 인텔 F 시리즈 CPU에 GIGABYTE H610M 보드, GT 730 그래픽카드, 컬러풀 256GB SSD, 마하 III 500W 파워, 아이구주 미니 케이스 등으로 구성했습니다. 저가형 엔트리 부품 위주로 구성되어 배틀그라운드 같은 고사양 게임에는 부적합하지만 리그 오브 레전드 및 일반 사무/주식 거래용으로는 충분한 성능을 냅니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "사무용PC",
+      "초가성비견적",
+      "H610M",
+      "GT730",
+      "주식용PC",
+      "조립PC"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "H610M H V2 DDR4",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce GT 730",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "Samsung",
+        "model": "DDR4",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "옵티머스",
+        "model": "MACH III 500K 83+",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "아이구주",
+        "model": "HATCH M10",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Colorful",
+        "model": "NVMe M.2 256GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "tty3oqBwJxo",
     "title": "지금 주목해야 할 PC콤포넌트 ep.6 - 가구처럼 사용할 수 있는 고급  PC케이스 fractal Design Summit",
     "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
@@ -163,6 +234,45 @@
         "sentiment": "부정",
         "price_mentioned": "",
         "is_our_brand": true
+      }
+    ]
+  },
+  {
+    "id": "Q8gJ5VttUBs",
+    "title": "디램리스 SSD 사면 안 된다고요?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-15T10:01:07+00:00",
+    "analyzed_at": "2026-12-17T02:12:58+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "삼성 990 EVO Plus 1TB를 구매한 고객이 커뮤니티에서 디램리스 제품이라며 비판받아 990 PRO로 교체해야 하는지 묻는 질문에 대한 답변 영상입니다. 진행자는 객관적으로 990 EVO Plus가 디램 탑재 상위 모델 대비 아쉬운 것은 맞지만 무조건 나쁜 것은 아니라고 설명합니다. 예산이 한정적인 상황에서는 디램리스 제품도 충분한 선택지가 될 수 있으며, 데이터 백업 등 사용 습관을 잘 들이면 문제없이 사용할 수 있다고 조언합니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "디램리스",
+      "DRAM-less",
+      "990EVOPlus",
+      "990PRO",
+      "가성비SSD",
+      "고고싱컴퓨터"
+    ],
+    "products": [
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 EVO Plus",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
       }
     ]
   },
