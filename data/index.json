@@ -1,5 +1,150 @@
 [
   {
+    "id": "kCnUrQkXLbw",
+    "title": "12월 월간견적 (풀자막) 저 곧 자사몰 오픈합니다!!",
+    "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+    "channel_name": "신성조의 pc공방",
+    "published": "2026-12-17T02:14:32+00:00",
+    "analyzed_at": "2026-12-18T07:03:25+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "신성조 채널에서 2024년 12월(1월까지 참조 가능한) PC 월간 견적 가이드라인과 함께 자사몰 오픈 예정 소식을 전했습니다. 사무용 PC(80~120만 원대)부터 게임 입문용(160만 원대), 가정용 표준(240~260만 원대), 작업 및 고사양 게이밍(330~600만 원대), 1500만 원 이상의 초고사양/꿈의 PC 견적까지 상세하게 다루었습니다. 특히 불량률이 낮고 검증된 부품(CPU, 메인보드, SSD, 파워 등) 위주로 추천하며 가성비와 안정성을 최우선으로 분석했습니다. 대원씨티에스 취급 브랜드인 AMD CPU, ASUS 메인보드/그래픽카드, PowerColor 및 ASRock 라데온 그래픽카드, SanDisk SSD, NZXT 수랭쿨러 등이 주요 견적 핵심 부품으로 비중 있게 추천되었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "12월월간견적",
+      "7800X3D",
+      "9800X3D",
+      "SanDiskOptimusGXPRO",
+      "RX9070",
+      "신성조자사몰",
+      "B650M보드추천",
+      "가성비PC"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 8600G",
+        "sentiment": "긍정",
+        "price_mentioned": "28만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "35만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "70만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME H610M-A D4",
+        "sentiment": "긍정",
+        "price_mentioned": "11만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B650M-PLUS II",
+        "sentiment": "긍정",
+        "price_mentioned": "23~24만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME B860M-A",
+        "sentiment": "긍정",
+        "price_mentioned": "18~19만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG STRIX B860-G GAMING WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "28~29만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ProArt B850-CREATOR WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "42~43만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "POWERCOLOR",
+        "model": "Radeon RX 7600 Fighter",
+        "sentiment": "긍정",
+        "price_mentioned": "48만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "DUAL Radeon RX 7600 EVO",
+        "sentiment": "긍정",
+        "price_mentioned": "48만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASRock",
+        "model": "Radeon RX 9070 Challenger",
+        "sentiment": "긍정",
+        "price_mentioned": "117~125만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "PRIME Radeon RX 9070 EVO",
+        "sentiment": "긍정",
+        "price_mentioned": "120만원대 초반",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SANDISK",
+        "model": "Optimus GX PRO M.2 NVMe",
+        "sentiment": "긍정",
+        "price_mentioned": "33~35만원대 (1TB)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "Kraken 360 Plus",
+        "sentiment": "긍정",
+        "price_mentioned": "30만원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "H5 Flow (2024)",
+        "sentiment": "긍정",
+        "price_mentioned": "8만원대 초반",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "E9Pppsx_mH0",
     "title": "고고싱컴퓨터의 기본 조립 및 선정리 수준",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",

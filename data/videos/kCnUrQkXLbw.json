@@ -1,0 +1,222 @@
+{
+  "id": "kCnUrQkXLbw",
+  "title": "12월 월간견적 (풀자막) 저 곧 자사몰 오픈합니다!!",
+  "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+  "channel_name": "신성조의 pc공방",
+  "published": "2026-12-17T02:14:32+00:00",
+  "analyzed_at": "2026-12-18T07:03:25+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 685869,
+  "analysis": {
+    "summary": "신성조 채널에서 2024년 12월(1월까지 참조 가능한) PC 월간 견적 가이드라인과 함께 자사몰 오픈 예정 소식을 전했습니다. 사무용 PC(80~120만 원대)부터 게임 입문용(160만 원대), 가정용 표준(240~260만 원대), 작업 및 고사양 게이밍(330~600만 원대), 1500만 원 이상의 초고사양/꿈의 PC 견적까지 상세하게 다루었습니다. 특히 불량률이 낮고 검증된 부품(CPU, 메인보드, SSD, 파워 등) 위주로 추천하며 가성비와 안정성을 최우선으로 분석했습니다. 대원씨티에스 취급 브랜드인 AMD CPU, ASUS 메인보드/그래픽카드, PowerColor 및 ASRock 라데온 그래픽카드, SanDisk SSD, NZXT 수랭쿨러 등이 주요 견적 핵심 부품으로 비중 있게 추천되었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "유튜브 채널 8년 만에 별도 자사몰을 오픈할 예정이며, 자체 검증된 견적과 조립 품질 위주로 판매 예정",
+      "사무용 및 기본 게임용에서 인텔 14100/14400F 및 AMD 라이젠 8600G의 포지셔닝 분석",
+      "게이밍에서는 7800X3D와 9800X3D가 압도적인 프레임 방어 성능으로 시장 표준으로 추천됨",
+      "SSD 시장에서 저가형 D램리스 부품의 불량 이슈를 경고하며, 가성비 1티어 대안으로 SanDisk Optimus GX PRO(WD 라이선스 종료에 따른 네이밍 변경 모델)를 적극 추천",
+      "그래픽카드는 RTX 5070 Ti, 5080 등 엔비디아 모델과 함께 가성비 대안으로 라데온 RX 7600, RX 9060 XT, RX 9070/9070 XT 라인업 추천"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 8600G",
+        "timestamp": "16:32",
+        "t": 992,
+        "sentiment": "긍정",
+        "evaluation": "강력한 라데온 760M 내장그래픽을 탑재하여 별도 외장 그래픽 없이 롤, 오버워치, 발로란트 및 고용량 작업이 가능한 고성능 사무/캐주얼 PC용으로 최적입니다.",
+        "price_mentioned": "28만원대",
+        "value_comment": "8500G 대비 코어 구성이 우수하고 8700G 대비 가성비가 가장 뛰어남",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "37:42",
+        "t": 2262,
+        "sentiment": "긍정",
+        "evaluation": "경쟁사 어떤 상위 CPU와 비교해도 게이밍 최저 프레임 방어력이 월등하며, 가격 안정화로 현시점 가장 추천하는 게이밍 CPU입니다.",
+        "price_mentioned": "35만원대",
+        "value_comment": "가격 하락으로 가성비가 크게 향상되어 차세대 업그레이드 호환성까지 고려했을 때 최선의 선택",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "1:21:55",
+        "t": 4915,
+        "sentiment": "긍정",
+        "evaluation": "현존 최고의 게이밍 CPU로, 하이엔드 그래픽카드와 조합 시 3D V-Cache 기반의 극한의 프레임 성능을 제공합니다.",
+        "price_mentioned": "70만원대",
+        "value_comment": "최상위 게이밍 시스템 구축 시 필수적인 핵심 프로세서",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME H610M-A D4",
+        "timestamp": "06:27",
+        "t": 387,
+        "sentiment": "긍정",
+        "evaluation": "후면 10Gbps USB 포트, M.2 SSD 슬롯 2개, 전원부 방열판을 갖추어 엔트리 등급 중 내구성과 확장성이 뛰어납니다.",
+        "price_mentioned": "11만원대",
+        "value_comment": "초저가 H610 보드 대비 2~3만 원 비싸지만 전원부 방열판과 포트 구성으로 수명과 안정성이 우수함",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B650M-PLUS II",
+        "timestamp": "43:23",
+        "t": 2603,
+        "sentiment": "긍정",
+        "evaluation": "1100A가 넘는 강력한 전원부와 고급 사운드(ALC1220), 탄탄한 방열 설계를 갖춘 B650 최고의 명품 보드 중 하나입니다.",
+        "price_mentioned": "23~24만원대",
+        "value_comment": "상위 등급 메인보드에 필적하는 옵션과 최저 불량률을 자랑하여 업그레이드 고려 시 추천",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME B860M-A",
+        "timestamp": "46:37",
+        "t": 2797,
+        "sentiment": "긍정",
+        "evaluation": "인텔 200대 CPU의 높은 전력 소모를 안정적으로 버틸 수 있는 실속형 B860 메인보드입니다.",
+        "price_mentioned": "18~19만원대",
+        "value_comment": "초저가 Z보드나 구형 칩셋 대비 신형 전력 규격을 온전히 커버하는 가성비 모델",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG STRIX B860-G GAMING WIFI",
+        "timestamp": "65:41",
+        "t": 3941,
+        "sentiment": "긍정",
+        "evaluation": "화이트 감성에 B등급 메인보드 중 최강급 전원부, 최상위 사운드 칩셋 및 전원부 방열 설계를 지원하는 완성형 메인보드입니다.",
+        "price_mentioned": "28~29만원대",
+        "value_comment": "애매한 저가 Z890 보드로 가는 것보다 훨씬 안정적이고 완성도 높은 구성",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ProArt B850-CREATOR WIFI",
+        "timestamp": "85:55",
+        "t": 5155,
+        "sentiment": "긍정",
+        "evaluation": "대용량 ROM과 듀얼 GPU(PCIe x8+x8) 분배 지원, 듀얼 랜 포트를 갖추어 AI 로컬 연산 및 전문 창작 작업에 완벽히 부합합니다.",
+        "price_mentioned": "42~43만원대",
+        "value_comment": "40만 원 이하 보드 중 듀얼 그래픽카드 레인 분할과 작업 편의 옵션을 지원하는 유일무이한 모델",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "POWERCOLOR",
+        "model": "Radeon RX 7600 Fighter",
+        "timestamp": "29:16",
+        "t": 1756,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5060급의 성능을 발휘하면서 가격이 매우 저렴해 100만 원대 가성비 게이밍 견적의 핵심입니다.",
+        "price_mentioned": "48만원대",
+        "value_comment": "동급 엔비디아 모델 대비 가격 메리트가 높아 예산 절감에 최적",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "DUAL Radeon RX 7600 EVO",
+        "timestamp": "29:16",
+        "t": 1756,
+        "sentiment": "긍정",
+        "evaluation": "신뢰성 있는 쿨링 솔루션과 마감 완성도를 갖춘 보급형 FHD 풀옵션 게이밍 그래픽카드입니다.",
+        "price_mentioned": "48만원대",
+        "value_comment": "저렴한 가격에 탄탄한 쿨링과 내구성을 제공하는 가성비 모델",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASRock",
+        "model": "Radeon RX 9070 Challenger",
+        "timestamp": "91:07",
+        "t": 5467,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5070 대비 성능이 최대 10%가량 우수하면서도 가격 인상 폭이 적어 QHD 게이밍 입문용으로 극찬받았습니다.",
+        "price_mentioned": "117~125만원대",
+        "value_comment": "경쟁사 150만 원대 모델 대비 15~20만 원 이상 저렴하면서도 성능은 상회하여 가성비 1순위 추천",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "PRIME Radeon RX 9070 EVO",
+        "timestamp": "91:12",
+        "t": 5472,
+        "sentiment": "긍정",
+        "evaluation": "넉넉한 16GB VRAM과 우수한 방열판 구조를 갖추어 QHD 고주사율 게이밍을 원활하게 소화합니다.",
+        "price_mentioned": "120만원대 초반",
+        "value_comment": "상위 브랜드 네임밸류 대비 가격 거품이 적어 적극 추천",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SANDISK",
+        "model": "Optimus GX PRO M.2 NVMe",
+        "timestamp": "30:24",
+        "t": 1824,
+        "sentiment": "긍정",
+        "evaluation": "과거 WD SN850X와 동일한 고성능 컨트롤러 및 낸드를 사용한 리네이밍 모델로, 1티어급 신뢰성과 빠른 속도를 갖춘 이번 달 최고의 가성비 SSD입니다.",
+        "price_mentioned": "33~35만원대 (1TB)",
+        "value_comment": "삼성 990 PRO(44만 원대) 대비 10만 원 가까이 저렴하면서도 동급의 플래그십 성능을 제공하여 1순위 추천",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "Kraken 360 Plus",
+        "timestamp": "94:45",
+        "t": 5685,
+        "sentiment": "긍정",
+        "evaluation": "수랭쿨러 중 불량률이 가장 낮고 누수 보상 및 펌프 내구성이 압도적으로 검증된 최상위 쿨러입니다.",
+        "price_mentioned": "30만원대",
+        "value_comment": "수랭 누수가 불안한 하이엔드 시스템 유저가 안심하고 선택할 수 있는 1순위 안정성 모델",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "H5 Flow (2024)",
+        "timestamp": "75:26",
+        "t": 4526,
+        "sentiment": "긍정",
+        "evaluation": "NZXT 특유의 깔끔한 디자인과 0.7T 이상의 탄탄한 강판 두께, 5개의 기본 팬을 제공하는 어항형 입문 케이스입니다.",
+        "price_mentioned": "8만원대 초반",
+        "value_comment": "10만 원이 넘지 않는 가격에 뛰어난 마감과 쿨링 구조를 제공해 브랜드 가치 대비 가성비 우수",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "신성조 대표가 영상에서 'SanDisk Optimus GX PRO'를 WD SN850X의 동일 설계 모델로 상세 설명하며 990 PRO 대비 10만 원 저렴한 최강 가성비 1순위로 밀고 있으므로, 자사몰 오픈 일정에 맞춰 1TB/2TB 물량 패키지 공급 제안에 최적기입니다.",
+      "B850 및 B860 세대 전환기에서 ASUS의 ProArt B850-CREATOR(AI 듀얼 GPU 용도)와 TUF B650M-PLUS II가 매우 긍정적으로 언급되었으므로, 해당 보드 라인업의 안정적인 단가 및 버퍼 재고 지원을 협의하기 좋습니다.",
+      "RX 9070/9070 XT 및 RX 7600 라인업에서 ASRock Challenger와 PowerColor Fighter, ASUS DUAL이 엔비디아의 가격 폭등 대비 실질적 대안으로 1순위 추천되었으므로, 라데온 번들 프로모션 및 기획전 단독 물량 제안이 유효합니다.",
+      "신규 오픈하는 '신성조 자사몰'에 대원씨티에스 공식 유통 정품 배너 및 부품 공식 파트너십 구축을 추진하여, 유튜브 영상 노출과 판매몰 연동을 통한 B2B 납품 확대를 꾀할 수 있습니다."
+    ],
+    "trend_tags": [
+      "12월월간견적",
+      "7800X3D",
+      "9800X3D",
+      "SanDiskOptimusGXPRO",
+      "RX9070",
+      "신성조자사몰",
+      "B650M보드추천",
+      "가성비PC"
+    ]
+  }
+}

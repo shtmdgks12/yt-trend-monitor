@@ -123,7 +123,6 @@
         "2KfIPYdDLK4",
         "Q8gJ5VttUBs",
         "6TbH4Tbkd2U",
-        "NilfZ3lp6I4",
         "c94_Q4ErJRU",
         "r51qLlHPM3E",
         "hUKNyWQLvbw",
@@ -135,6 +134,7 @@
         "R1AyXsoapOA",
         "v3WKrblll1E",
         "1oDs9xiwSo0",
+        "NilfZ3lp6I4",
         "l7Wa9M5rFbA",
         "OfnyN53PnWQ",
         "oQ3rSM0TQJY",
@@ -374,28 +374,5 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": [
-    {
-      "id": "kCnUrQkXLbw",
-      "title": "12월 월간견적 (풀자막) 저 곧 자사몰 오픈합니다!!",
-      "published": "2026-12-17T02:14:32+00:00",
-      "channel_title": "신성조",
-      "description": "0:00 시작 및 자사몰 안내\n\n4:04 기본 사무용 PC (80~90만원대: 엑셀, 한글, 파워포인트, 인터넷 강의, 웹서핑, 매장 POS용)\n\n15:22 고성능 사무용 PC (120만원대: 고용량 엑셀, 포토샵, 라이트룸, CAD 도면 확인, 롤 등 저사양 게임)\n\n23:07 게임을 하기 위한 최소 견적 (160만원대: 롤, 오버워치2, 발로란트, 피파, 던파, 서든어택 등 중저사양 게임)\n\n36:45 가정용 표준 PC (245~265만원대: 배그, 와우, 로아, 아이온2, 명조 등 고사양 게임 FHD + 주식, 포토샵, 영상편집)\n\n1:02:06 작업용 표준 PC (330~600만원대: 주식 초단타, 영상편집, 작곡, 렌더링, 설계, 코딩, 로컬 AI 입문 등 다용도 PC)\n\n1:21:25 고사양 게이밍 PC (320~600만원 이상: QHD 게이밍, 4K 게이밍 입문, 게임 프레임 방어에 뛰어난 PC)\n\n1:37:54 인텔 최고급 PC (600~1500만원대: 전문가용 영상편집, 렌더링, AI 등 최상위 작업용 PC)\n\n1:51:33 AMD 최고급 PC (550~1600만원대: 최고급 게이밍, 4K 고주사율 게이밍, 작업과 게임을 모두 즐기는 최상위 PC)\n\n1:59:49 꿈의 게이밍 PC (2200만원대: 예산 제한 없는 최고급 4K 게이밍 PC)\n\n2:03:25 마무리 및 견적표 다운로드 안내",
-      "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
-      "channel_name": "신성조의 pc공방",
-      "attempts": 2,
-      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "NilfZ3lp6I4",
-      "title": "12/17 제 컴퓨터때문에 스트레스 받네요 ㅠ // 고고싱 컴퓨터 QNA 라이브",
-      "published": "2026-12-13T10:01:28+00:00",
-      "channel_title": "고고싱컴퓨터",
-      "description": "----------------------------------------------\n\n컴퓨터 견적, 트러블 질문 받습니다.\n\n투네이션후원 : https://toon.at/donate/gogosing\n\n----------------------------------------------",
-      "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
-      "channel_name": "고고싱컴퓨터",
-      "attempts": 1,
-      "last_error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The YouTube video cannot be processed: no supported video format is available for it.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
-    }
-  ]
+  "queue": []
 }
