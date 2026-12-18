@@ -1,0 +1,98 @@
+{
+  "id": "Rnu5_YOFGMk",
+  "title": "우리 업계에서는 미니입니다 (그런데 RTX PRO 6000이 장착)",
+  "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
+  "channel_name": "양컴",
+  "published": "2026-12-18T10:29:05+00:00",
+  "analyzed_at": "2026-12-18T21:41:50+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 15952,
+  "analysis": {
+    "summary": "영상은 고성능 2U 랙마운트 AI/딥러닝 서버 시스템의 언박싱, 부품 장착 및 구동 테스트를 다루고 있습니다. 듀얼 인텔 제온 6756E 프로세서와 256GB ECC/REG DDR5 메모리, 그리고 엔비디아의 최신 전문가용 GPU인 RTX PRO 6000 Blackwell D7 96GB 2장을 탑재했습니다. 스토리지는 삼성 PM9A3 U.2 NVMe 엔터프라이즈 SSD를 구성하고 3000W 티타늄 CRPS 듀얼 파워로 안정성을 확보했습니다. 마지막으로 전원을 인가하여 서버 전용 고회전 팬의 구동 소음과 시스템 작동을 확인합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "인텔 제온 6756E 듀얼 CPU 및 삼성 DDR5-5600 ECC/REG 256GB 메모리 구성",
+      "대용량 VRAM(각 96GB)을 탑재한 엔비디아 RTX PRO 6000 Blackwell D7 2장 장착",
+      "삼성 PM9A3 U.2 NVMe 엔터프라이즈 SSD 및 3000W 듀얼 티타늄 파워 구성",
+      "2U 랙마운트 폼팩터 내 실제 조립 과정 및 전원 인가 시 강력한 쿨링팬 소음 시연"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Xeon 6756E",
+        "timestamp": "00:18",
+        "t": 18,
+        "sentiment": "중립",
+        "evaluation": "서버 시스템에 듀얼 소켓(2EA)으로 장착되어 멀티스레드 및 대규모 연산 처리를 담당합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "Samsung",
+        "model": "DDR5-5600 ECC/REG 256GB (128GBx2)",
+        "timestamp": "00:49",
+        "t": 49,
+        "sentiment": "중립",
+        "evaluation": "고용량 서버 환경을 위한 128GB 모듈 2개 구성의 고속 ECC/REG 메모리입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "RTX PRO 6000 Blackwell D7 96GB",
+        "timestamp": "00:54",
+        "t": 54,
+        "sentiment": "긍정",
+        "evaluation": "AI 연산 및 전문가용 워크로드를 위해 96GB 고용량 VRAM을 갖춘 최신 블랙웰 아키텍처 기반 GPU 2장을 탑재했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "PM9A3 U.2 NVMe 1.92TB / 7.68TB",
+        "timestamp": "01:07",
+        "t": 67,
+        "sentiment": "중립",
+        "evaluation": "신뢰성과 속도를 위해 U.2 폼팩터의 엔터프라이즈 NVMe SSD로 구성되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "기타",
+        "model": "CRPS Titanium 3000W (2EA)",
+        "timestamp": "01:14",
+        "t": 74,
+        "sentiment": "중립",
+        "evaluation": "고전력 듀얼 GPU 및 듀얼 CPU 구동을 위한 3000W 티타늄 등급의 리던던트 CRPS 파워 서플라이입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "AI/머신러닝용 엔터프라이즈 랙마운트 서버 수주가 활발한 거래처이므로, ASRock Rack의 서버/워크스테이션 메인보드 및 베어본 솔루션 제안이 적합합니다.",
+      "엔터프라이즈 메모리(ECC/REG) 수요가 꾸준하므로 Kingston의 서버 전용 Server Premier DDR5 ECC/REG 라인업의 단가 및 납기 우위를 어필할 수 있습니다.",
+      "서버 스토리지로 U.2/NVMe 엔터프라이즈 SSD를 주로 채택하므로 SanDisk/WD 엔터프라이즈 및 데이터센터 스토리지 공급 제안을 모색할 만합니다."
+    ],
+    "trend_tags": [
+      "랙마운트서버",
+      "RTXPRO6000",
+      "Blackwell",
+      "Xeon6",
+      "AI서버",
+      "ECC_DDR5"
+    ]
+  }
+}

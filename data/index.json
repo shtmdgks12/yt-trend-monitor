@@ -1,5 +1,283 @@
 [
   {
+    "id": "bX7vqXqjqXc",
+    "title": "이건 진짜 선풍기",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-18T11:00:12+00:00",
+    "analyzed_at": "2026-12-18T21:42:34+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "까망이컴퓨터 매장에서 쿨러마스터의 독특한 커스텀 케이스 QUBE 540과 대형 200mm 팬이 장착된 고성능 쿨링 케이스 HAF II 500을 언박싱 및 팬 풍량/소비전력을 테스트하며 구조적 특징을 살펴봅니다. 이어 며칠 뒤 NZXT의 파노라마 어항형 케이스인 H6 Flow RGB(영상 자막은 S5로 오기)를 언박싱하며 하단 GPU 타겟팅 팬과 사선형 흡기 팬의 쿨링 이점 및 가성비를 호평합니다. 차세대 고발열 그래픽카드(RTX 5080/5090 등)의 소비전력 및 케이스 쿨링 필요성을 설명하고, 소개된 케이스를 활용한 고객 조립 증정 이벤트를 예고합니다.",
+    "video_type": "리뷰",
+    "sponsored": true,
+    "tags": [
+      "NZXT",
+      "H6Flow",
+      "쿨러마스터",
+      "HAF500",
+      "어항케이스",
+      "GPU쿨링",
+      "빅타워케이스",
+      "컴퓨터케이스추천"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "Cooler Master",
+        "model": "HAF II 500",
+        "sentiment": "긍정",
+        "price_mentioned": "30만 원",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Cooler Master",
+        "model": "QUBE 540",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "H6 Flow RGB",
+        "sentiment": "긍정",
+        "price_mentioned": "약 8만원 정도",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
+    "id": "Rnu5_YOFGMk",
+    "title": "우리 업계에서는 미니입니다 (그런데 RTX PRO 6000이 장착)",
+    "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
+    "channel_name": "양컴",
+    "published": "2026-12-18T10:29:05+00:00",
+    "analyzed_at": "2026-12-18T21:41:50+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "영상은 고성능 2U 랙마운트 AI/딥러닝 서버 시스템의 언박싱, 부품 장착 및 구동 테스트를 다루고 있습니다. 듀얼 인텔 제온 6756E 프로세서와 256GB ECC/REG DDR5 메모리, 그리고 엔비디아의 최신 전문가용 GPU인 RTX PRO 6000 Blackwell D7 96GB 2장을 탑재했습니다. 스토리지는 삼성 PM9A3 U.2 NVMe 엔터프라이즈 SSD를 구성하고 3000W 티타늄 CRPS 듀얼 파워로 안정성을 확보했습니다. 마지막으로 전원을 인가하여 서버 전용 고회전 팬의 구동 소음과 시스템 작동을 확인합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "랙마운트서버",
+      "RTXPRO6000",
+      "Blackwell",
+      "Xeon6",
+      "AI서버",
+      "ECC_DDR5"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Xeon 6756E",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "Samsung",
+        "model": "DDR5-5600 ECC/REG 256GB (128GBx2)",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "RTX PRO 6000 Blackwell D7 96GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "PM9A3 U.2 NVMe 1.92TB / 7.68TB",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "기타",
+        "model": "CRPS Titanium 3000W (2EA)",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "kB3Mcq4tgDo",
+    "title": "컴퓨터 가격이 200만원이 올라도 나중에 사세요",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-18T09:56:14+00:00",
+    "analyzed_at": "2026-12-18T21:41:05+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "2028년 군 전역 후 사용할 컴퓨터 견적을 미리 맞추는 것이 의미가 있는지에 대한 시청자 질문에 답변하는 영상입니다. 크리에이터는 가격이 극단적으로 200만 원 이상 오른다고 가정하더라도 미리 사는 것은 의미가 없다고 설명합니다. 그 이유로 무상 A/S 보증 기간 소진, 추후 신제품 출시로 인한 성능 차이, 컴퓨터 기대 수명 손실 등 3가지를 제시하며 실제 사용할 시점에 구매할 것을 권장합니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "견적상담",
+      "구매시기",
+      "AS보증기간",
+      "군전역컴퓨터",
+      "PC수명"
+    ],
+    "products": []
+  },
+  {
+    "id": "-v97_62e_gw",
+    "title": "컴퓨터 견적 추천 TOP 9! 100만~600만원대 가격대별 게임 성능 비교 예산을 성능에 몰빵한 깡통 PC",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-18T08:30:19+00:00",
+    "analyzed_at": "2026-12-18T21:40:54+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "티와이 시스템(추남)에서 감성 비용을 최소화하고 성능에 모든 예산을 집중한 100만 원대부터 600만 원대까지 총 9가지 '깡통 견적' PC 라인업을 소개합니다. 저가형 라인업에는 가성비가 뛰어난 라이젠 5600 기반 구성부터 시작하여, 중급형에는 라이젠 7500F 및 인텔 14400F/250K Plus와 RTX 5060/5060 Ti 조합, 상위 라인업에는 7500X3D, 7800X3D, 9800X3D 및 RTX 5070~5080과 RX 9070 GRE 구성을 추천합니다. 메인보드는 전 가격대에 걸쳐 ASUS의 PRIME 및 TUF GAMING 라인업(A520, A620, B650, B850, B860 등)을 일관되게 채택하고 있습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "깡통견적",
+      "가성비게이밍",
+      "ASUS메인보드",
+      "9800X3D",
+      "7800X3D",
+      "7500F",
+      "RX9070GRE",
+      "RTX50시리즈"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "289만 원 (견적 1번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "PRIME Radeon RX 9070 GRE OC D6 12GB",
+        "sentiment": "긍정",
+        "price_mentioned": "90만 원대",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "B850M MAX GAMING WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "289만 원 (견적 1번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SANDISK",
+        "model": "Optimus PCIe 4.0 NVMe M.2 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "289만 원 (견적 1번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "sentiment": "긍정",
+        "price_mentioned": "117만 원 (견적 2번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A520M-K",
+        "sentiment": "긍정",
+        "price_mentioned": "117만 원 (견적 2번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME H610M-E D4",
+        "sentiment": "긍정",
+        "price_mentioned": "169만 원 (견적 4번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "긍정",
+        "price_mentioned": "199만 원 (견적 5번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A620M-A",
+        "sentiment": "긍정",
+        "price_mentioned": "199만 원 (견적 5번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "B860M-AYW GAMING WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "221만 원 (견적 6번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B860M-PLUS WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "372만 원 (견적 7번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "430만 원 (견적 8번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B650M-E WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "430만 원 (견적 8번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "672만 원 (견적 9번)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B850M-PLUS WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "672만 원 (견적 9번)",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "kCnUrQkXLbw",
     "title": "12월 월간견적 (풀자막) 저 곧 자사몰 오픈합니다!!",
     "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",

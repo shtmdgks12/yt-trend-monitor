@@ -1,0 +1,220 @@
+{
+  "id": "-v97_62e_gw",
+  "title": "컴퓨터 견적 추천 TOP 9! 100만~600만원대 가격대별 게임 성능 비교 예산을 성능에 몰빵한 깡통 PC",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-18T08:30:19+00:00",
+  "analyzed_at": "2026-12-18T21:40:54+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 87637,
+  "analysis": {
+    "summary": "티와이 시스템(추남)에서 감성 비용을 최소화하고 성능에 모든 예산을 집중한 100만 원대부터 600만 원대까지 총 9가지 '깡통 견적' PC 라인업을 소개합니다. 저가형 라인업에는 가성비가 뛰어난 라이젠 5600 기반 구성부터 시작하여, 중급형에는 라이젠 7500F 및 인텔 14400F/250K Plus와 RTX 5060/5060 Ti 조합, 상위 라인업에는 7500X3D, 7800X3D, 9800X3D 및 RTX 5070~5080과 RX 9070 GRE 구성을 추천합니다. 메인보드는 전 가격대에 걸쳐 ASUS의 PRIME 및 TUF GAMING 라인업(A520, A620, B650, B850, B860 등)을 일관되게 채택하고 있습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "감성 투자 비용(RGB, 고가 케이스 등)을 배제하고 그래픽카드와 CPU 성능에 극대화한 가성비 견적 9종 제안",
+      "메인보드로 전 견적에서 ASUS 메인보드(PRIME 및 TUF 라인업)를 전폭적으로 채택",
+      "AMD 라이젠 CPU(5600, 7500F, 7800X3D, 9800X3D) 및 RX 9070 GRE의 가격 경쟁력 강조",
+      "견적별 QHD/FHD 환경에서의 실제 인기 게임(발로란트, 오버워치, 배그, 몬헌 와일즈 등) 벤치마크 결과 비교 제공"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "timestamp": "01:26",
+        "t": 86,
+        "sentiment": "긍정",
+        "evaluation": "국내 인기 게임 풀옵션으로 프레임을 넉넉하게 뽑아주며 가격 메리트가 뛰어난 가성비 게이밍 CPU입니다.",
+        "price_mentioned": "289만 원 (견적 1번)",
+        "value_comment": "7800X3D 대비 가격 부담을 낮추면서 뛰어난 게이밍 성능 제공",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "PRIME Radeon RX 9070 GRE OC D6 12GB",
+        "timestamp": "01:32",
+        "t": 92,
+        "sentiment": "긍정",
+        "evaluation": "글카 가격 폭등 속에서 유일하게 안 오른 수준의 가격대를 유지하며, 90만 원대 가격 대비 성능이 좋아 성능 몰빵 PC에 적합합니다.",
+        "price_mentioned": "90만 원대",
+        "value_comment": "가격 폭등기에 탁월한 가성비를 제공하는 그래픽카드",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "B850M MAX GAMING WIFI",
+        "timestamp": "01:26",
+        "t": 86,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 7500X3D와 RX 9070 GRE 조합에서 호환성과 안정성을 완벽하게 보장하는 최신 B850 칩셋 보드입니다.",
+        "price_mentioned": "289만 원 (견적 1번)",
+        "value_comment": "WIFI 지원과 최신 칩셋 확장성을 갖춘 구성",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SANDISK",
+        "model": "Optimus PCIe 4.0 NVMe M.2 1TB",
+        "timestamp": "01:26",
+        "t": 86,
+        "sentiment": "긍정",
+        "evaluation": "고성능 게이밍 환경에 기본 탑재되는 신뢰성 높은 1TB NVMe SSD입니다.",
+        "price_mentioned": "289만 원 (견적 1번)",
+        "value_comment": "1TB 넉넉한 용량과 준수한 성능의 가성비 스토리지",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "timestamp": "02:48",
+        "t": 168,
+        "sentiment": "긍정",
+        "evaluation": "DDR4 플랫폼을 유지해 극한의 가성비를 챙길 수 있는 100만 원 초반대 게이밍 PC의 핵심 CPU입니다.",
+        "price_mentioned": "117만 원 (견적 2번)",
+        "value_comment": "저예산 게이밍 환경에서 최고의 가성비",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A520M-K",
+        "timestamp": "02:48",
+        "t": 168,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 5600과 조합하여 저렴한 가격에 시스템을 구성할 수 있는 기본기 탄탄한 메인보드입니다.",
+        "price_mentioned": "117만 원 (견적 2번)",
+        "value_comment": "100만 원 초반대 가성비 견적에 적합",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME H610M-E D4",
+        "timestamp": "04:42",
+        "t": 282,
+        "sentiment": "긍정",
+        "evaluation": "인텔 i5-14400F와 조합되어 PC방 수준의 게이밍 성능을 안정적으로 지원하는 엔트리 보드입니다.",
+        "price_mentioned": "169만 원 (견적 4번)",
+        "value_comment": "가장 대중적이고 무난한 PC방급 사양 구성용",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "05:47",
+        "t": 347,
+        "sentiment": "긍정",
+        "evaluation": "고사양 게임까지 소화 가능한 현시점 최고의 가성비 게이밍 CPU로 베스트셀러 모델입니다.",
+        "price_mentioned": "199만 원 (견적 5번)",
+        "value_comment": "대부분의 게임에서 PC방 이상의 퍼포먼스를 내주는 가성비 최강 CPU",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME A620M-A",
+        "timestamp": "05:47",
+        "t": 347,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 7500F와 궁합이 좋은 AM5 가성비 메인보드입니다.",
+        "price_mentioned": "199만 원 (견적 5번)",
+        "value_comment": "합리적인 가격대의 AM5 플랫폼 진입 메인보드",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "B860M-AYW GAMING WIFI",
+        "timestamp": "06:58",
+        "t": 418,
+        "sentiment": "긍정",
+        "evaluation": "작업용/AI 에이전트 PC 최소 컷으로 인텔 250K Plus와 매칭된 메인스트림급 메인보드입니다.",
+        "price_mentioned": "221만 원 (견적 6번)",
+        "value_comment": "작업 및 게이밍 멀티용 최신 B860 보드",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B860M-PLUS WIFI",
+        "timestamp": "08:14",
+        "t": 494,
+        "sentiment": "긍정",
+        "evaluation": "로컬 AI 머신 및 고사양 작업용 인텔 270K Plus 환경을 든든하게 받쳐주는 전원부와 신뢰성을 제공합니다.",
+        "price_mentioned": "372만 원 (견적 7번)",
+        "value_comment": "고성능 CPU를 장시간 안정적으로 구동 가능한 TUF 품질",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "09:37",
+        "t": 577,
+        "sentiment": "긍정",
+        "evaluation": "게이밍 끝판왕 성능을 자랑하며, RTX 5070 Ti와의 조합으로 AAA급 게임도 정복 가능한 고성능 CPU입니다.",
+        "price_mentioned": "430만 원 (견적 8번)",
+        "value_comment": "하이엔드 게이밍 PC 구성 시 가장 검증된 선택지",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B650M-E WIFI",
+        "timestamp": "09:37",
+        "t": 577,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 7800X3D와 완벽 호환을 이루며 발열 제어와 안정성이 검증된 TUF 게이밍 보드입니다.",
+        "price_mentioned": "430만 원 (견적 8번)",
+        "value_comment": "하이엔드 게이밍 시스템에 최적화된 가성비 TUF 보드",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "10:49",
+        "t": 649,
+        "sentiment": "긍정",
+        "evaluation": "현존 최고의 게이밍 CPU로 RTX 5080과 매칭해 압도적인 프레임을 뽑아내는 종결급 성능을 제공합니다.",
+        "price_mentioned": "672만 원 (견적 9번)",
+        "value_comment": "타협 없는 하이엔드 게이밍의 끝판왕",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B850M-PLUS WIFI",
+        "timestamp": "10:49",
+        "t": 649,
+        "sentiment": "긍정",
+        "evaluation": "9800X3D와 RTX 5080을 탑재한 600만 원대 플래그십 견적에서 성능을 100% 이끌어내는 고신뢰도 메인보드입니다.",
+        "price_mentioned": "672만 원 (견적 9번)",
+        "value_comment": "플래그십 부품을 오랜 기간 안정적으로 운용할 수 있는 최고급 보드",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "티와이시스템은 전 견적(1번, 2번, 4번, 5번, 6번, 7번, 8번, 9번)에 걸쳐 ASUS 메인보드(PRIME A520/H610/A620부터 TUF B650/B850/B860까지)를 핵심 기반으로 신뢰하고 있으므로, ASUS 메인보드 신규 칩셋(B850/B860)의 공급 안정화와 번들 패키지 할인을 적극 제안할 가치가 높습니다.",
+      "AMD CPU의 비중이 9개 견적 중 6개(5600, 7500F, 7500X3D, 7800X3D, 9800X3D)로 압도적이며 고성능 라인업(X3D 계열)에 강점을 보이고 있어, 9800X3D 및 7800X3D 초도 물량 확보 지원 및 차기 라인업 우선 공급 협의가 효과적입니다.",
+      "1번 견적에서 ASUS 라데온 RX 9070 GRE OC와 SanDisk Optimus SSD를 채택하는 등 당사 취급 제품군과의 시너지가 높으므로, ASUS 라데온 그래픽카드와 SanDisk/마이크론 SSD를 결합한 특별 프로모션 단가 제안이 유효합니다."
+    ],
+    "trend_tags": [
+      "깡통견적",
+      "가성비게이밍",
+      "ASUS메인보드",
+      "9800X3D",
+      "7800X3D",
+      "7500F",
+      "RX9070GRE",
+      "RTX50시리즈"
+    ]
+  }
+}
