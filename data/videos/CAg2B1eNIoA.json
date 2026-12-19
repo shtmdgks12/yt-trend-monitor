@@ -1,0 +1,145 @@
+{
+  "id": "CAg2B1eNIoA",
+  "title": "Aorus 감성 살려서 C8 CURVE WOOD에 9800X3D RTX 5080 조합으로 하이엔드 PC 만들어 봤습니다.",
+  "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
+  "channel_name": "영재컴퓨터",
+  "published": "2026-12-19T04:48:49+00:00",
+  "analyzed_at": "2026-12-19T20:59:37+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 14090,
+  "analysis": {
+    "summary": "영재컴퓨터에서 Antec C8 CURVE WOOD 케이스를 기반으로 AMD 라이젠 7 9800X3D와 AORUS 지포스 RTX 5080 MASTER를 조합한 하이엔드 게이밍 PC 빌드를 선보였습니다. 곡면 유리와 우드 포인트 디자인에 맞춰 TRYX의 곡면 아몰레드 수랭쿨러 및 JONSBO ARGB 팬을 구성하여 고급스러운 블랙 앤 우드 감성을 연출했습니다. 메인보드는 GIGABYTE B850 AORUS ELITE WIFI7, 파워는 쿨러마스터 ELITE GOLD 1000W가 사용되었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "Antec C8 CURVE WOOD 케이스의 곡면 강화유리와 우드 패널 디자인을 살린 하이엔드 빌드",
+      "AMD 라이젠 7 9800X3D와 AORUS 지포스 RTX 5080 MASTER를 탑재한 초고성능 게이밍 구성",
+      "곡면 디스플레이가 적용된 TRYX PANORAMA SE 360 수랭쿨러와 JONSBO 인피니티 미러 팬을 통한 화려한 튜닝 효과"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "00:17",
+        "t": 17,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5080과 매칭된 최상위 게이밍 프로세서로 채택되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B850 AORUS ELITE WIFI7",
+        "timestamp": "00:15",
+        "t": 15,
+        "sentiment": "긍정",
+        "evaluation": "AORUS 감성을 살리기 위한 핵심 플랫폼으로 사용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "v-color",
+        "model": "Manta XSKY DDR5-6000 CL30 RGB EXPO 32GB (16Gx2)",
+        "timestamp": "00:22",
+        "t": 22,
+        "sentiment": "긍정",
+        "evaluation": "EXPO 프로파일을 지원하는 고클럭 RGB 튜닝 메모리로 장착되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Crucial",
+        "model": "T500 PRO 1TB",
+        "timestamp": "00:26",
+        "t": 26,
+        "sentiment": "긍정",
+        "evaluation": "고성능 PCIe 4.0 NVMe M.2 SSD로 시스템 스토리지로 구성되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Jonsbo",
+        "model": "ZB-360 / ZB-120",
+        "timestamp": "00:30",
+        "t": 30,
+        "sentiment": "긍정",
+        "evaluation": "인피니티 미러 ARGB 효과를 제공하는 튜닝 쿨링 팬으로 시스템 측면 및 후면에 장착되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "TRYX",
+        "model": "PANORAMA SE 360 ARGB",
+        "timestamp": "00:41",
+        "t": 41,
+        "sentiment": "긍정",
+        "evaluation": "커브드 아몰레드 디스플레이가 탑재된 독특한 디자인의 일체형 수랭쿨러로 사용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Cooler Master",
+        "model": "ELITE GOLD 1000",
+        "timestamp": "00:49",
+        "t": 49,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5080 시스템에 안정적인 전력을 공급하는 1000W 골드 등급 파워서플라이입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "AORUS GeForce RTX 5080 MASTER",
+        "timestamp": "00:53",
+        "t": 53,
+        "sentiment": "긍정",
+        "evaluation": "라이저 케이블을 통해 수직 장착되어 AORUS 특유의 팬 링 RGB와 디스플레이 감성을 강조했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Antec",
+        "model": "C8 CURVE WOOD",
+        "timestamp": "00:13",
+        "t": 13,
+        "sentiment": "긍정",
+        "evaluation": "곡면 강화유리와 우드 포인트가 조화된 프리미엄 어항 케이스입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "영재컴퓨터는 하이엔드 커스텀 및 비주얼 빌드 수요가 높아 라이젠 7 9800X3D를 핵심 게이밍 CPU로 지속 채택 중이므로, 9800X3D의 안정적인 물량 공급 및 번들 프로모션 제안이 효과적입니다.",
+      "이번 빌드에 기가바이트 B850 메인보드 및 타사 파워/쿨러가 사용되었으나, 하이엔드 빌드 퀄리티에 부합하는 ASRock 타치/스틸레전드 메인보드 및 NZXT 수랭쿨러/파워서플라이 라인업의 교차 제안을 통해 납품 포트폴리오 확대를 도모할 수 있습니다.",
+      "고사양 RTX 5080/5090 기반 빌드 시 1000W 이상 고출력 파워 수요가 지속되므로, 커세어 RMx/NZXT C시리즈 등 고용량 골드/플래티넘 파워서플라이 번들 제안이 적합합니다."
+    ],
+    "trend_tags": [
+      "9800X3D",
+      "RTX5080",
+      "우드케이스",
+      "커브드유리",
+      "하이엔드PC",
+      "조립PC"
+    ]
+  }
+}

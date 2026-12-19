@@ -1,5 +1,210 @@
 [
   {
+    "id": "juq5wArRYOA",
+    "title": "찐찐막 올해 마지막 이벤트(다음주부터 예약 받습니다)",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-19T08:15:12+00:00",
+    "analyzed_at": "2026-12-19T21:04:11+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "까망이컴퓨터에서 연말 및 크리스마스/수능 선물 시즌을 맞이하여 기획 중인 두 가지 이벤트 PC 라인업을 공개했습니다. 첫 번째는 130만 원대로 라이젠 5600X3D와 라데온 RX 9060(가칭/언급된 스펙) 기반의 어항 케이스 PC이며, 두 번째는 약 250만 원대의 7800X3D와 RX 7900 GRE 조합 PC입니다. 대량 구매(공구 형태)로 부품 단가를 깎아 합리적인 가격에 제공하며, 130만 원대 모델부터 연말에 먼저 진행할 계획이라고 밝혔습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "이벤트PC",
+      "공동구매",
+      "5600X3D",
+      "7800X3D",
+      "RX7900GRE",
+      "어항케이스",
+      "가성비게이밍"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 7900 GRE",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "Antec",
+        "model": "어항 케이스",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "-ILIiuBWPp0",
+    "title": "지금 RTX 4060을 산다고요?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-19T06:23:39+00:00",
+    "analyzed_at": "2026-12-19T21:02:05+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "기존 12400F와 GTX 1660 SUPER 시스템에서 RTX 4060으로의 업그레이드를 고민하는 시청자에게 RTX 4000번대 신품 구매를 반대하고 차세대 제품(RTX 5060) 선택을 권장하는 영상입니다. 유튜버는 RTX 4000번대 제품이 이미 구형이며 단종 수순에 들어갔다는 상황을 비유하며 유통 기한 지난 우유를 사는 격이라고 강하게 지적합니다. 현재 시점에서는 가격이 애매한 4000번대 재고 구매보다는 최신 세대 메인스트림 그래픽카드로의 업그레이드가 합리적이라고 강조합니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "RTX4060",
+      "RTX5060",
+      "그래픽카드업그레이드",
+      "메인스트림PC",
+      "고고싱"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-12400F",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce GTX 1660 SUPER",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 4060",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5060",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "CAg2B1eNIoA",
+    "title": "Aorus 감성 살려서 C8 CURVE WOOD에 9800X3D RTX 5080 조합으로 하이엔드 PC 만들어 봤습니다.",
+    "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
+    "channel_name": "영재컴퓨터",
+    "published": "2026-12-19T04:48:49+00:00",
+    "analyzed_at": "2026-12-19T20:59:37+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "영재컴퓨터에서 Antec C8 CURVE WOOD 케이스를 기반으로 AMD 라이젠 7 9800X3D와 AORUS 지포스 RTX 5080 MASTER를 조합한 하이엔드 게이밍 PC 빌드를 선보였습니다. 곡면 유리와 우드 포인트 디자인에 맞춰 TRYX의 곡면 아몰레드 수랭쿨러 및 JONSBO ARGB 팬을 구성하여 고급스러운 블랙 앤 우드 감성을 연출했습니다. 메인보드는 GIGABYTE B850 AORUS ELITE WIFI7, 파워는 쿨러마스터 ELITE GOLD 1000W가 사용되었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "9800X3D",
+      "RTX5080",
+      "우드케이스",
+      "커브드유리",
+      "하이엔드PC",
+      "조립PC"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B850 AORUS ELITE WIFI7",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "v-color",
+        "model": "Manta XSKY DDR5-6000 CL30 RGB EXPO 32GB (16Gx2)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Crucial",
+        "model": "T500 PRO 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Jonsbo",
+        "model": "ZB-360 / ZB-120",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "TRYX",
+        "model": "PANORAMA SE 360 ARGB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Cooler Master",
+        "model": "ELITE GOLD 1000",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "AORUS GeForce RTX 5080 MASTER",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Antec",
+        "model": "C8 CURVE WOOD",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "bmexhAMpmD4",
     "title": "컴퓨터 견적 짤때 가성비파 vs 감성파  #shorts",
     "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",

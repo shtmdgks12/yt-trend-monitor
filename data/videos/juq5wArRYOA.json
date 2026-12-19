@@ -1,0 +1,87 @@
+{
+  "id": "juq5wArRYOA",
+  "title": "찐찐막 올해 마지막 이벤트(다음주부터 예약 받습니다)",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-19T08:15:12+00:00",
+  "analyzed_at": "2026-12-19T21:04:11+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 34868,
+  "analysis": {
+    "summary": "까망이컴퓨터에서 연말 및 크리스마스/수능 선물 시즌을 맞이하여 기획 중인 두 가지 이벤트 PC 라인업을 공개했습니다. 첫 번째는 130만 원대로 라이젠 5600X3D와 라데온 RX 9060(가칭/언급된 스펙) 기반의 어항 케이스 PC이며, 두 번째는 약 250만 원대의 7800X3D와 RX 7900 GRE 조합 PC입니다. 대량 구매(공구 형태)로 부품 단가를 깎아 합리적인 가격에 제공하며, 130만 원대 모델부터 연말에 먼저 진행할 계획이라고 밝혔습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "연말 맞이 130만 원대 및 250만 원대 이벤트 완제품 PC 2종 기획",
+      "첫 번째 130만 원대 이벤트 PC 사양: 5600X3D, 라데온 9060급, RAM 16GB, SSD 500GB, Antec 어항 케이스",
+      "두 번째 250만 원대 이벤트 PC 사양: 7800X3D, RX 7900 GRE, RAM 24GB, SSD 1TB (GTA 6 최적화 컨셉)",
+      "유통사와 사전 수량 협의(공구 형태)를 통해 단가를 낮춰 소비자 공급 예정"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600X3D",
+        "timestamp": "02:05",
+        "t": 125,
+        "sentiment": "긍정",
+        "evaluation": "다나와에는 등재되어 있지 않은 CPU로, 130만 원대 게이밍 PC 구성용으로 매우 뛰어난 성능을 발휘한다고 소개했습니다.",
+        "price_mentioned": "",
+        "value_comment": "배틀그라운드, 콜 오브 듀티 등 150만원 이하에서 고사양 게임이 원활히 돌아가도록 단가를 맞출 수 있는 핵심 부품",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "02:23",
+        "t": 143,
+        "sentiment": "긍정",
+        "evaluation": "GTA 6 최적화를 타겟으로 한 250만 원대 하이엔드 이벤트 PC의 핵심 CPU로 언급했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 7900 GRE",
+        "timestamp": "02:23",
+        "t": 143,
+        "sentiment": "긍정",
+        "evaluation": "7800X3D와 매칭하여 넉넉한 메모리와 고성능 게이밍 환경을 제공하는 그래픽카드로 기획 중입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "Antec",
+        "model": "어항 케이스",
+        "timestamp": "02:18",
+        "t": 138,
+        "sentiment": "긍정",
+        "evaluation": "130만 원대 이벤트 PC의 기본 케이스로 사용할 안텍 어항 케이스입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "까망이컴퓨터는 '10대 이상 공동구매 형식으로 부품 단가를 네고해 이벤트 PC를 공급하는 방식'을 선호하므로, 당사 취급 AMD CPU(7800X3D 등) 및 PowerColor 라데온 그래픽카드(RX 7900 GRE 등) 10~20대 묶음 특가 프로모션을 적극 제안할 수 있습니다.",
+      "첫 번째 130만 원대 이벤트 PC 외에 250만 원대 고사양 PC(7800X3D + RX 7900 GRE)가 신년 이벤트로 예정되어 있으므로, 7800X3D 및 라데온 그래픽카드 재고 확보 및 번들 견적을 사전 제안하여 선점할 필요가 있습니다.",
+      "메모리(24GB/DDR5) 및 M.2 SSD(500GB/1TB)도 함께 대량 구성되므로, 당사 취급 킹스톤(Kingston) 메모리나 SSD를 묶음 번들로 패키징해 견적 단가를 낮춰주는 영업 전략이 주효합니다."
+    ],
+    "trend_tags": [
+      "이벤트PC",
+      "공동구매",
+      "5600X3D",
+      "7800X3D",
+      "RX7900GRE",
+      "어항케이스",
+      "가성비게이밍"
+    ]
+  }
+}

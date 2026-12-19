@@ -1,0 +1,84 @@
+{
+  "id": "-ILIiuBWPp0",
+  "title": "지금 RTX 4060을 산다고요?",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-19T06:23:39+00:00",
+  "analyzed_at": "2026-12-19T21:02:05+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 6672,
+  "analysis": {
+    "summary": "기존 12400F와 GTX 1660 SUPER 시스템에서 RTX 4060으로의 업그레이드를 고민하는 시청자에게 RTX 4000번대 신품 구매를 반대하고 차세대 제품(RTX 5060) 선택을 권장하는 영상입니다. 유튜버는 RTX 4000번대 제품이 이미 구형이며 단종 수순에 들어갔다는 상황을 비유하며 유통 기한 지난 우유를 사는 격이라고 강하게 지적합니다. 현재 시점에서는 가격이 애매한 4000번대 재고 구매보다는 최신 세대 메인스트림 그래픽카드로의 업그레이드가 합리적이라고 강조합니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "key_points": [
+      "RTX 4060 신품 가격이 불안정하고 재고가 마땅치 않은 상황 지적",
+      "구형 4000번대 그래픽카드 신품 구매는 유통기한 지난 상품을 사는 것과 다름없다는 비판",
+      "메인스트림 업그레이드 수요자에게 RTX 5060 등 차세대 라인업 권장"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-12400F",
+        "timestamp": "00:01",
+        "t": 1,
+        "sentiment": "중립",
+        "evaluation": "시청자의 기존 시스템 사양으로 언급됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce GTX 1660 SUPER",
+        "timestamp": "00:01",
+        "t": 1,
+        "sentiment": "중립",
+        "evaluation": "시청자가 기존에 사용 중인 그래픽카드로 언급됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 4060",
+        "timestamp": "00:06",
+        "t": 6,
+        "sentiment": "부정",
+        "evaluation": "신품 물량이 없고 생산된 지 오래된 구형 제품이므로 지금 시점에 신품으로 구매하는 것은 비합리적이라고 평가함.",
+        "price_mentioned": "",
+        "value_comment": "신품 가격 메리트가 없으며 중고 매물도 추천하지 않음",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5060",
+        "timestamp": "00:10",
+        "t": 10,
+        "sentiment": "긍정",
+        "evaluation": "구형 4060 대신 업그레이드 대상으로 추천하는 차세대 메인스트림 그래픽카드.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "해당 거래처는 100~200만원대 메인스트림 조립PC를 주력으로 하며, 고객들에게 구형 재고 모델(4060 등) 권유를 극도로 지양하고 신규 메인스트림 라인업을 적극 추천하는 성향을 보입니다.",
+      "ASUS, MANLI 등 당사 공급 브랜드의 메인스트림 60 라인업(RTX 4060 잔여 재고 특가 or 신규 RTX 5060 출시 시점 물량)의 안정적인 수급 및 단가 제안이 주요 상담 포인트가 될 수 있습니다.",
+      "구형 4000번대 재고 처리를 제안하기보다는 파격적인 할인 프로모션이 아닌 이상 차세대 신제품 위주의 재고 확보 및 견적 제안이 효과적입니다."
+    ],
+    "trend_tags": [
+      "RTX4060",
+      "RTX5060",
+      "그래픽카드업그레이드",
+      "메인스트림PC",
+      "고고싱"
+    ]
+  }
+}
