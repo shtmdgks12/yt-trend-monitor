@@ -1,0 +1,121 @@
+{
+  "id": "bmexhAMpmD4",
+  "title": "컴퓨터 견적 짤때 가성비파 vs 감성파  #shorts",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-19T03:57:54+00:00",
+  "analyzed_at": "2026-12-19T14:10:23+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 9134,
+  "analysis": {
+    "summary": "AMD 라이젠 7 9800X3D와 지포스 RTX 5080이라는 동일한 핵심 사양을 기반으로, 실속형 '극-가성비 버전'과 튜닝에 집중한 '감성 충만 버전'의 두 가지 견적을 비교합니다. 공랭 쿨러와 5만 원대 케이스를 조합한 가성비 견적 대비, 60만 원대 케이스와 고가 LCD 팬/수랭 쿨러를 적용한 감성 견적은 무려 261만 원의 가격 차이가 발생함을 보여줍니다. 사용자의 취향에 따라 컴퓨터를 단순 게임기로 보고 가성비를 챙길지, 시각적 만족감을 위한 감성에 투자할지 질문을 던집니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "동일 사양(라이젠 9800X3D + RTX 5080) 기준 가성비 세팅과 감성 튜닝 세팅의 가격 차이는 약 261만 원",
+      "가성비 견적: 3RSYS 공랭 쿨러, darkFlash 5만 원대 케이스, ASUS B850M 보드 조합",
+      "감성 견적: HYTE Y70 터치 인피니트 케이스(60만 원대), 리안리 하이드로시프트 수랭 및 유니팬 LCD, 기가바이트 어로스 워터포스 그래픽카드 등 최고가 하이엔드 튜닝 파츠 사용"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 7 9800X3D",
+        "timestamp": "00:18",
+        "t": 18,
+        "sentiment": "긍정",
+        "evaluation": "가성비 견적과 감성 견적 모두의 기준 CPU로 사용된 인기 최신 게이밍 프로세서입니다.",
+        "price_mentioned": "",
+        "value_comment": "양쪽 견적 공통 핵심 부품",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850M-E WIFI",
+        "timestamp": "00:50",
+        "t": 50,
+        "sentiment": "긍정",
+        "evaluation": "9800X3D와 RTX 5080을 탑재한 극-가성비 견적에 매칭된 M-ATX 메인보드입니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비 빌드에 채택됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "X870E AORUS ELITE X3D",
+        "timestamp": "00:51",
+        "t": 51,
+        "sentiment": "긍정",
+        "evaluation": "감성 몰빵 최고급 견적에 매칭된 하이엔드 메인보드입니다.",
+        "price_mentioned": "",
+        "value_comment": "하이엔드 감성 세팅용 부품",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ZOTAC",
+        "model": "GAMING 지포스 RTX 5080 SOLID OC D7 16GB",
+        "timestamp": "00:50",
+        "t": 50,
+        "sentiment": "중립",
+        "evaluation": "가성비 견적의 그래픽카드로 채택된 RTX 5080 모델입니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비 견적 구성",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "AORUS 지포스 RTX 5080 워터포스 D7 16GB",
+        "timestamp": "00:51",
+        "t": 51,
+        "sentiment": "긍정",
+        "evaluation": "감성 끝판왕 견적에 들어간 일체형 수랭 방식의 최고급 그래픽카드입니다.",
+        "price_mentioned": "",
+        "value_comment": "최고가 하이엔드 튜닝용",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "HYTE",
+        "model": "Y70 Touch Infinite",
+        "timestamp": "00:32",
+        "t": 32,
+        "sentiment": "긍정",
+        "evaluation": "감성 끝판왕 견적에 들어간 디스플레이 탑재 60만 원대 플래그십 어항 케이스입니다.",
+        "price_mentioned": "60만원대",
+        "value_comment": "케이스만 60만 원대로 감성 튜닝의 핵심",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Lian Li",
+        "model": "HydroShift II OLED Curved 360TL",
+        "timestamp": "00:51",
+        "t": 51,
+        "sentiment": "긍정",
+        "evaluation": "감성 몰빵 견적에 탑재된 곡면 OLED 디스플레이 적용 하이엔드 일체형 수랭 쿨러입니다.",
+        "price_mentioned": "",
+        "value_comment": "최고급 감성 튜닝 부품",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "거래처인 티와이 시스템(이지션)은 고가 커스텀 수랭 및 하이엔드 튜닝 빌드에 특화된 거래처이므로, 대원CTS 취급 프리미엄 브랜드인 NZXT(Kraken 수랭/H시리즈 케이스) 및 CORSAIR(iCUE LINK 튜닝 팬/도미네이터 메모리)의 플래그십 라인업을 집중 제안하기에 매우 적합합니다.",
+      "영상에서 가성비 빌드로 ASUS TUF Gaming B850M-E WIFI를 채택하여 9800X3D와 조합한 만큼, 대원CTS 공급 ASUS B850/X870 라인업의 안정적인 공급 단가와 프로모션을 제안하여 메인보드 공급 물량을 선점할 필요가 있습니다.",
+      "RTX 5080 및 9800X3D 기반의 '극-가성비'와 '극-감성' 양극화 빌드 수요를 모두 타깃팅하여, 가성비용 ASUS TUF/ASRock 보드부터 하이엔드 감성용 NZXT 수랭·케이스 패키지 제안까지 투트랙 프로모션을 제안할 수 있습니다."
+    ],
+    "trend_tags": [
+      "RTX5080",
+      "9800X3D",
+      "가성비vs감성",
+      "HYTEY70",
+      "ASUSB850M",
+      "PC견적"
+    ]
+  }
+}

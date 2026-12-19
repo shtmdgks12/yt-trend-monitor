@@ -1,5 +1,115 @@
 [
   {
+    "id": "bmexhAMpmD4",
+    "title": "컴퓨터 견적 짤때 가성비파 vs 감성파  #shorts",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-19T03:57:54+00:00",
+    "analyzed_at": "2026-12-19T14:10:23+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "AMD 라이젠 7 9800X3D와 지포스 RTX 5080이라는 동일한 핵심 사양을 기반으로, 실속형 '극-가성비 버전'과 튜닝에 집중한 '감성 충만 버전'의 두 가지 견적을 비교합니다. 공랭 쿨러와 5만 원대 케이스를 조합한 가성비 견적 대비, 60만 원대 케이스와 고가 LCD 팬/수랭 쿨러를 적용한 감성 견적은 무려 261만 원의 가격 차이가 발생함을 보여줍니다. 사용자의 취향에 따라 컴퓨터를 단순 게임기로 보고 가성비를 챙길지, 시각적 만족감을 위한 감성에 투자할지 질문을 던집니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "RTX5080",
+      "9800X3D",
+      "가성비vs감성",
+      "HYTEY70",
+      "ASUSB850M",
+      "PC견적"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850M-E WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "X870E AORUS ELITE X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ZOTAC",
+        "model": "GAMING 지포스 RTX 5080 SOLID OC D7 16GB",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "AORUS 지포스 RTX 5080 워터포스 D7 16GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "HYTE",
+        "model": "Y70 Touch Infinite",
+        "sentiment": "긍정",
+        "price_mentioned": "60만원대",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Lian Li",
+        "model": "HydroShift II OLED Curved 360TL",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "vhupHoR0r8k",
+    "title": "[까망이컴퓨터] 엄청 큰 팬",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-18T21:57:22+00:00",
+    "analyzed_at": "2026-12-19T14:07:34+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "까망이컴퓨터에서 대형 쿨링팬이 탑재된 쿨러마스터 HAF 케이스를 살펴보는 쇼츠 영상입니다. 후면 180mm, 전면 220mm 쿨링팬의 크기를 직접 자로 측정하며 거대한 외형을 확인합니다. 또한 팬 크기가 클수록 동일 풍량 대비 RPM을 낮춰 소음을 줄일 수 있다는 쿨링 상식을 공유합니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "tags": [
+      "쿨러마스터",
+      "HAF",
+      "대형팬",
+      "케이스쿨링",
+      "컴퓨터케이스",
+      "220mm팬"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "Cooler Master",
+        "model": "HAF",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "bX7vqXqjqXc",
     "title": "이건 진짜 선풍기",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
