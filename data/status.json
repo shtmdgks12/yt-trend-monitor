@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-20T06:14:03+09:00",
+  "last_run": "2026-12-20T13:54:58+09:00",
   "channels": [
     {
       "name": "영재컴퓨터",
@@ -7,8 +7,8 @@
       "ok": true,
       "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
       "title": "YJMOD x 영재컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-19T04:48:49+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-19T04:55:34.792136+00:00",
       "new": 0
     },
     {
@@ -17,8 +17,8 @@
       "ok": true,
       "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
       "title": "양컴",
-      "via": "RSS",
-      "latest": "2026-12-18T10:29:05+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-19T04:56:12.237157+00:00",
       "new": 0
     },
     {
@@ -27,8 +27,8 @@
       "ok": true,
       "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
       "title": "신성조",
-      "via": "RSS",
-      "latest": "2026-12-17T02:14:32+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-17T04:56:49.777040+00:00",
       "new": 0
     },
     {
@@ -37,8 +37,8 @@
       "ok": true,
       "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
       "title": "고고싱컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-19T06:23:39+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-16T04:57:27.398288+00:00",
       "new": 0
     },
     {
@@ -47,8 +47,8 @@
       "ok": true,
       "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
       "title": "마인드피씨",
-      "via": "RSS",
-      "latest": "2026-12-11T08:00:13+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-12T04:58:04.894848+00:00",
       "new": 0
     },
     {
@@ -57,8 +57,8 @@
       "ok": true,
       "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
       "title": "추천하는남자",
-      "via": "RSS",
-      "latest": "2026-12-19T03:57:54+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-19T04:58:42.467645+00:00",
       "new": 0
     },
     {
@@ -67,8 +67,8 @@
       "ok": true,
       "channel_id": "UCH68EUyCP5Uv27gP-oucXCw",
       "title": "웰메이드컴퓨터 TV",
-      "via": "RSS",
-      "latest": "2026-11-18T11:00:31+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-11-20T04:59:20.155902+00:00",
       "new": 0
     },
     {
@@ -77,8 +77,8 @@
       "ok": true,
       "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
       "title": "까망이컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-19T08:15:12+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-19T08:59:57.638114+00:00",
       "new": 0
     }
   ],
