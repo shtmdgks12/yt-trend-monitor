@@ -1,0 +1,158 @@
+{
+  "id": "yJWbsjDtG2E",
+  "title": "컴터 맞출때 돈 아껴도 되는 부품 뭐가 있을까요? // 고고싱 라이브 QNA",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-20T09:04:25+00:00",
+  "analyzed_at": "2026-12-20T21:09:49+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 39008,
+  "analysis": {
+    "summary": "시청자 Q&A를 통해 CPU와 그래픽카드를 제외한 각 부품별로 예산을 아껴도 되는 부품(공랭쿨러, 시스템팬, 케이스)과 절대 아끼면 안 되는 부품(수랭쿨러, 파워, 메인보드, SSD)의 기준을 정리했습니다. 부품 박스 보관 여부에 대해 박스가 없어도 AS 자체는 가능하지만 중고 거래, 초기 환불/교환, 안전한 택배 포장을 위해 보관하는 것이 유리하다고 조언했습니다. 서멀 재도포 및 해체 공임비 10만원 질문에 대해서는 시장 자율 가격의 영역이라 평가하기 어렵지만 과도한 부품 교체 요구는 주의해야 한다고 설명했습니다. 5600X 환경에서 메모리 증설을 고민하는 시청자에게는 DDR4 추가 지출 대신 AM5 플랫폼(7500F 등)으로의 전면 업그레이드를 추천하며 게임별 프레임 벤치마크 결과를 제시했습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "key_points": [
+      "공랭쿨러와 시스템팬, 케이스는 예산 절감이 가능하나 수랭쿨러와 파워서플라이는 반드시 검증된 브랜드를 추천",
+      "메인보드는 ASUS, MSI, GIGABYTE 3사 위주 선택 권장, SSD는 삼성과 SK하이닉스 등 신뢰도 높은 브랜드 추천",
+      "부품 AS는 박스 유무와 상관없이 가능하지만 중고 거래 및 배송 안전성을 위해 박스 보관이 편리함",
+      "DDR4 8GBx2 환경에서 16GB 추가보다는 AM5(라이젠 7500F) 기반 플랫폼 전체 업그레이드가 장기적으로 합리적"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ASUS 메인보드",
+        "timestamp": "00:26",
+        "t": 26,
+        "sentiment": "긍정",
+        "evaluation": "MSI, GIGABYTE와 함께 믿고 고를 수 있는 메이저 3사 브랜드 중 하나로 언급되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "MSI 메인보드",
+        "timestamp": "00:26",
+        "t": 26,
+        "sentiment": "긍정",
+        "evaluation": "ASUS, GIGABYTE와 함께 메인보드 추천 3대 브랜드로 제시되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "GIGABYTE 메인보드",
+        "timestamp": "00:27",
+        "t": 27,
+        "sentiment": "긍정",
+        "evaluation": "ASUS, MSI와 함께 3사 안에서 고르는 것은 괜찮다고 언급되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO",
+        "timestamp": "00:41",
+        "t": 41,
+        "sentiment": "긍정",
+        "evaluation": "SK하이닉스와 함께 최우선으로 추천하는 신뢰성 높은 SSD 브랜드 제품으로 소개되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "저렴한 SSD를 사서 쓰다 고장나서 찾아오는 경우가 많아 안전한 브랜드를 권장함",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Seasonic",
+        "model": "GX-850",
+        "timestamp": "01:07",
+        "t": 67,
+        "sentiment": "긍정",
+        "evaluation": "파워는 절대 돈을 아끼지 말아야 할 부품으로 지목하며 시소닉 등 검증된 제조사를 추천했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "SuperFlower",
+        "model": "슈퍼플라워 파워",
+        "timestamp": "01:08",
+        "t": 68,
+        "sentiment": "긍정",
+        "evaluation": "돈을 아끼지 말아야 할 파워 서플라이 추천 브랜드로 언급되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "마이크로닉스 파워",
+        "timestamp": "01:08",
+        "t": 68,
+        "sentiment": "긍정",
+        "evaluation": "파워서플라이에서 추천하는 신뢰도 있는 브랜드 중 하나로 언급되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "04:24",
+        "t": 264,
+        "sentiment": "긍정",
+        "evaluation": "DDR4 16GB 추가 구매 대신 AM5 기반 7500F 견적으로 통째로 넘어가는 것이 배틀그라운드나 오버워치 등에서 프레임 상승 폭이 크다고 적극 추천했습니다.",
+        "price_mentioned": "192,790원",
+        "value_comment": "DDR4에 40만원대 지출을 고민하느니 100만원 초반대 AM5 본체 업그레이드가 장기적으로 합리적",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "05:17",
+        "t": 317,
+        "sentiment": "긍정",
+        "evaluation": "벤치마크 비교군으로 등장하여 고성능 게이밍 CPU로 소개되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "PRO B650M-A",
+        "timestamp": "04:24",
+        "t": 264,
+        "sentiment": "중립",
+        "evaluation": "라이젠 7500F 견적 예시 구성 메인보드로 다나와 화면에 노출되었습니다.",
+        "price_mentioned": "161,740원",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "고고싱컴퓨터는 메인보드 3대 브랜드로 ASUS를 확고히 인지하고 있으므로, 100~200만원대 주력 견적용 ASUS Prime/TUF 메인보드 프로모션 및 재고 공급 제안이 매우 효과적입니다.",
+      "시청자 상담에서 라이젠 5 7500F와 9800X3D 기반 AM5 플랫폼 업그레이드를 적극 유도하고 있으므로, 7500F CPU 및 대원씨티에스 취급 AM5 메인보드(ASUS, ASRock) 번들 패키지 제안을 추천합니다.",
+      "SSD와 파워 등에서 저가형 비인증 제품 지양 및 브랜드 신뢰도를 매우 중시하므로, 대원 취급 고신뢰성 스토리지 라인업 공급을 타진해볼 수 있습니다."
+    ],
+    "trend_tags": [
+      "부품선택가이드",
+      "AM5업그레이드",
+      "라이젠7500F",
+      "ASUS메인보드",
+      "조립컴퓨터AS",
+      "파워서플라이추천"
+    ]
+  }
+}

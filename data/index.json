@@ -1,5 +1,108 @@
 [
   {
+    "id": "yJWbsjDtG2E",
+    "title": "컴터 맞출때 돈 아껴도 되는 부품 뭐가 있을까요? // 고고싱 라이브 QNA",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-20T09:04:25+00:00",
+    "analyzed_at": "2026-12-20T21:09:49+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "시청자 Q&A를 통해 CPU와 그래픽카드를 제외한 각 부품별로 예산을 아껴도 되는 부품(공랭쿨러, 시스템팬, 케이스)과 절대 아끼면 안 되는 부품(수랭쿨러, 파워, 메인보드, SSD)의 기준을 정리했습니다. 부품 박스 보관 여부에 대해 박스가 없어도 AS 자체는 가능하지만 중고 거래, 초기 환불/교환, 안전한 택배 포장을 위해 보관하는 것이 유리하다고 조언했습니다. 서멀 재도포 및 해체 공임비 10만원 질문에 대해서는 시장 자율 가격의 영역이라 평가하기 어렵지만 과도한 부품 교체 요구는 주의해야 한다고 설명했습니다. 5600X 환경에서 메모리 증설을 고민하는 시청자에게는 DDR4 추가 지출 대신 AM5 플랫폼(7500F 등)으로의 전면 업그레이드를 추천하며 게임별 프레임 벤치마크 결과를 제시했습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "부품선택가이드",
+      "AM5업그레이드",
+      "라이젠7500F",
+      "ASUS메인보드",
+      "조립컴퓨터AS",
+      "파워서플라이추천"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ASUS 메인보드",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "MSI 메인보드",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "GIGABYTE 메인보드",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Seasonic",
+        "model": "GX-850",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "SuperFlower",
+        "model": "슈퍼플라워 파워",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "마이크로닉스 파워",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "긍정",
+        "price_mentioned": "192,790원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "PRO B650M-A",
+        "sentiment": "중립",
+        "price_mentioned": "161,740원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "juq5wArRYOA",
     "title": "찐찐막 올해 마지막 이벤트(다음주부터 예약 받습니다)",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
