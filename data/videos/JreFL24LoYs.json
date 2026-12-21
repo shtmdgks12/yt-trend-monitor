@@ -1,0 +1,60 @@
+{
+  "id": "JreFL24LoYs",
+  "title": "글카에 바로 쏴주는",
+  "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+  "channel_name": "까망이컴퓨터",
+  "published": "2026-12-21T03:18:10+00:00",
+  "analyzed_at": "2026-12-21T14:34:20+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 5464,
+  "analysis": {
+    "summary": "어항형 PC 케이스에서 GPU 온도를 낮추기 위해 하단 측면에 쿨링팬이 설계된 구조를 소개하는 영상입니다. 과거와 달리 현재는 그래픽카드의 발열량이 CPU보다 훨씬 높아져 직접적인 GPU 쿨링의 필요성이 커졌다고 설명합니다. 하단 사선 팬이 그래픽카드로 직진 기류를 쏘아주는 구조를 그래픽카드 실물을 대어보며 보여줍니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "key_points": [
+      "어항형 케이스 하단 측면 팬을 통한 GPU 직접 쿨링 구조 설명",
+      "CPU보다 그래픽카드 발열이 커진 최신 PC 트렌드에 맞춘 쿨링 설계 강조",
+      "발열이 낮은 구형 그래픽카드(100~150W)와 최신 고발열 그래픽카드 비교"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "H6 Flow",
+        "timestamp": "00:05",
+        "t": 5,
+        "sentiment": "긍정",
+        "evaluation": "하단 측면에 팬이 배치되어 그래픽카드를 직접 타겟팅해 식혀주는 어항형 케이스로 쿨링 효율이 우수하다고 평가함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "GeForce RTX",
+        "timestamp": "00:00",
+        "t": 0,
+        "sentiment": "중립",
+        "evaluation": "케이스 내부 장착 시 하단 팬 기류가 어떻게 도달하는지 예시로 보여줌.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "어항형 케이스 특유의 쿨링 취약점을 극복하는 NZXT H6 Flow 시리즈 등 하단 쿨링 특화 어항 케이스 라인업 공급 및 프로모션 제안",
+      "고발열 최신 그래픽카드 조립 출고 비중이 높은 거래처이므로, 쿨링 솔루션이 우수한 NZXT 케이스와 쿨러 세트 번들 구성 제안 효과적",
+      "쇼츠 및 브이로그 형태의 기능성 설명 콘텐츠를 활발히 올리므로 신제품 출시 시 기능 소개용 샘플 협찬 고려"
+    ],
+    "trend_tags": [
+      "어항케이스",
+      "GPU쿨링",
+      "NZXT",
+      "그래픽카드발열",
+      "하단팬"
+    ]
+  }
+}

@@ -1,5 +1,43 @@
 [
   {
+    "id": "JreFL24LoYs",
+    "title": "글카에 바로 쏴주는",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-21T03:18:10+00:00",
+    "analyzed_at": "2026-12-21T14:34:20+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "어항형 PC 케이스에서 GPU 온도를 낮추기 위해 하단 측면에 쿨링팬이 설계된 구조를 소개하는 영상입니다. 과거와 달리 현재는 그래픽카드의 발열량이 CPU보다 훨씬 높아져 직접적인 GPU 쿨링의 필요성이 커졌다고 설명합니다. 하단 사선 팬이 그래픽카드로 직진 기류를 쏘아주는 구조를 그래픽카드 실물을 대어보며 보여줍니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "tags": [
+      "어항케이스",
+      "GPU쿨링",
+      "NZXT",
+      "그래픽카드발열",
+      "하단팬"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "H6 Flow",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "GeForce RTX",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "yJWbsjDtG2E",
     "title": "컴터 맞출때 돈 아껴도 되는 부품 뭐가 있을까요? // 고고싱 라이브 QNA",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
