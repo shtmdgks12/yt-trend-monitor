@@ -1,0 +1,126 @@
+{
+  "id": "QyltkLdN7F4",
+  "title": "12월 조립PC 추천견적｜조립컴퓨터·컴퓨터 견적·게이밍PC·게이밍컴퓨터｜가격대별 블랙·화이트 BEST 5",
+  "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
+  "channel_name": "마인드피씨",
+  "published": "2026-12-21T08:30:21+00:00",
+  "analyzed_at": "2026-12-22T22:59:42+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 35737,
+  "analysis": {
+    "summary": "마인드피씨에서 12월 추천 견적으로 140만 원대부터 260만 원대까지 총 5가지 게이밍 PC 라인업을 블랙과 화이트 색상 옵션으로 구성하여 소개합니다. 엔트리급 인텔 i5-14400F 구성부터 가성비 메인스트림 라이젠 7500F, 강력한 게이밍 성능의 7500X3D 및 7800X3D 기반 시스템, 그리고 QHD 환경을 위한 7800X3D와 MANLI RTX 5070 조합까지 다채롭게 제안합니다. 모든 시스템은 조립, 세팅, 과부하 테스트 완료 후 출고되며 3년 무상 A/S(1년 출장 포함) 혜택을 제공합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "모든 견적을 블랙과 화이트 2가지 색상 디자인으로 이원화 구성(화이트 구성 시 6만 원 추가)",
+      "FHD 및 QHD 게이밍 환경에 맞춰 140만 원대부터 260만 원대까지 5단계 예산별 라인업 제공",
+      "메인스트림 이상 라인업에서 AMD AM5 플랫폼(7500F, 7500X3D, 7800X3D)을 적극 채택하여 업그레이드 편의성 및 게임 프레임 방어 강조",
+      "QHD 고사양 게이밍 PC(5번 구성)에 당사 유통 브랜드인 MANLI 그래픽카드 채택",
+      "전 제품 정품 OS 세팅, 출고 전 정밀 테스트, 전국 무료 배송 및 3년 무상 A/S 지원"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-14400F",
+        "timestamp": "00:39",
+        "t": 39,
+        "sentiment": "긍정",
+        "evaluation": "DDR4 메모리와 매칭하여 본체 가격을 낮춘 실속형 FHD 게이밍 구성에 탑재되었습니다.",
+        "price_mentioned": "블랙 146만 원 / 화이트 152만 원 (완제 기준)",
+        "value_comment": "모니터와 주변기기까지 함께 구매해야 하는 입문자에게 적합한 가격대 성능비 제공",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "01:25",
+        "t": 85,
+        "sentiment": "긍정",
+        "evaluation": "DDR5 메모리 및 AM5 플랫폼 기반으로 향후 상위 CPU 업그레이드가 용이한 12월 베스트셀러 메인스트림 CPU로 추천되었습니다.",
+        "price_mentioned": "블랙 167만 원 / 화이트 173만 원 (완제 기준)",
+        "value_comment": "장기적인 플랫폼 유지력과 합리적인 예산 구성을 동시에 충족하는 가성비 모델",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "timestamp": "02:09",
+        "t": 129,
+        "sentiment": "긍정",
+        "evaluation": "3D V-Cache 기술이 적용되어 배틀그라운드나 아이온2 등 프레임 유지가 중요한 게임에서 18만 5천 원 추가 투자 대비 폭발적인 게이밍 성능을 발휘합니다.",
+        "price_mentioned": "블랙 185만 5천 원 / 화이트 191만 5천 원 (완제 기준)",
+        "value_comment": "200만 원 언더 예산에서 X3D의 압도적인 게임 캐시 성능을 누릴 수 있는 뛰어난 가성비",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "03:00",
+        "t": 180,
+        "sentiment": "긍정",
+        "evaluation": "240Hz급 초고주사율 모니터 사용자나 대규모 전투 게임에서 끊김 없는 게이밍 환경을 제공하는 원탑 게이밍 프로세서로 소개되었습니다.",
+        "price_mentioned": "블랙 198만 원 / 화이트 204만 원 (완제 기준)",
+        "value_comment": "200만 원 안팎 예산에서 최고의 CPU 게이밍 퍼포먼스를 원하는 유저에게 최적",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "GeForce RTX 5070 Nebula D7 12GB",
+        "timestamp": "04:04",
+        "t": 244,
+        "sentiment": "긍정",
+        "evaluation": "QHD 고사양 게이밍 환경에서 높은 옵션과 프레임을 안정적으로 방어해 주는 고성능 그래픽카드로 메인 채택되었습니다.",
+        "price_mentioned": "블랙 255만 원 / 화이트 261만 원 (완제 기준)",
+        "value_comment": "7800X3D와 매칭되어 QHD 고주사율 게이밍을 완성하는 핵심 구성 요소",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B650M K",
+        "timestamp": "01:25",
+        "t": 85,
+        "sentiment": "중립",
+        "evaluation": "라이젠 7500F 및 7500X3D 메인스트림 견적의 기본 보드로 채택되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B650M GAMING X AX",
+        "timestamp": "03:00",
+        "t": 180,
+        "sentiment": "중립",
+        "evaluation": "7800X3D 기반의 퍼포먼스 및 QHD 고사양 PC에 Wi-Fi 지원 보드로 사용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "마인드피씨는 5개 추천 견적 중 4개에 AMD 라이젠 CPU(7500F, 7500X3D, 7800X3D)를 채택하고 있어 대원CTS의 라이젠 CPU 물량 공급 및 프로모션 단가 협의 시 주력 파트너로서 협상력이 높습니다.",
+      "5번 견적(QHD 고사양 게이밍 PC)에 당사 수입 브랜드인 'MANLI GeForce RTX 5070 Nebula'가 메인 채택되어 판매 중이므로, 해당 모델의 공급 안정화 지원 및 화이트 빌드 수요를 위한 화이트 컬러 라인업 제안이 효과적입니다.",
+      "AMD 플랫폼 메인보드로 타사 유통(피씨디렉트)의 기가바이트 B650M K / GAMING X가 전량 채택되어 있으므로, 가성비 경쟁력이 뛰어난 ASRock B650M PG Lightning 또는 ASUS Prime/TUF B650M 라인업을 번들 할인 프로모션과 함께 역제안할 필요가 있습니다.",
+      "화이트 콘셉트 조립 PC 비중이 5개 전 모델에 걸쳐 강조되고 있으므로, 당사 취급 브랜드 중 화이트 에디션 부품(ASUS 화이트 메인보드/VGA, NZXT 쿨러/케이스 등)의 패키지 특가 구성을 기획해 볼 수 있습니다."
+    ],
+    "trend_tags": [
+      "월간추천견적",
+      "게이밍PC",
+      "블랙앤화이트",
+      "라이젠X3D",
+      "7800X3D",
+      "MANLI",
+      "RTX5070",
+      "QHD게이밍"
+    ]
+  }
+}

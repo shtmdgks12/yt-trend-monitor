@@ -1,5 +1,86 @@
 [
   {
+    "id": "QyltkLdN7F4",
+    "title": "12월 조립PC 추천견적｜조립컴퓨터·컴퓨터 견적·게이밍PC·게이밍컴퓨터｜가격대별 블랙·화이트 BEST 5",
+    "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
+    "channel_name": "마인드피씨",
+    "published": "2026-12-21T08:30:21+00:00",
+    "analyzed_at": "2026-12-22T22:59:42+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "마인드피씨에서 12월 추천 견적으로 140만 원대부터 260만 원대까지 총 5가지 게이밍 PC 라인업을 블랙과 화이트 색상 옵션으로 구성하여 소개합니다. 엔트리급 인텔 i5-14400F 구성부터 가성비 메인스트림 라이젠 7500F, 강력한 게이밍 성능의 7500X3D 및 7800X3D 기반 시스템, 그리고 QHD 환경을 위한 7800X3D와 MANLI RTX 5070 조합까지 다채롭게 제안합니다. 모든 시스템은 조립, 세팅, 과부하 테스트 완료 후 출고되며 3년 무상 A/S(1년 출장 포함) 혜택을 제공합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "월간추천견적",
+      "게이밍PC",
+      "블랙앤화이트",
+      "라이젠X3D",
+      "7800X3D",
+      "MANLI",
+      "RTX5070",
+      "QHD게이밍"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-14400F",
+        "sentiment": "긍정",
+        "price_mentioned": "블랙 146만 원 / 화이트 152만 원 (완제 기준)",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "긍정",
+        "price_mentioned": "블랙 167만 원 / 화이트 173만 원 (완제 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "블랙 185만 5천 원 / 화이트 191만 5천 원 (완제 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "블랙 198만 원 / 화이트 204만 원 (완제 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "GeForce RTX 5070 Nebula D7 12GB",
+        "sentiment": "긍정",
+        "price_mentioned": "블랙 255만 원 / 화이트 261만 원 (완제 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B650M K",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B650M GAMING X AX",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "JreFL24LoYs",
     "title": "글카에 바로 쏴주는",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
