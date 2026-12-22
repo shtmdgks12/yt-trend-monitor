@@ -1,0 +1,171 @@
+{
+  "id": "rZmvfT3cn3U",
+  "title": "답답해서 만든 가격만 특가 PC, 부품퀄은 특가가 아닙니다.",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-22T08:45:09+00:00",
+  "analyzed_at": "2026-12-23T08:04:36+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 44279,
+  "analysis": {
+    "summary": "GTA6 PC판 출시를 대비해 AMD 및 유통사 대원CTS의 제품 지원을 바탕으로 기획된 라라랜드(AMD CPU + 라데온) 한정 특가 PC를 소개하는 영상입니다. PowerColor RX 9070 XT 16GB가 RTX 5070 Ti 대비 97.9%의 성능을 내면서도 가격은 훨씬 저렴해 가성비가 매우 뛰어나다는 점을 벤치마크로 입증했습니다. 해당 특가 PC는 7800X3D/9800X3D와 ASUS B850 TUF 메인보드, ASUS 수랭쿨러, NZXT 케이스 등 대원CTS 유통 주요 고품질 부품으로 알차게 구성되었으며 10대 한정 수량으로 판매됩니다.",
+    "video_type": "조립/견적",
+    "sponsored": true,
+    "key_points": [
+      "GTA6 PC판 출시에 대비한 AMD 라이젠 + 라데온 그래픽카드 탑재 특가 PC 10대 한정 판매",
+      "RX 9070 XT 16GB가 RTX 5070 Ti 대비 약 98% 성능에 가격은 146만 원대로 가성비 우수",
+      "배틀그라운드에서도 RX 9070 XT(228.2fps)가 RTX 5070(209.1fps)을 상회",
+      "ASUS B850 TUF 메인보드, ASUS PRIME LC 360 수랭, NZXT S5 RGB 케이스 등 대원CTS 라인업 대거 채택",
+      "특가 완제 PC 가격: 7800X3D 모델 349만 원, 9800X3D 모델 369만 원"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "POWERCOLOR",
+        "model": "라데온 RX 9070 XT Hellhound D6 16GB",
+        "timestamp": "01:38",
+        "t": 98,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5070 Ti 16GB 대비 97.9% 성능을 내면서 가격은 146만 원대로 훨씬 저렴해 가성비가 미쳤다고 극찬함. 배그에서도 RTX 5070보다 높은 프레임을 기록함.",
+        "price_mentioned": "1,459,000원(리퍼 기준 146만 원)",
+        "value_comment": "RTX 5070 Ti(233만 원), RTX 5070(150만 원) 대비 1% 성능당 투자비용이 가장 우수함",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 7 9800X3D",
+        "timestamp": "01:48",
+        "t": 108,
+        "sentiment": "긍정",
+        "evaluation": "RX 9070 XT와 최적으로 어울리는 고성능 게이밍 CPU로 투표 및 특가 본체 구성에 채택됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 7 7800X3D",
+        "timestamp": "06:01",
+        "t": 361,
+        "sentiment": "긍정",
+        "evaluation": "가성비 게이밍 빌드를 위해 9800X3D의 대안으로 함께 구성된 349만 원 특가 본체 기본 CPU.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850-PLUS WIFI",
+        "timestamp": "04:06",
+        "t": 246,
+        "sentiment": "긍정",
+        "evaluation": "차후 고성능 CPU 업그레이드까지 충분히 소화 가능한 튼튼한 전원부와 신뢰성을 갖춘 메인보드로 추천함.",
+        "price_mentioned": "",
+        "value_comment": "추가 지출 없이 장기 사용 가능한 안정적인 선택지",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "ASUS",
+        "model": "PRIME LC 360 ARGB",
+        "timestamp": "05:42",
+        "t": 342,
+        "sentiment": "긍정",
+        "evaluation": "특가 PC 상단 빈 공간을 채우고 풀 RGB 감성을 완성해주는 3열 수랭쿨러로 탑재됨.",
+        "price_mentioned": "",
+        "value_comment": "특가 구성에 3열 수랭쿨러까지 기본 포함해 만족도 높음",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "S5 RGB Deluxe (블랙)",
+        "timestamp": "05:06",
+        "t": 306,
+        "sentiment": "긍정",
+        "evaluation": "측면 3개, 후면 1개, 하단 글카 전용 쿨러까지 총 5개의 쿨러가 기본 장착된 깔끔한 데스크탑 케이스.",
+        "price_mentioned": "",
+        "value_comment": "기본 팬 5개 제공 및 우수한 쿨링 구조로 추가 팬 구매 필요 없음",
+        "is_our_brand": true
+      },
+      {
+        "category": "메모리",
+        "brand": "Apacer",
+        "model": "DDR5-6000 CL38 NOX RGB 32GB",
+        "timestamp": "03:34",
+        "t": 214,
+        "sentiment": "긍정",
+        "evaluation": "추가 지출 방지를 위해 32GB 용량을 확보하고 RGB 튜닝 효과까지 갖춘 준수한 메모리.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "삼성전자",
+        "model": "PM9A1a M.2 NVMe 1TB",
+        "timestamp": "04:26",
+        "t": 266,
+        "sentiment": "긍정",
+        "evaluation": "디램리스나 저가형 제품 대신 신뢰할 수 있는 삼성 최신 병행수입 SSD 1TB를 장착함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "Classic II 850W 80PLUS 골드 풀모듈러 ATX3.1",
+        "timestamp": "04:50",
+        "t": 290,
+        "sentiment": "긍정",
+        "evaluation": "국밥처럼 든든한 마이크로닉스의 850W 골드 풀모듈러 파워로 특가 본체에 아낌없이 투입함.",
+        "price_mentioned": "",
+        "value_comment": "특가 PC에 이름 없는 저가형 파워 대신 믿을 만한 골드 파워 탑재",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "고고싱컴퓨터",
+        "model": "고고싱 특가 PC (7800X3D + RX 9070 XT)",
+        "timestamp": "06:03",
+        "t": 363,
+        "sentiment": "긍정",
+        "evaluation": "정상가 393만 원에서 44만 원 할인된 가격에 대원 포토리뷰 참여 시 체감가 추가 인하 가능한 기획 PC.",
+        "price_mentioned": "3,490,000원",
+        "value_comment": "정상가 393만 원 대비 44만 원 할인",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "고고싱컴퓨터",
+        "model": "고고싱 특가 PC (9800X3D + RX 9070 XT)",
+        "timestamp": "06:14",
+        "t": 374,
+        "sentiment": "긍정",
+        "evaluation": "최상급 게이밍 CPU와 RX 9070 XT의 조합으로 369만 원에 10대 한정 제공되는 고성능 특가 PC.",
+        "price_mentioned": "3,690,000원",
+        "value_comment": "정상가 413만 원 대비 44만 원 할인",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "평소 100~200만 원대 주력 매장이지만, 대원CTS 협업을 통해 300만 원대 하이엔드 라라랜드(AMD+PowerColor+ASUS+NZXT) 특가 기획전을 성사시켰으므로 10대 한정 완판 여부를 모니터링하고 추가 물량 공급 타진 필요",
+      "PowerColor RX 9070 XT Hellhound가 RTX 5070 Ti 대비 탁월한 가격 경쟁력과 성능으로 소비자 반응이 뜨거우므로, 매장의 주력 가격대(100~200만 원대)에 맞춘 메인스트림 라데온(예: RX 9060/9070 non-XT) 번들 기획전 후속 제안 유효",
+      "ASUS TUF B850 메인보드, ASUS 3열 수랭쿨러, NZXT S5 케이스 등 대원CTS 유통 핵심 부품들을 세트로 묶어 진행한 포토리뷰 프로모션 반응이 좋으므로, 향후 완제 PC 기획 시에도 대원CTS 통합 패키지 공급 단가 인하 및 리뷰 리워드 지원 지속 협의 권장"
+    ],
+    "trend_tags": [
+      "RX9070XT",
+      "9800X3D",
+      "라라랜드",
+      "GTA6준비PC",
+      "가성비하이엔드",
+      "대원CTS특가"
+    ]
+  }
+}

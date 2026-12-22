@@ -1,0 +1,158 @@
+{
+  "id": "S6hyp8lM9Vg",
+  "title": "케이블이 1도 안보이는 초 깔끔! 화이트 게이밍 PC 만들기 [9800X3D + RX9070XT]",
+  "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
+  "channel_name": "영재컴퓨터",
+  "published": "2026-12-22T08:11:24+00:00",
+  "analyzed_at": "2026-12-23T08:02:20+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 14661,
+  "analysis": {
+    "summary": "리안리 O11 VISION COMPACT 화이트 케이스와 후면 커넥터 방식의 BTF 메인보드를 활용해 케이블 노출을 최소화한 올화이트 게이밍 PC 조립 빌드 영상입니다. 프로세서로 AMD 라이젠 7 9800X3D와 ASUS TUF GAMING B850-BTF 메인보드, 사파이어 RX 9070 XT 그래픽카드가 사용되었습니다. 깔끔한 내부 선정리와 감성을 극대화한 빌드 구성 후 스모크 테스터를 통해 내부 공기 흐름을 시연했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "ASUS BTF 후면 커넥터 메인보드를 활용해 전면부 케이블 노출이 없는 깔끔한 화이트 PC 빌드 구성",
+      "대원씨티에스 정품 스티커가 부착된 AMD 라이젠 7 9800X3D 프로세서 탑재",
+      "리안리 O11 VISION COMPACT 케이스 및 8.8인치 유니버설 스크린 장착으로 튜닝 감성 극대화",
+      "스모크 머신을 통한 하단/측면 흡기 및 후면 배기 공기 흐름 검증"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "00:19",
+        "t": 19,
+        "sentiment": "긍정",
+        "evaluation": "하이엔드 게이밍 PC의 핵심 프로세서로 대원씨티에스 정품 패키지가 사용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B850-BTF WIFI W",
+        "timestamp": "00:17",
+        "t": 17,
+        "sentiment": "긍정",
+        "evaluation": "케이블을 후면으로 연결하는 화이트 BTF 규격 메인보드로 깔끔한 빌드를 가능하게 합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "SAPPHIRE",
+        "model": "NITRO+ RX 9070 XT OC 16GB PhantomLink Polar",
+        "timestamp": "00:50",
+        "t": 50,
+        "sentiment": "긍정",
+        "evaluation": "화이트 콘셉트에 최적화된 트리플 팬 쿨러 디자인의 라데온 그래픽카드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "GeIL",
+        "model": "DDR5-6000 CL36 GEMINI RGB White 32GB (16GB x 2)",
+        "timestamp": "00:23",
+        "t": 23,
+        "sentiment": "중립",
+        "evaluation": "화이트 방열판과 RGB LED가 적용된 고클럭 DDR5 튜닝 메모리입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Crucial",
+        "model": "T500 NVMe 1TB",
+        "timestamp": "00:29",
+        "t": 29,
+        "sentiment": "중립",
+        "evaluation": "PCIe 4.0 기반의 고성능 NVMe SSD로 시스템 메인 저장장치로 장착되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "darkFlash",
+        "model": "WAVE DV360S MAX ARGB White",
+        "timestamp": "00:39",
+        "t": 39,
+        "sentiment": "긍정",
+        "evaluation": "LCD 디스플레이가 탑재된 3열 수랭 쿨러로 시스템 정보 표시 및 튜닝 효과를 제공합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Segotep",
+        "model": "NR12 ARGB PWM White",
+        "timestamp": "00:36",
+        "t": 36,
+        "sentiment": "중립",
+        "evaluation": "케이스 내부 통풍과 ARGB 튜닝을 위해 총 8개가 장착되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "주변기기",
+        "brand": "Lian Li",
+        "model": "8.8\" Universal Screen White",
+        "timestamp": "00:47",
+        "t": 47,
+        "sentiment": "긍정",
+        "evaluation": "시스템 모니터링 정보를 내부에서 출력할 수 있는 8.8인치 범용 스크린 액세서리입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Cooler Master",
+        "model": "ELITE GOLD 850 ATX 3.1 White",
+        "timestamp": "00:57",
+        "t": 57,
+        "sentiment": "중립",
+        "evaluation": "ATX 3.1 규격을 지원하는 850W 화이트 풀모듈러 파워서플라이입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Lian Li",
+        "model": "O11 VISION COMPACT White",
+        "timestamp": "00:14",
+        "t": 14,
+        "sentiment": "긍정",
+        "evaluation": "3면 유리 패널과 후면 커넥터 보드를 지원하는 콤팩트 화이트 튜닝 케이스입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "영재컴퓨터는 커스텀 감성 및 히든 커넥터(BTF) 빌드 수요가 높아, 자사 유통 ASUS BTF 메인보드 및 화이트 라인업의 지속적인 재고 지원 및 패키지 프로모션이 주효할 수 있습니다.",
+      "영상에서 AMD 라이젠 7 9800X3D 대원씨티에스 정품 유통 스티커가 명확히 노출되고 있으므로, 9800X3D 및 9000시리즈 X3D 프로세서의 공급 안정성과 번들 프로모션을 제안하여 하이엔드 게이밍 빌드 점유율을 유지할 필요가 있습니다.",
+      "화이트 튜닝 빌드 비중이 높은 점을 감안해 커세어(CORSAIR)의 iCUE LINK 화이트 쿨러/팬 및 튜닝 메모리나 NZXT의 화이트 쿨러 라인업 교체 제안도 고려해볼 만합니다."
+    ],
+    "trend_tags": [
+      "BTF",
+      "히든커넥터",
+      "9800X3D",
+      "화이트PC",
+      "O11Vision",
+      "커스텀PC"
+    ]
+  }
+}

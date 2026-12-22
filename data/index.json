@@ -1,5 +1,219 @@
 [
   {
+    "id": "rZmvfT3cn3U",
+    "title": "답답해서 만든 가격만 특가 PC, 부품퀄은 특가가 아닙니다.",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-22T08:45:09+00:00",
+    "analyzed_at": "2026-12-23T08:04:36+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "GTA6 PC판 출시를 대비해 AMD 및 유통사 대원CTS의 제품 지원을 바탕으로 기획된 라라랜드(AMD CPU + 라데온) 한정 특가 PC를 소개하는 영상입니다. PowerColor RX 9070 XT 16GB가 RTX 5070 Ti 대비 97.9%의 성능을 내면서도 가격은 훨씬 저렴해 가성비가 매우 뛰어나다는 점을 벤치마크로 입증했습니다. 해당 특가 PC는 7800X3D/9800X3D와 ASUS B850 TUF 메인보드, ASUS 수랭쿨러, NZXT 케이스 등 대원CTS 유통 주요 고품질 부품으로 알차게 구성되었으며 10대 한정 수량으로 판매됩니다.",
+    "video_type": "조립/견적",
+    "sponsored": true,
+    "tags": [
+      "RX9070XT",
+      "9800X3D",
+      "라라랜드",
+      "GTA6준비PC",
+      "가성비하이엔드",
+      "대원CTS특가"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "POWERCOLOR",
+        "model": "라데온 RX 9070 XT Hellhound D6 16GB",
+        "sentiment": "긍정",
+        "price_mentioned": "1,459,000원(리퍼 기준 146만 원)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850-PLUS WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "ASUS",
+        "model": "PRIME LC 360 ARGB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "NZXT",
+        "model": "S5 RGB Deluxe (블랙)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메모리",
+        "brand": "Apacer",
+        "model": "DDR5-6000 CL38 NOX RGB 32GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "삼성전자",
+        "model": "PM9A1a M.2 NVMe 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "Classic II 850W 80PLUS 골드 풀모듈러 ATX3.1",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "고고싱컴퓨터",
+        "model": "고고싱 특가 PC (7800X3D + RX 9070 XT)",
+        "sentiment": "긍정",
+        "price_mentioned": "3,490,000원",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "고고싱컴퓨터",
+        "model": "고고싱 특가 PC (9800X3D + RX 9070 XT)",
+        "sentiment": "긍정",
+        "price_mentioned": "3,690,000원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "S6hyp8lM9Vg",
+    "title": "케이블이 1도 안보이는 초 깔끔! 화이트 게이밍 PC 만들기 [9800X3D + RX9070XT]",
+    "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
+    "channel_name": "영재컴퓨터",
+    "published": "2026-12-22T08:11:24+00:00",
+    "analyzed_at": "2026-12-23T08:02:20+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "리안리 O11 VISION COMPACT 화이트 케이스와 후면 커넥터 방식의 BTF 메인보드를 활용해 케이블 노출을 최소화한 올화이트 게이밍 PC 조립 빌드 영상입니다. 프로세서로 AMD 라이젠 7 9800X3D와 ASUS TUF GAMING B850-BTF 메인보드, 사파이어 RX 9070 XT 그래픽카드가 사용되었습니다. 깔끔한 내부 선정리와 감성을 극대화한 빌드 구성 후 스모크 테스터를 통해 내부 공기 흐름을 시연했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "BTF",
+      "히든커넥터",
+      "9800X3D",
+      "화이트PC",
+      "O11Vision",
+      "커스텀PC"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF GAMING B850-BTF WIFI W",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "SAPPHIRE",
+        "model": "NITRO+ RX 9070 XT OC 16GB PhantomLink Polar",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "GeIL",
+        "model": "DDR5-6000 CL36 GEMINI RGB White 32GB (16GB x 2)",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Crucial",
+        "model": "T500 NVMe 1TB",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "darkFlash",
+        "model": "WAVE DV360S MAX ARGB White",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Segotep",
+        "model": "NR12 ARGB PWM White",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "주변기기",
+        "brand": "Lian Li",
+        "model": "8.8\" Universal Screen White",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Cooler Master",
+        "model": "ELITE GOLD 850 ATX 3.1 White",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Lian Li",
+        "model": "O11 VISION COMPACT White",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "QyltkLdN7F4",
     "title": "12월 조립PC 추천견적｜조립컴퓨터·컴퓨터 견적·게이밍PC·게이밍컴퓨터｜가격대별 블랙·화이트 BEST 5",
     "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
