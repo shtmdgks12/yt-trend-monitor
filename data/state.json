@@ -79,7 +79,6 @@
     },
     "UCNCZoEdHHuF76DZ78IBJvlQ": {
       "seen": [
-        "AYIglwTpTw4",
         "c5J4srMR1Vo",
         "kCnUrQkXLbw",
         "KGivKFfjtOo",
@@ -95,6 +94,7 @@
         "yHxANAKLf58",
         "HmLONvgpPL8",
         "WxPj81MN25k",
+        "AYIglwTpTw4",
         "nfpNorSnndg",
         "zGHp20BQ3t0",
         "ltF9ZrNsyes",
@@ -401,8 +401,8 @@
       "description": "암튼 얇았죠\n\n양컴 홈페이지 \nhttps://www.yangcom.co.kr\n양컴 AI\nhttps://www.yangcomai.co.kr/\n양컴 인스타\nhttps://www.instagram.com/yangcom_official/\n양컴 블로그\nhttps://blog.naver.com/combox0\n양컴 카톡\nhttp://pf.kakao.com/_CAxhtC/chat",
       "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
       "channel_name": "양컴",
-      "attempts": 1,
-      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "attempts": 2,
+      "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-l"
     },
     {
       "id": "AYIglwTpTw4",
@@ -412,7 +412,7 @@
       "description": "질문하실때  사용용도,예산등을 말해주세요 \n어지간하면 답해드리니 도배금지  후원링크 ( https://toon.at/donate/qorwhdghk118 )\nhttp://cafe.daum.net/sinsungzo  - 견적문의 카페 (다음)\n(아 그나저나 꼭 답변듣고싶으면 2천원 유료 질문하시면 놓치지않습니다 ㅋㅋㅋㅋ)",
       "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
       "channel_name": "신성조의 pc공방",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-l"
     },
     {
@@ -423,7 +423,7 @@
       "description": "몹시 주관적이라.. 참고로만 쓰세요\n중요도는 \n1) 불량율 (판매 데이터에 따름)\n2) 쓰기 속도 저하\n3) 가격대비 성능 (가성비)\n4) 과거 이슈 \n순으로 티어를 매겼습니다",
       "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
       "channel_name": "신성조의 pc공방",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     {
@@ -434,8 +434,8 @@
       "description": "조립컴퓨터를 구매하러 여자친구와 함께 방문한 고객님. 컴퓨터 포장을 마무리하는 순간, 예상치 못한 가격 질문에 당황했습니다.\n\n\"요즘 이런 컴퓨터는 얼마 정도면 사요?\"\n\n컴퓨터 조립·판매 20년 차 고고싱컴퓨터에서도 여전히 대답하기 어려운 순간이 있습니다.\n\n조립컴퓨터 가격은 CPU, 그래픽카드, 메모리 등 부품 구성과 사용 목적에 따라 크게 달라집니다.",
       "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
       "channel_name": "고고싱컴퓨터",
-      "attempts": 1,
-      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "attempts": 2,
+      "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-l"
     },
     {
       "id": "QyltkLdN7F4",
@@ -445,8 +445,8 @@
       "description": "조립PC 추천견적｜블랙·화이트 BEST 5\n인기 게이밍PC 5종을 블랙과 화이트로 구성했습니다.\n배틀그라운드, 아이온2, 롤, 발로란트부터 고사양 스팀 게임까지.\n게임과 예산에 맞는 성능, 취향에 맞는 디자인을 소개합니다.━━━━━━━━━━━━━━━━━━\n\n■ 제품 확인 및 구매 상담\n\n💻 추천견적 및 상세 사양\nhttps://mindpc.co.kr/shop/monthly_estimate_mindpc.html\n\n💬 카카오톡 구매 상담\nhttps://pf.kakao.com/_PxcKPxl\n\n📞 콜센터 전화 상담\n070-4257-8007 (평일 10:00~18:00)\n\n🎁 댓글 참여 추가 할인 이벤트\n\n관심 있는 제품 번호와 주로 플레이하는 게임을 댓글로 남겨주세요.\n사용 환경에 맞는 사양 상담과 함께 구매 시 1만 원 추가 할인 혜택을 안내해 드립니다.\n\n✅ 마인드피씨 구매 혜택\n\n윈도우 설치 및 기본 세팅 완료\n출고 전 안정화 테스트\n전국 무료 배송\n무상 3년 A/S 및 1년 출장 A/S\n기존 컴퓨터 보상판매\n댓글 참여 추가 할인\n\n💬 컴퓨터 구매 상담 방법\n\n컴퓨터 사양을 잘 모르셔도 괜찮습니다.\n아래 내용을 카카오톡으로 보내주시면 예산과 사용 환경에 맞춰 상담해 드립니다.\n① 구매 예정 예산\n② 주로 플레이하는 게임 및 사용 목적\n③ 사용 중인 모니터 해상도 및 주사율\n④ 기존 컴퓨터 보상판매 여부\n⑤ 관심 있는 추천견적 제품 번호\n\n모니터 사양을 모르시는 경우 모델명이나 사진을 보내주셔도 됩니다.\n\n🔄 기존 컴퓨터 보상판매\n\n기존에 사용하던 컴퓨터의 사양과 사진을 보내주시면 예상 매입금액을 안내해 드립니다.\n새 컴퓨터 구매부터 기존 컴퓨터 매입까지 한 번에 진행할 수 있습니다.\n\n■ 영상 타임라인\n\n00:00 인트로\n00:39 인텔 게이밍 에디션PC\n01:25 메인스트림 게이밍PC\n02:29 X3D 밸런스 게이밍PC\n03:00 퍼포먼스 게이밍PC\n04:03 QHD 고사양 게이밍PC\n05:33 마무리\n\n━━━━━━━━━━━━━━━━━━\n\n예산과 주로 즐기는 게임, 사용 중인 모니터를 알려주시면 필요한 사양부터 구매 비용까지 상담해 드립니다.\n\n고민은 줄이고, 결론은 쉽게.\n마인드피씨 권프로입니다.\n\n#조립PC #조립컴퓨터 #컴퓨터견적 #게이밍PC #게이밍컴퓨터 #컴퓨터추천 #12월추천견적 #화이트PC #블랙PC #RTX5060Ti #RTX5070 #7800X3D #배틀그라운드 #아이온2 #마인드피씨",
       "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
       "channel_name": "마인드피씨",
-      "attempts": 1,
-      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "attempts": 2,
+      "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-l"
     },
     {
       "id": "NhzgBDRMDxs",
@@ -456,7 +456,7 @@
       "description": "EVOLV X2 MATRIX 선없는 끝판왕!! 컴퓨터 깔끔하게조립해드렸습니다.\n\nTYPC 에서 출고되는 모든 조립PC는 완전무상 AS 3년, 엄격한 선정리가 기본입니다.\n\n-견적상담소\n카카오톡플친= http://pf.kakao.com/_UMSxmb\n카카오톡  \"@추천하는남자\"  검색하면되용 \n평일 10시~ 21시 빠르게답변가능한시간 \n이외의 시간에는 느릴수도,...♥ \n\n컴퓨터살래용? = https://mkt.shopping.naver.com/link/68391121881c5b310ec44156\n\n00:00 처음 보여드리는 이볼브 조합\n00:16 오늘의 빌드 사양은요?\n00:32 조립을 시작하죠~\n01:38 새로 산 고양이 칼 자랑\n03:20 신상 램 등장\n10:52 이볼브 X2의 또 다른 맛\n16:14 제트기 엔진 같은 글카\n18:49 스텔스의 선 정리\n24:36 이볼브 매트릭스 뷰티 타임\n\n#컴퓨터조립 #PCBUILD",
       "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
       "channel_name": "티와이 시스템",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-l"
     },
     {
@@ -467,8 +467,8 @@
       "description": "#까망이컴퓨터 #AI컴퓨터 #컴퓨터조립 #그래픽카드",
       "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
       "channel_name": "까망이컴퓨터",
-      "attempts": 1,
-      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "attempts": 2,
+      "last_error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-l"
     }
   ]
 }
