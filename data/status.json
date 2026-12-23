@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23T08:01:38+09:00",
+  "last_run": "2026-12-23T14:56:43+09:00",
   "channels": [
     {
       "name": "영재컴퓨터",
@@ -7,8 +7,8 @@
       "ok": true,
       "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
       "title": "YJMOD x 영재컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-22T08:11:24+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-22T08:57:20.515383+00:00",
       "new": 0
     },
     {
@@ -17,8 +17,8 @@
       "ok": true,
       "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
       "title": "양컴",
-      "via": "RSS",
-      "latest": "2026-12-21T09:36:51+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-19T05:57:58.628316+00:00",
       "new": 0
     },
     {
@@ -27,8 +27,8 @@
       "ok": true,
       "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
       "title": "신성조",
-      "via": "RSS",
-      "latest": "2026-12-21T11:33:05+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-22T05:58:36.348441+00:00",
       "new": 0
     },
     {
@@ -37,8 +37,8 @@
       "ok": true,
       "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
       "title": "고고싱컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-22T08:45:09+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-22T08:59:14.398735+00:00",
       "new": 0
     },
     {
@@ -47,8 +47,8 @@
       "ok": true,
       "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
       "title": "마인드피씨",
-      "via": "RSS",
-      "latest": "2026-12-21T08:30:21+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-22T05:59:52.175911+00:00",
       "new": 0
     },
     {
@@ -67,8 +67,8 @@
       "ok": true,
       "channel_id": "UCH68EUyCP5Uv27gP-oucXCw",
       "title": "웰메이드컴퓨터 TV",
-      "via": "RSS",
-      "latest": "2026-11-18T11:00:31+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-11-23T06:00:32.590894+00:00",
       "new": 0
     },
     {
@@ -78,22 +78,27 @@
       "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
       "title": "까망이컴퓨터",
       "via": "RSS",
-      "latest": "2026-12-22T08:56:22+00:00",
-      "new": 0
+      "latest": "2026-12-23T03:36:07+00:00",
+      "new": 1
     }
   ],
-  "analyzed": 2,
+  "analyzed": 0,
   "errors": [
     {
       "id": "wPVMRdEcBN0",
       "title": "이 가격에 이 성능이면 그냥 사세요 (게임 테스트까지 완료)",
-      "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-l"
     },
     {
       "id": "isbMNz24rEA",
       "title": "12월 22일 자사몰은 주말쯤에 오픈",
       "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-l"
+    },
+    {
+      "id": "SiKvg90NhNE",
+      "title": "5600X3D가 좋은 이유",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-l"
     }
   ],
-  "queue": 2
+  "queue": 1
 }
