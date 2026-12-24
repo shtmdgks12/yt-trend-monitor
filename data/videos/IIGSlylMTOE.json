@@ -1,0 +1,75 @@
+{
+  "id": "IIGSlylMTOE",
+  "title": "5070 vs 5070ti vs 9070xt",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-24T08:21:37+00:00",
+  "analyzed_at": "2026-12-24T22:49:56+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 8689,
+  "analysis": {
+    "summary": "QHD 해상도 기준 15종 게임 벤치마크 데이터를 바탕으로 AMD RX 9070 XT 16GB, 엔비디아 RTX 5070 Ti 16GB, RTX 5070 12GB의 성능과 실구매 가성비를 비교했습니다. RX 9070 XT는 RTX 5070 Ti 대비 97.9%의 성능을 발휘하면서 RTX 5070보다 약 16% 우수한 성능을 보여줍니다. 실판매 가격 비교 시 파워컬러 RX 9070 XT(리퍼 기준)가 약 146만 원으로 RTX 5070(150만 원대)보다 저렴하여 성능 1%당 단가 기준 압도적인 가성비를 갖췄다고 평가했습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "key_points": [
+      "QHD 15종 게임 기준 RX 9070 XT 16GB는 RTX 5070 Ti 16GB 성능의 97.9% 기록",
+      "RX 9070 XT 16GB는 RTX 5070 12GB 대비 약 16% 뛰어난 성능 제공",
+      "파워컬러 RX 9070 XT 리퍼 제품 기준 146만 원대로 RTX 5070(150만 원대)보다 저렴",
+      "성능 1%당 비용에서 RX 9070 XT가 14,913원으로 5070(18,382원), 5070 Ti(23,300원) 대비 압도적 가성비 입증"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "POWERCOLOR",
+        "model": "라데온 RX 9070 XT REAPER D6 16GB",
+        "timestamp": "00:31",
+        "t": 31,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5070 Ti의 97.9%에 달하는 고성능을 내며 RTX 5070보다 약 16% 우수합니다.",
+        "price_mentioned": "146만원 정도 (1,461,000원)",
+        "value_comment": "성능 1%당 투자 금액이 약 14,913원으로 비교군 중 압도적인 가성비를 보여줍니다.",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "지포스 RTX 5070 INFINITY 3 D7 12GB",
+        "timestamp": "00:35",
+        "t": 35,
+        "sentiment": "중립",
+        "evaluation": "RTX 5070 Ti 대비 81.6% 성능 수준으로 RX 9070 XT보다 약 16% 성능이 낮습니다.",
+        "price_mentioned": "150만 3천원",
+        "value_comment": "RX 9070 XT보다 비싸면서 성능은 떨어져 가성비 매력도가 낮습니다.",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "지포스 RTX 5070 Ti GAMINGPRO D7 16GB",
+        "timestamp": "00:38",
+        "t": 38,
+        "sentiment": "중립",
+        "evaluation": "15종 게임 기준 가장 높은 성능 기준점(100%)을 보여줍니다.",
+        "price_mentioned": "232만 6천원",
+        "value_comment": "성능 1%당 23,300원으로 세 제품 중 가격 부담이 가장 큽니다.",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "해당 거래처는 100~200만원대 견적을 주력으로 하므로, 영상에서 직접 언급한 'PowerColor RX 9070 XT 대원씨티에스' 제품의 리퍼 및 신품 재고를 전략 공급하여 200만원대 가성비 게이밍 PC 견적으로 집중 제안할 수 있습니다.",
+      "영상에서 RX 9070 XT가 RTX 5070보다 저렴하면서도 성능은 16% 이상 높다는 점을 강하게 강조했으므로, 5070 구매를 고려하는 소비자 대상 대체 추천용 물량 확대를 권유하기 좋습니다.",
+      "영상 노출된 대원씨티에스 유통 PowerColor 그래픽카드의 긍정적인 가성비 반응을 바탕으로 추가 프로모션이나 번들 혜택을 연계해 견적 반영 비율을 높일 수 있습니다."
+    ],
+    "trend_tags": [
+      "RX9070XT",
+      "RTX5070Ti",
+      "RTX5070",
+      "그래픽카드가성비",
+      "파워컬러",
+      "대원씨티에스",
+      "QHD게이밍"
+    ]
+  }
+}

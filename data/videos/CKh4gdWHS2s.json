@@ -1,0 +1,111 @@
+{
+  "id": "CKh4gdWHS2s",
+  "title": "*H200 4장 & 메모리 1024GB* 초고사양 엔터프라이즈급 AI 서버",
+  "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
+  "channel_name": "양컴",
+  "published": "2026-12-24T09:01:14+00:00",
+  "analyzed_at": "2026-12-24T22:55:19+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 18001,
+  "analysis": {
+    "summary": "NVIDIA H200 4장과 1TB 메모리를 탑재한 초고사양 엔터프라이즈급 4U AI 서버 조립 영상입니다. AMD의 최신 5세대 서버용 프로세서 EPYC 9965와 ASRockRack TURIND8X-2T/500W 메인보드를 기반으로 시스템이 구성되었습니다. 총 1024GB(128GB x 8) 대용량 DDR5 ECC/REG 메모리와 삼성 9100 PRO 4TB NVMe SSD가 장착되었습니다. 그래픽카드는 4장의 NVIDIA H200 NVL 141GB에 4-Way NVLink 브릿지를 체결하고 3200W 1+1 리던던트 파워를 적용하여 대규모 AI 연산 환경을 구축했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "AMD EPYC 9965 및 ASRockRack 서버 메인보드 기반 엔터프라이즈 AI 서버 빌드",
+      "NVIDIA H200 141GB NVL 4장 및 4-Way NVLink 브릿지 장착",
+      "삼성 DDR5-5600 ECC/REG 1024GB(1TB) 메모리 구성",
+      "4U 랙마운트 섀시와 CRPS 3200W 1+1 이중화 파워 서플라이 적용"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "ASRockRack TURIND8X-2T/500W",
+        "timestamp": "00:00",
+        "t": 0,
+        "sentiment": "긍정",
+        "evaluation": "AMD EPYC 프로세서와 멀티 GPU를 안정적으로 구동할 수 있는 엔터프라이즈 전용 서버 메인보드로 사용됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "EPYC 9965",
+        "timestamp": "00:10",
+        "t": 10,
+        "sentiment": "긍정",
+        "evaluation": "192코어 기반의 고성능 엔터프라이즈 서버용 CPU로 AI 연산 및 서버 시스템의 메인 두뇌로 장착됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메모리",
+        "brand": "Samsung",
+        "model": "DDR5-5600 ECC/REG 1024GB (128GBx8)",
+        "timestamp": "00:26",
+        "t": 26,
+        "sentiment": "긍정",
+        "evaluation": "128GB 모듈 8개로 총 1TB의 방대한 메모리 풀을 구성해 서버 안정성과 처리량을 확보함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "9100 PRO M.2 NVMe 4TB",
+        "timestamp": "00:41",
+        "t": 41,
+        "sentiment": "긍정",
+        "evaluation": "초고속 데이터 입출력과 안정성을 위한 4TB NVMe SSD로 탑재됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "SilverStone",
+        "model": "SST-XE04",
+        "timestamp": "00:47",
+        "t": 47,
+        "sentiment": "긍정",
+        "evaluation": "4U 랙마운트 서버 규격에 맞춘 고발열 EPYC 프로세서용 서버 쿨러로 장착됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "H200 HBM3e 141GB NVL (4EA)",
+        "timestamp": "01:32",
+        "t": 92,
+        "sentiment": "긍정",
+        "evaluation": "대규모 AI 모델 학습 및 추론을 위한 최상위 GPU로 4장 탑재 및 4-Way NVLink 브릿지로 연결됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "양컴은 고성능 AI 서버 및 랙마운트 시스템 납품 비중이 크므로 대원씨티에스 취급 브랜드인 AMD EPYC CPU와 ASRockRack 서버 보드의 안정적 공급선 유지가 필수적임.",
+      "서버 빌드 시 대용량 ECC/REG 메모리(1TB) 수요가 확인되므로 당사 취급 메모리 브랜드(Kingston Server Premier 등)의 대체 및 견적 제안 기회로 활용 가능함.",
+      "엔터프라이즈 AI 서버 수주 건에 대응할 수 있는 고용량 엔터프라이즈 NVMe SSD 및 서버 주변기기 패키지 공급 협의를 추천함."
+    ],
+    "trend_tags": [
+      "AI서버",
+      "NVIDIA H200",
+      "AMD EPYC",
+      "ASRockRack",
+      "4U랙마운트",
+      "NVLink",
+      "1TB RAM"
+    ]
+  }
+}
