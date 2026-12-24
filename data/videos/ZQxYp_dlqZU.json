@@ -1,0 +1,148 @@
+{
+  "id": "ZQxYp_dlqZU",
+  "title": "신상! Lian Li Vision compact 검빨화 끝판왕 컴퓨터 깔끔하게 조립해드렸습니다. 9800X3D RX9070XT",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-23T12:30:26+00:00",
+  "analyzed_at": "2026-12-24T15:21:47+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 214906,
+  "analysis": {
+    "summary": "AMD 라이젠 7 9800X3D와 ASUS 라데온 RX 9070 XT 조합에 리안리 O11 비전 컴팩트 및 신규 스텔스 킷(8.8인치 스크린 포함)을 장착한 고감성 게이밍 PC 조립 영상입니다. 지포스 RTX 시리즈의 가격 급등으로 인해 9800X3D와 RX 9070 XT 가성비 조합의 수요가 크게 늘어났다고 언급합니다. TCOMAS 네오스 프로 수랭 쿨러와 리안리 유니팬 SL-INF 무선 팬, 스트리머 케이블 등을 활용해 블랙/레드/화이트 테마의 하이엔드 튜닝을 구현했습니다. 총 견적가는 약 577만 원으로, 감성 부품에 상당한 투자가 이루어진 커스텀 빌드입니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "라이젠 7 9800X3D + 라데온 RX 9070 XT 가성비 하드웨어 스펙 조합",
+      "RTX 시리즈 그래픽카드 가격 상승으로 인한 라데온 9070 XT 수요 증가 언급",
+      "리안리 O11 비전 컴팩트 전용 신규 스텔스 킷(8.8인치 스크린 포함)을 활용한 배선 숨김 및 감성 극대화",
+      "리안리 무선 유니팬 및 스트리머 케이블 사용으로 인한 까다로운 선정리 작업 디테일 공유"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠7 9800X3D",
+        "timestamp": "00:10",
+        "t": 10,
+        "sentiment": "긍정",
+        "evaluation": "성능상 가성비 조합으로 RX 9070 XT와 함께 최근 주문이 매우 많이 들어오는 인기 CPU입니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비 스펙 조합의 핵심 CPU로 언급",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "PRIME 라데온 RX 9070 XT OC D6 16GB",
+        "timestamp": "00:10",
+        "t": 10,
+        "sentiment": "긍정",
+        "evaluation": "RTX 시리즈 그래픽카드 가격이 너무 비싸지면서 최근 주문 및 출고가 크게 증가한 가성비 하이엔드 그래픽카드입니다.",
+        "price_mentioned": "",
+        "value_comment": "엔비디아 RTX 대비 가격 경쟁력이 높아 주문이 많다고 언급",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850-PLUS WIFI",
+        "timestamp": "01:08",
+        "t": 68,
+        "sentiment": "긍정",
+        "evaluation": "블랙/레드/화이트 매트한 질감 컨셉에 잘 어울리며 안정적인 TUF 시리즈 메인보드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "TCOMAS",
+        "model": "NEOX PRO 360 AMOLED ARGB",
+        "timestamp": "04:14",
+        "t": 254,
+        "sentiment": "긍정",
+        "evaluation": "3200RPM까지 올라가는 고성능 번들 팬과 커브드 AMOLED 디스플레이를 갖춘 고급스러운 수랭 쿨러입니다.",
+        "price_mentioned": "",
+        "value_comment": "일반 NEOX 대비 프로 모델이 10여만 원 비싸지만 팬 쿨링 성능이 매우 우수하다고 평가",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Lian Li",
+        "model": "O11 VISION COMPACT",
+        "timestamp": "11:45",
+        "t": 705,
+        "sentiment": "긍정",
+        "evaluation": "신규 출시된 스텔스 킷과 8.8인치 스크린을 결합해 BTF 메인보드처럼 깔끔한 배선 연출과 화려한 디스플레이 감성을 보여주는 끝판왕 케이스입니다.",
+        "price_mentioned": "",
+        "value_comment": "비전 컴팩트 조립 시 스텔스 킷은 기본 필수 옵션이 될 것이라 평가",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Lian Li",
+        "model": "UNI FAN SL-INF LCD WIRELESS 120",
+        "timestamp": "06:33",
+        "t": 393,
+        "sentiment": "긍정",
+        "evaluation": "가운데 팬과 테두리 색상 조합 및 LCD 커스터마이징이 가능해 대체 불가능할 정도로 고급스러운 감성을 제공합니다.",
+        "price_mentioned": "",
+        "value_comment": "3팩 패키지가 컨트롤러 포함으로 더 비쌈, 품절이 자주 일어남",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "GeIL",
+        "model": "DDR5-6000 CL36 AQUARIUS RGB DIAMOND BLACK 패키지 (32GB)",
+        "timestamp": "02:37",
+        "t": 157,
+        "sentiment": "긍정",
+        "evaluation": "보석 디자인으로 가격 대비 비주얼이 가장 예쁜 튜닝 램 중 하나로 꼽힙니다.",
+        "price_mentioned": "70만 원대 (영상 구두 언급 오류 가능성 있으나 70만원대라 언급)",
+        "value_comment": "타 브랜드 대비 가성비로 매우 훌륭한 비주얼 완성도를 보여줌",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "SK hynix",
+        "model": "BC801/PC801 M.2 NVMe 1TB",
+        "timestamp": "02:11",
+        "t": 131,
+        "sentiment": "긍정",
+        "evaluation": "P41과 동일/유사한 스펙을 가지면서도 가격이 착한 가성비 NVMe SSD입니다.",
+        "price_mentioned": "30만 원대 (대사 중 언급)",
+        "value_comment": "P41 대비 가성비가 매우 우수한 제품",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "맥스엘리트",
+        "model": "STARS CYGNUS 850W 80PLUS골드 풀모듈러 ATX3.1",
+        "timestamp": "27:50",
+        "t": 1670,
+        "sentiment": "긍정",
+        "evaluation": "풀모듈러 골드 등급 파워로 깔끔하게 구성 가능하나, 튜닝 케이블 및 허브 사용 시 여분 8핀 케이블 수급이 필요함을 언급했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "해당 거래처는 엔비디아 RTX 그래픽카드 가격 급등에 대응하여 AMD 라이젠 9800X3D + 라데온 RX 9070 XT 조합의 출고 비중을 늘리고 있으므로, 당사 유통의 ASUS PRIME 라데온 RX 9070 XT 및 TUF 메인보드 번들 공급 프로모션을 적극 제안할 가치가 높습니다.",
+      "하이엔드 비주얼 튜닝(리안리 O11 비전 컴팩트, 스트리머 케이블, LCD 쿨러 등)을 주력으로 하는 거래처이므로, 튜닝 PC에 어울리는 대원 유통의 ASUS ROG/TUF 하이엔드 라인업과 AMD CPU의 원활한 재고 지원이 핵심 영업 포인트입니다.",
+      "조립 시 파워 케이블(PCIe 8핀 등) 수량 부족 이슈를 자주 겪고 있으므로, 풀모듈러 파워 공급 시 케이블 구성이 넉넉한 모델이나 추가 케이블 번들 제공이 가능한 브랜드를 제안하면 좋은 반응을 얻을 수 있습니다."
+    ],
+    "trend_tags": [
+      "9800X3D",
+      "RX9070XT",
+      "라데온가성비",
+      "리안리비전컴팩트",
+      "스텔스킷",
+      "유니팬무선",
+      "블랙레드감성",
+      "하이엔드조립PC"
+    ]
+  }
+}
