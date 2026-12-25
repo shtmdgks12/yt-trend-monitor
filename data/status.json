@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-25T07:50:10+09:00",
+  "last_run": "2026-12-25T14:55:58+09:00",
   "channels": [
     {
       "name": "영재컴퓨터",
@@ -7,19 +7,16 @@
       "ok": true,
       "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
       "title": "YJMOD x 영재컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-22T08:11:24+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-23T05:56:35.586169+00:00",
       "new": 0
     },
     {
       "name": "양컴",
       "url": "https://www.youtube.com/@YangCom2014",
-      "ok": true,
+      "ok": false,
       "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
-      "title": "양컴",
-      "via": "RSS",
-      "latest": "2026-12-24T09:01:14+00:00",
-      "new": 0
+      "error": "RSS HTTP Error 503: Service Unavailable / 채널 페이지에서 영상 목록을 찾지 못함"
     },
     {
       "name": "신성조의 pc공방",
@@ -27,8 +24,8 @@
       "ok": true,
       "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
       "title": "신성조",
-      "via": "RSS",
-      "latest": "2026-12-21T11:33:05+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-22T05:57:50.124824+00:00",
       "new": 0
     },
     {
@@ -37,8 +34,8 @@
       "ok": true,
       "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
       "title": "고고싱컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-24T08:21:37+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-23T05:58:27.875767+00:00",
       "new": 0
     },
     {
@@ -47,8 +44,8 @@
       "ok": true,
       "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
       "title": "마인드피씨",
-      "via": "RSS",
-      "latest": "2026-12-21T08:30:21+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-22T05:59:05.606413+00:00",
       "new": 0
     },
     {
@@ -57,8 +54,8 @@
       "ok": true,
       "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
       "title": "추천하는남자",
-      "via": "RSS",
-      "latest": "2026-12-23T12:30:26+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-24T05:59:43.378840+00:00",
       "new": 0
     },
     {
@@ -67,8 +64,8 @@
       "ok": true,
       "channel_id": "UCH68EUyCP5Uv27gP-oucXCw",
       "title": "웰메이드컴퓨터 TV",
-      "via": "RSS",
-      "latest": "2026-11-18T11:00:31+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-11-25T06:00:21.235962+00:00",
       "new": 0
     },
     {
@@ -77,12 +74,18 @@
       "ok": true,
       "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
       "title": "까망이컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-24T10:41:53+00:00",
-      "new": 0
+      "via": "채널 페이지",
+      "latest": "2026-12-24T11:00:59.900306+00:00",
+      "new": 1
     }
   ],
   "analyzed": 0,
-  "errors": [],
+  "errors": [
+    {
+      "id": "aKnXdcdzvD0",
+      "title": "[까망이컴퓨터] 알쓸신노 2편",
+      "error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
+    }
+  ],
   "queue": 0
 }
