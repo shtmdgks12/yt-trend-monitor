@@ -1,0 +1,111 @@
+{
+  "id": "u6BJzgDfLpY",
+  "title": "9070xt 특가가격으로 500만원 !!!",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-25T03:55:17+00:00",
+  "analyzed_at": "2026-12-26T07:50:48+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 5647,
+  "analysis": {
+    "summary": "고고싱컴퓨터에서 AMD 라이젠 CPU와 라데온 RX 9070 XT 그래픽카드를 탑재한 고사양 게이밍 완제품 특가 PC를 공개했습니다. Ryzen 7 7800X3D 모델은 349만 원, Ryzen 7 9800X3D 모델은 369만 원에 선착순 10대 한정 수량으로 판매합니다. 풀 RGB 수랭 쿨러와 마이크로닉스 파워 등 고품질 부품을 채택하여 가성비를 높였다고 소개했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": true,
+    "key_points": [
+      "Ryzen 7 7800X3D + RX 9070 XT 구성 349만 원 (44만 원 할인)",
+      "Ryzen 7 9800X3D + RX 9070 XT 구성 369만 원 (44만 원 할인)",
+      "수랭 쿨러 탑재 및 풀 RGB 시스템 구성",
+      "마이크로닉스 협찬/광고비를 태워 파격적인 특가 구성, 선착순 10대 한정"
+    ],
+    "products": [
+      {
+        "category": "완제품PC",
+        "brand": "고고싱컴퓨터",
+        "model": "7800X3D + RX 9070 XT 완제품 PC",
+        "timestamp": "00:15",
+        "t": 15,
+        "sentiment": "긍정",
+        "evaluation": "수랭 쿨러와 풀 RGB를 갖추고 원래 393만 원에서 44만 원 할인된 파격 특가 완제품 PC입니다.",
+        "price_mentioned": "349만원",
+        "value_comment": "393만 원에서 44만 원 할인되어 땅 파서 장사하는 수준의 특가로 소개됨",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "고고싱컴퓨터",
+        "model": "9800X3D + RX 9070 XT 완제품 PC",
+        "timestamp": "00:25",
+        "t": 25,
+        "sentiment": "긍정",
+        "evaluation": "최신 9800X3D로 업그레이드된 구성으로 413만 원에서 44만 원 할인된 가격에 제공됩니다.",
+        "price_mentioned": "369만원",
+        "value_comment": "413만 원 정가 대비 44만 원 할인된 특가",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "00:13",
+        "t": 13,
+        "sentiment": "긍정",
+        "evaluation": "특가 PC 기본 옵션으로 탑재된 고성능 게이밍 CPU입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "00:13",
+        "t": 13,
+        "sentiment": "긍정",
+        "evaluation": "선택 가능한 상위 옵션 CPU로 게이밍 성능을 극대화합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9070 XT",
+        "timestamp": "00:15",
+        "t": 15,
+        "sentiment": "긍정",
+        "evaluation": "특가 시스템의 핵심 그래픽카드로 고사양 게임 구동을 담당합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "Classic II",
+        "timestamp": "00:21",
+        "t": 21,
+        "sentiment": "긍정",
+        "evaluation": "광고비 지원을 통해 특가 견적의 단가를 낮추는 데 기여한 파워서플라이입니다.",
+        "price_mentioned": "",
+        "value_comment": "광고비를 녹여 가격 경쟁력을 확보함",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "해당 매장은 평소 100~200만 원대 주력 매장이지만, 300만 원대 중반의 플래그십/하이엔드 X3D + RX 9070 XT 기획 특가를 공격적으로 진행 중이므로 하이엔드 라인업 수요 확대를 노려볼 수 있습니다.",
+      "대원씨티에스 취급 브랜드인 AMD CPU(7800X3D, 9800X3D) 및 파워컬러 라데온 RX 9070 XT 그래픽카드에 대한 번들 프로모션 및 특가 물량 지원 제안이 유효합니다.",
+      "완제품에 NZXT 케이스나 ASUS 메인보드 등 당사 유통 고급 부품 조합을 연계한 기획전 구성을 추가로 제안해 볼 만합니다."
+    ],
+    "trend_tags": [
+      "RX9070XT",
+      "9800X3D",
+      "7800X3D",
+      "특가PC",
+      "고고싱컴퓨터",
+      "라데온",
+      "라이젠"
+    ]
+  }
+}

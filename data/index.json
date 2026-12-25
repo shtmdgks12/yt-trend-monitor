@@ -192,6 +192,78 @@
     ]
   },
   {
+    "id": "u6BJzgDfLpY",
+    "title": "9070xt 특가가격으로 500만원 !!!",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-25T03:55:17+00:00",
+    "analyzed_at": "2026-12-26T07:50:48+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "고고싱컴퓨터에서 AMD 라이젠 CPU와 라데온 RX 9070 XT 그래픽카드를 탑재한 고사양 게이밍 완제품 특가 PC를 공개했습니다. Ryzen 7 7800X3D 모델은 349만 원, Ryzen 7 9800X3D 모델은 369만 원에 선착순 10대 한정 수량으로 판매합니다. 풀 RGB 수랭 쿨러와 마이크로닉스 파워 등 고품질 부품을 채택하여 가성비를 높였다고 소개했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": true,
+    "tags": [
+      "RX9070XT",
+      "9800X3D",
+      "7800X3D",
+      "특가PC",
+      "고고싱컴퓨터",
+      "라데온",
+      "라이젠"
+    ],
+    "products": [
+      {
+        "category": "완제품PC",
+        "brand": "고고싱컴퓨터",
+        "model": "7800X3D + RX 9070 XT 완제품 PC",
+        "sentiment": "긍정",
+        "price_mentioned": "349만원",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "고고싱컴퓨터",
+        "model": "9800X3D + RX 9070 XT 완제품 PC",
+        "sentiment": "긍정",
+        "price_mentioned": "369만원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9070 XT",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "Classic II",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "LhgwAz4OQHs",
     "title": "[까망이컴퓨터] 알아두면 쓸데 있을 수도 있는 노가리 모음집 1편",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",

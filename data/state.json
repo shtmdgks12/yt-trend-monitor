@@ -408,17 +408,5 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": [
-    {
-      "id": "u6BJzgDfLpY",
-      "title": "9070xt 특가가격으로 500만원 !!!",
-      "published": "2026-12-25T03:55:17+00:00",
-      "channel_title": "고고싱컴퓨터",
-      "description": "AMD 라이젠 X3D CPU와 라데온 RX 9070 XT 16GB를 조합한 고고싱컴퓨터의 연말 한정 특가 PC를 소개합니다.\n\n가격만 특가 PC, 부품퀄은 특가 아님판매중\nhttp://pf.kakao.com/_xjQuLxj/chat\n\n--------------------------------------------------------------------------------------------\n\n고고싱 굿즈 판매 개시 : https://store.kakao.com/ggsing\n\n견적 상담 문의 :: \n카카오톡 친구 추가하기 → ID 로 검색 →  \"gocom\" 검색 후 채팅\n혹은  http://pf.kakao.com/_xjQuLxj/chat\n\n컴퓨터 조립 20년차 저의 노하우가 살아있는 공간 \n고고싱 구독 하신 순간 컴퓨터 걱정이 사라집니다. \n조립 컴퓨터의 안좋은 인식과 수리가 힘들다고 생각했던 부정적인 인식을 바꾸기위한 곳입니다.\n\n오전 10시 ~ 오후 7시 까지 답변 드립니다\n(상황에 따라 유동적으로 운영하고 있습니다)\n\n***틱톡 및 인스타그램 DM 을 통한 상담 및 금전적인 요구는 하지 않고 있습니다!!\n사칭에 주의하세요***\n(틱톡은 계정 없음 // 인스타는 계정은 있지만 관리 안하는중)\n\n\n고고싱 찾아오는길 : https://naver.me/xtWJDHeE\n\n좀 더 많은 이야기는 블로그 : https://blog.naver.com/b200700\n\n--------------------------------------------------------------------------------------------\n고고싱컴퓨터는 실제 컴퓨터 조립·판매 및 AS 경험을 바탕으로 컴퓨터 부품 리뷰, 조립컴퓨터 견적, 신제품 정보 및 구매 가이드를 전달합니다.\n\n■ 특가 PC 판매 가격\n\n라이젠 7 7800X3D + RX 9070 XT : 349만 원\n\n라이젠 7 9800X3D + RX 9070 XT : 369만 원\n\n\n■ 주요 부품 구성\n\nPowerColor RX 9070 XT 16GB\n\nASUS TUF GAMING B850-PLUS WIFI\n\nDDR5 32GB 메모리\n\n삼성 PM9A1a 1TB SSD (DRAM 탑재)\n\n마이크로닉스 파워서플라이\n\nNZXT S5 RGB 블랙 케이스\n\nRGB 수냉쿨러\n\nQHD 게이밍 성능부터 부품 안정성, 냉각 구조, 향후 업그레이드까지 고려하여 구성했습니다.\n\n가격은 특가로, 부품은 타협 없이.\n\n\n■ 한정 수량 : 선착순 총 10대\n\n■ 구매 및 견적 문의\n카카오톡 채널 : 고고싱컴퓨터\nhttp://pf.kakao.com/_xjQuLxj/chat\n\n※ 영상에서 공개한 행사 가격이며, 한정 수량 소진 시 판매가 종료될 수 있습니다.\n※ 자세한 부품 사양 및 구매 조건은 본편 영상과 판매 안내를 참고해 주세요.\n\n👀 영상 보시다가 재밌던 부분 👀\n👇 댓글 제보 해주시면 참고하겠습니다 👇",
-      "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
-      "channel_name": "고고싱컴퓨터",
-      "attempts": 1,
-      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    }
-  ]
+  "queue": []
 }
