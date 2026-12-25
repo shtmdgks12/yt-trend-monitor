@@ -1,5 +1,197 @@
 [
   {
+    "id": "RPO9b1ZZEqA",
+    "title": "역대 끝판왕 컴퓨터 견적 총결산! 하이엔드 전문가 추남이 각잡고 추천하는 5가지 감성 PC견적!",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-25T08:34:27+00:00",
+    "analyzed_at": "2026-12-25T22:54:41+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "TYPC(추남)에서 2026년을 마무리하며 기획한 5종의 플래그십 하이엔드 풀튜닝 PC 견적을 소개하는 영상입니다. 리안리 A3 우드 미니 PC(약 419만 원)부터 ASUS ROG 올인원 구성의 초고가 끝판왕 PC(약 2,180만 원)까지, 성능뿐만 아니라 독보적인 감성과 디스플레이 파츠 커스텀 및 완벽한 선정리를 강조한 견적들을 제안합니다. 또한 각 견적에 어울리는 고주사율 게이밍 모니터와 기어류(로지텍, 레이저 등) 추천도 함께 다루었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "하이엔드PC",
+      "풀튜닝",
+      "어항케이스",
+      "ASUS ROG",
+      "AMD 9800X3D",
+      "RTX 5090",
+      "RX 9070 XT",
+      "감성PC"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "PRIME Radeon RX 9070 XT OC",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B650-PLUS WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 9 9950X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG CROSSHAIR X870E HERO",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "ROG Astral GeForce RTX 5090",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "ASUS",
+        "model": "ROG Cronox",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "모니터",
+        "brand": "ASUS",
+        "model": "ROG STRIX XG27AQDPG 500Hz",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "완제품PC",
+        "brand": "TYPC",
+        "model": "No.1 Lian Li A3 Wood",
+        "sentiment": "긍정",
+        "price_mentioned": "4,190,000원",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "TYPC",
+        "model": "No.2 Lian Li VISION COMPACT",
+        "sentiment": "긍정",
+        "price_mentioned": "5,270,000원",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "TYPC",
+        "model": "No.5 ASUS ROG Cronox",
+        "sentiment": "긍정",
+        "price_mentioned": "21,800,000원",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
+    "id": "1okEkz2wUV4",
+    "title": "김밥 먹으러 갔다가 컴퓨터 조립하고 왔습니다",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-25T07:08:26+00:00",
+    "analyzed_at": "2026-12-25T22:47:34+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "고고싱컴퓨터가 김천 김밥축제 방문과 함께 구미 및 창원 고객을 위한 당일 출장 조립 콘텐츠를 진행했습니다. 구미 고객의 PC를 차량 내부에서 직접 조립하며 마이크로닉스의 신제품 파워서플라이(Classic II EV GOLD ATX 3.1 라인업) 협찬 PPL을 함께 소개했습니다. 케이블 불량 및 V2L 전원 문제 등의 돌발 상황을 해결하며 PC 세팅을 완료했고, 이튿날 창원 시청자 댁으로 이동해 5700X 기반의 두 번째 조립 PC를 완성해 전달했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": true,
+    "tags": [
+      "출장조립",
+      "마이크로닉스ClassicII",
+      "ATX3.1",
+      "Ryzen5700X",
+      "AFOX",
+      "가성비PC"
+    ],
+    "products": [
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "Classic II EV GOLD 80PLUS골드 ATX3.1 / 풀모듈러",
+        "sentiment": "긍정",
+        "price_mentioned": "79,880원~159,770원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 5700X",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B550M AORUS ELITE",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "GeForce RTX 3060 VENTUS 2X",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "3RSYS",
+        "model": "Socoool RC980N",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "AFOX",
+        "model": "M.2 2280 PCIe NVMe SSD",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "LhgwAz4OQHs",
     "title": "[까망이컴퓨터] 알아두면 쓸데 있을 수도 있는 노가리 모음집 1편",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",

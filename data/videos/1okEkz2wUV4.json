@@ -1,0 +1,111 @@
+{
+  "id": "1okEkz2wUV4",
+  "title": "김밥 먹으러 갔다가 컴퓨터 조립하고 왔습니다",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-25T07:08:26+00:00",
+  "analyzed_at": "2026-12-25T22:47:34+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 112878,
+  "analysis": {
+    "summary": "고고싱컴퓨터가 김천 김밥축제 방문과 함께 구미 및 창원 고객을 위한 당일 출장 조립 콘텐츠를 진행했습니다. 구미 고객의 PC를 차량 내부에서 직접 조립하며 마이크로닉스의 신제품 파워서플라이(Classic II EV GOLD ATX 3.1 라인업) 협찬 PPL을 함께 소개했습니다. 케이블 불량 및 V2L 전원 문제 등의 돌발 상황을 해결하며 PC 세팅을 완료했고, 이튿날 창원 시청자 댁으로 이동해 5700X 기반의 두 번째 조립 PC를 완성해 전달했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": true,
+    "key_points": [
+      "김천 김밥축제 방문 및 현장 체험 브이로그",
+      "구미 고객 납품을 위한 차량 내 긴급 당일 조립 및 세팅",
+      "마이크로닉스 Classic II EV GOLD / EV GOLD 풀 모듈러 ATX 3.1 신제품 파워 PPL 소개",
+      "출장 조립 중 발생한 케이블 불량 및 차내 전원(V2L) 오류 트러블슈팅",
+      "창원 출장 이동 후 AMD 라이젠 7 5700X 기반 가성비 PC 조립 대행"
+    ],
+    "products": [
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "Classic II EV GOLD 80PLUS골드 ATX3.1 / 풀모듈러",
+        "timestamp": "09:05",
+        "t": 545,
+        "sentiment": "긍정",
+        "evaluation": "선 일체형 제품(650W, 750W, 850W)과 풀 모듈러 제품(750W, 850W, 1000W)으로 출시되었으며, 합리적인 소비를 할 때 가격대가 매우 착해 추천할 만한 파워로 소개했습니다.",
+        "price_mentioned": "79,880원~159,770원",
+        "value_comment": "가격 하나만큼은 진짜 괜찮고 합리적인 소비 시 찾아볼 만하다고 언급",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 5700X",
+        "timestamp": "16:28",
+        "t": 988,
+        "sentiment": "중립",
+        "evaluation": "창원 고객의 조립 의뢰 부품으로 사용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B550M AORUS ELITE",
+        "timestamp": "16:23",
+        "t": 983,
+        "sentiment": "중립",
+        "evaluation": "창원 조립 건에서 5700X와 함께 조합된 AM4 메인보드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "GeForce RTX 3060 VENTUS 2X",
+        "timestamp": "16:25",
+        "t": 985,
+        "sentiment": "중립",
+        "evaluation": "창원 조립 건에 사용된 그래픽카드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "3RSYS",
+        "model": "Socoool RC980N",
+        "timestamp": "16:26",
+        "t": 986,
+        "sentiment": "긍정",
+        "evaluation": "RC1900과 거의 비슷하지만 사이즈가 귀염귀염하게 작아 장착하기 좋다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "AFOX",
+        "model": "M.2 2280 PCIe NVMe SSD",
+        "timestamp": "16:30",
+        "t": 990,
+        "sentiment": "중립",
+        "evaluation": "창원 고객 조립 건에 탑재된 M.2 NVMe SSD입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "출장 조립 현장에서 여전히 AM4(Ryzen 7 5700X + B550M) 기반 100만원대 초가성비 구성 수요가 실거래로 이어지고 있음을 확인 가능하므로, 가성비 견적용 AM4/AM5 보급형 라인업 및 번들 프로모션 제안이 유효합니다.",
+      "창원 의뢰 고객 부품으로 당사 취급 브랜드인 AFOX SSD가 실제 조립에 사용되었으므로, 가성비 견적 조립 시 AFOX SSD/메모리 라인업을 안정적으로 공급할 수 있도록 고고싱 측에 납품 단가 및 재고 지원 제안이 가능합니다.",
+      "고고싱은 '고싱이형이 간다' 출장 조립 시리즈를 지속 확장할 계획이므로, 이동식 작업 환경에 적합한 콤팩트 규격 부품(M-ATX 보드, 소형 듀얼타워 쿨러, 안정적인 파워 등)과 관련된 브랜드 협찬/프로모션을 제안하기 적절합니다."
+    ],
+    "trend_tags": [
+      "출장조립",
+      "마이크로닉스ClassicII",
+      "ATX3.1",
+      "Ryzen5700X",
+      "AFOX",
+      "가성비PC"
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "RPO9b1ZZEqA",
+  "title": "역대 끝판왕 컴퓨터 견적 총결산! 하이엔드 전문가 추남이 각잡고 추천하는 5가지 감성 PC견적!",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-25T08:34:27+00:00",
+  "analyzed_at": "2026-12-25T22:54:41+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 84376,
+  "analysis": {
+    "summary": "TYPC(추남)에서 2026년을 마무리하며 기획한 5종의 플래그십 하이엔드 풀튜닝 PC 견적을 소개하는 영상입니다. 리안리 A3 우드 미니 PC(약 419만 원)부터 ASUS ROG 올인원 구성의 초고가 끝판왕 PC(약 2,180만 원)까지, 성능뿐만 아니라 독보적인 감성과 디스플레이 파츠 커스텀 및 완벽한 선정리를 강조한 견적들을 제안합니다. 또한 각 견적에 어울리는 고주사율 게이밍 모니터와 기어류(로지텍, 레이저 등) 추천도 함께 다루었습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "단순 부품 사양 몰빵이 아닌 감성 비율 90%, 프리미엄 조립 퀄리티와 선정리에 집중한 하이엔드 풀튜닝 5대 견적 공개",
+      "견적 1: 리안리 A3 우드 블랙 미니 PC 기반 인텔 250K Plus + RTX 5070 조합 (419만 원)",
+      "견적 2: 리안리 비전 컴팩트 블랙/레드 감성 + 라이젠 7800X3D + ASUS 라데온 RX 9070 XT 조합 (527만 원)",
+      "견적 3: 팬텍스 이볼브 X2 매트릭스 화이트 + 라이젠 9800X3D + RTX 5080 조합 (794만 원)",
+      "견적 4: HYTE Y70 터치 블랙/골드 커스텀 + 라이젠 9800X3D + 기가바이트 수랭 RTX 5080 조합 (867만 원)",
+      "견적 5: ASUS ROG 크로녹스 풀도배 끝판왕 + 라이젠 9950X3D + ASUS ROG RTX 5090 조합 (2,180만 원)"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "04:03",
+        "t": 243,
+        "sentiment": "긍정",
+        "evaluation": "고사양 게임용으로 가장 인기 있는 베스트셀러 CPU로 비전 컴팩트 견적의 핵심 프로세서로 채택되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "PRIME Radeon RX 9070 XT OC",
+        "timestamp": "04:03",
+        "t": 243,
+        "sentiment": "긍정",
+        "evaluation": "고성능 게이밍을 원활히 지원하며 화이트/블랙 튜닝 감성과 잘 어우러지는 고사양 그래픽카드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B650-PLUS WIFI",
+        "timestamp": "04:03",
+        "t": 243,
+        "sentiment": "긍정",
+        "evaluation": "안정적인 전원부와 신뢰성을 제공하여 7800X3D 기반 튜닝 빌드의 메인보드로 사용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "05:49",
+        "t": 349,
+        "sentiment": "긍정",
+        "evaluation": "현존 최고의 게이밍 성능을 자랑하며 RTX 5080과 매칭하여 최상급 스팀 게임과 방송 송출까지 완벽하게 소화합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 9 9950X3D",
+        "timestamp": "09:46",
+        "t": 586,
+        "sentiment": "긍정",
+        "evaluation": "작업과 게임 모두에서 끝판왕 사양을 자랑하는 최상위 플래그십 CPU로 ROG 풀도배 견적에 투입되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG CROSSHAIR X870E HERO",
+        "timestamp": "09:46",
+        "t": 586,
+        "sentiment": "긍정",
+        "evaluation": "ROG 끝판왕 감성과 강력한 오버클러킹/확장성을 뒷받침하는 최고급 메인보드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "ROG Astral GeForce RTX 5090",
+        "timestamp": "09:46",
+        "t": 586,
+        "sentiment": "긍정",
+        "evaluation": "물량이 매우 귀한 현존 최고 성능의 그래픽카드로, ROG 콘셉트의 대미를 장식하는 핵심 파츠입니다.",
+        "price_mentioned": "",
+        "value_comment": "현재 수급이 매우 어려워 판매 시 수급 기간이 걸릴 수 있다고 언급됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "ASUS",
+        "model": "ROG Cronox",
+        "timestamp": "09:46",
+        "t": 586,
+        "sentiment": "긍정",
+        "evaluation": "내부 공간이 매우 넓어 하단 4팬, 측면 3팬 및 인피니티 커버를 구성해 ROG 감성을 극대화할 수 있는 압도적인 어항형 케이스입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "모니터",
+        "brand": "ASUS",
+        "model": "ROG STRIX XG27AQDPG 500Hz",
+        "timestamp": "13:07",
+        "t": 787,
+        "sentiment": "긍정",
+        "evaluation": "500Hz 고주사율을 지원하는 하이엔드 QHD 게이밍 모니터로 하이엔드 시스템 사용자에게 적극 추천되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "완제품PC",
+        "brand": "TYPC",
+        "model": "No.1 Lian Li A3 Wood",
+        "timestamp": "02:11",
+        "t": 131,
+        "sentiment": "긍정",
+        "evaluation": "우드 블랙 고급 디자인에 인텔 250K Plus와 RTX 5070을 조합해 AI 작업 및 영상 편집, 게이밍을 아우르는 미니 PC 견적입니다.",
+        "price_mentioned": "4,190,000원",
+        "value_comment": "감성과 공간 효율을 모두 잡은 구성",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "TYPC",
+        "model": "No.2 Lian Li VISION COMPACT",
+        "timestamp": "04:03",
+        "t": 243,
+        "sentiment": "긍정",
+        "evaluation": "ASUS TUF 메인보드와 라데온 9070 XT에 스텔스 킷, LCD 팬, 슬리빙 케이블을 추가해 블랙/레드 감성을 극한으로 살린 빌드입니다.",
+        "price_mentioned": "5,270,000원",
+        "value_comment": "초고가 하드웨어 없이도 파츠 커스텀으로 끝판왕 비주얼 달성",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "TYPC",
+        "model": "No.5 ASUS ROG Cronox",
+        "timestamp": "09:46",
+        "t": 586,
+        "sentiment": "긍정",
+        "evaluation": "ROG 크로녹스 케이스, 크로스헤어 보드, RTX 5090 등 모든 파츠를 ROG로 통일한 2천만 원대 초호화 플래그십 PC입니다.",
+        "price_mentioned": "21,800,000원",
+        "value_comment": "현존 1티어 끝판왕 감성과 성능의 최고가 견적",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "티와이 시스템(추남)은 500만~2,000만 원대의 초하이엔드/풀튜닝 커스텀 빌드에 특화된 거래처이므로, 일반 보급형보다 ASUS ROG 라인업(CROSSHAIR 메인보드, Astral/STRIX 그래픽카드, Cronox 케이스, Thor 파워 등)과 AMD 9800X3D/9950X3D 등 최상위 플래그십 재고의 우선 공급 및 프로모션 협의가 필수적입니다.",
+      "No.2 견적에서 ASUS 라데온 RX 9070 XT 및 TUF B650 보드가 채택되었고, No.5 견적에서는 ASUS ROG 풀 빌드가 구성된 만큼, ASUS 부품 기반의 감성 빌드 기획전이나 번들 할인 프로모션을 지속적으로 제안하기 적합합니다.",
+      "RTX 5090 등 핵심 그래픽카드의 극심한 품귀 현상으로 인해 출고 지연이 발생하는 상황을 직접 호소하고 있으므로, 당사(대원CTS) 차원에서 하이엔드 그래픽카드 물량 선확보 및 안정적 납기 지원을 강조하면 거래처와의 유대 강화에 결정적 기회가 될 수 있습니다.",
+      "하이엔드 유저 대상 모니터 추천으로 ASUS ROG STRIX 500Hz 모니터가 언급되었으므로, 당사 유통의 ASUS 게이밍 모니터 라인업도 시스템 완제 패키지 상품으로 스마트스토어 연계 판매를 제안해볼 수 있습니다."
+    ],
+    "trend_tags": [
+      "하이엔드PC",
+      "풀튜닝",
+      "어항케이스",
+      "ASUS ROG",
+      "AMD 9800X3D",
+      "RTX 5090",
+      "RX 9070 XT",
+      "감성PC"
+    ]
+  }
+}
