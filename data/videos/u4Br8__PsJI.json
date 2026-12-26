@@ -1,0 +1,121 @@
+{
+  "id": "u4Br8__PsJI",
+  "title": "대입 학생들은 작업용 컴퓨터로 왜 인텔을 선택했을까?",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-26T02:50:19.988837+00:00",
+  "analyzed_at": "2026-12-26T22:03:10+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 43559,
+  "analysis": {
+    "summary": "인텔의 제작 지원을 받아 대학 입학생 및 작업용 PC 구매 고객을 위한 인텔 코어 울트라 시리즈(250K Plus, 270K Plus) 기반 실제 출고 견적 2종을 소개한 영상입니다. 9600X 대비 멀티 연산 작업 성능과 발열 제어, 합리적인 메인보드 구성을 강점으로 내세우며 QHD 게이밍 및 AI 입문용 견적(약 310만 원)을 구성했습니다. 이어 CAD/라이노 등 대학생 작업용으로 270K Plus와 화이트 수랭 조합의 올화이트 어항 케이스 견적(약 337만 원)을 함께 제안했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": true,
+    "key_points": [
+      "인텔 코어 울트라 5 250K Plus는 라이젠 9600X 대비 게이밍은 소폭 밀리나 멀티 작업 가성비와 전력/발열 제어가 우수",
+      "공랭 쿨러와 B860 메인보드(ASUS PRIME B860M-A) 조합으로 가성비 작업 PC 구성 가능",
+      "CAD 및 3D 모델링용으로 멀티 성능이 뛰어난 코어 울트라 7 270K Plus 기반 올화이트 어항 PC 출고 사례 소개"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "코어 울트라 5 250K Plus",
+        "timestamp": "00:30",
+        "t": 30,
+        "sentiment": "긍정",
+        "evaluation": "싱글, 멀티, 게이밍 성능의 밸런스가 뛰어나며 발열이 착해 듀얼 공랭 쿨러로 충분히 커버 가능한 대학생 작업/게임용 추천 CPU로 평가했습니다.",
+        "price_mentioned": "314,870원",
+        "value_comment": "라이젠 9600X보다 약 5만 원 비싸지만 멀티 연산 성능 가성비가 우수함",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 5 9600X",
+        "timestamp": "00:52",
+        "t": 52,
+        "sentiment": "중립",
+        "evaluation": "게임 가성비에서는 인텔 대비 우세하지만, 멀티 작업 가성비 및 작업 성능에서는 250K Plus에 밀린다고 비교 분석되었습니다.",
+        "price_mentioned": "286,030원",
+        "value_comment": "인텔 대비 약 5만 원 저렴하며 순수 게이밍 가성비에서 강점",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME B860M-A-CSM",
+        "timestamp": "02:27",
+        "t": 147,
+        "sentiment": "긍정",
+        "evaluation": "전원부 방열판 구성이 충실하고 합리적인 가격대를 갖춰 250K Plus와 조합하기 가장 적합한 보드로 추천되었습니다.",
+        "price_mentioned": "196,360원",
+        "value_comment": "20만 원 이하의 가장 합리적인 B860 보드로 선택됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "PALIT",
+        "model": "지포스 RTX 5070 INFINITY 3 D7 12GB",
+        "timestamp": "03:21",
+        "t": 201,
+        "sentiment": "긍정",
+        "evaluation": "QHD 게이밍과 AI 입문용 작업에 가장 잘 어울리는 준수한 성능의 그래픽카드로 채택되었습니다.",
+        "price_mentioned": "1,527,990원",
+        "value_comment": "QHD 게임 및 AI 작업 입문용으로 적절한 포지션",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "코어 울트라 7 270K Plus",
+        "timestamp": "04:22",
+        "t": 262,
+        "sentiment": "긍정",
+        "evaluation": "CAD, 라이노 등 그래픽/설계 작업 비중이 높은 사용자에게 9900X 대비 우수한 멀티 성능과 작업 가성비를 제공한다고 소개했습니다.",
+        "price_mentioned": "474,460원",
+        "value_comment": "B860 보드 매칭이 가능해 전체 시스템 구축 가성비가 뛰어남",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 9 9900X",
+        "timestamp": "04:23",
+        "t": 263,
+        "sentiment": "중립",
+        "evaluation": "작업용 견적 비교군으로 검토되었으나, 해당 작업 벤치마크 및 가성비 지표에서 270K Plus에 밀려 선택되지 않았습니다.",
+        "price_mentioned": "",
+        "value_comment": "작업 가성비 지표에서 인텔 270K Plus 대비 열세로 분석됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B860 AORUS ELITE WIFI7 ICE",
+        "timestamp": "06:44",
+        "t": 404,
+        "sentiment": "긍정",
+        "evaluation": "화이트 콘셉트와 안정적인 작업 퍼포먼스를 위해 270K Plus 시스템에 매칭된 화이트 메인보드입니다.",
+        "price_mentioned": "285,020원",
+        "value_comment": "20~30만 원대 예산 내에서 화이트 감성과 성능을 만족하는 선택",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "해당 거래처는 100~200만 원대 조립 PC가 주력이므로, 영상에서 언급된 '순수 게이밍 목적 시 9600X의 가성비 우위' 포인트를 적극 활용해 9600X + B650/B850 중심의 보급형 게이밍 프로모션을 제안하기 적합합니다.",
+      "영상에서 인텔 울트라5 견적의 메인보드로 당사 유통 브랜드인 'ASUS PRIME B860M-A'가 핵심 가성비 제품으로 채택된 만큼, 신규 인텔 울트라 라인업 조립 시 ASUS B860 라인업(PRIME, TUF) 패키지 공급 단가 혜택을 제안할 수 있습니다.",
+      "화이트 콘셉트 어항 케이스 견적 수요가 높은 거래처이므로, 기가바이트 화이트 보드 대체재로 ASUS ROG STRIX/TUF 화이트 또는 애즈락 화이트 메인보드 라인업의 재고 지원 및 프로모션을 논의할 만합니다."
+    ],
+    "trend_tags": [
+      "코어울트라5_250K",
+      "라이젠9600X",
+      "B860메인보드",
+      "작업용PC",
+      "어항케이스",
+      "RTX5070"
+    ]
+  }
+}

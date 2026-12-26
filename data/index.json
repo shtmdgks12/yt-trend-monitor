@@ -1,5 +1,84 @@
 [
   {
+    "id": "u4Br8__PsJI",
+    "title": "대입 학생들은 작업용 컴퓨터로 왜 인텔을 선택했을까?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-26T02:50:19.988837+00:00",
+    "analyzed_at": "2026-12-26T22:03:10+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "인텔의 제작 지원을 받아 대학 입학생 및 작업용 PC 구매 고객을 위한 인텔 코어 울트라 시리즈(250K Plus, 270K Plus) 기반 실제 출고 견적 2종을 소개한 영상입니다. 9600X 대비 멀티 연산 작업 성능과 발열 제어, 합리적인 메인보드 구성을 강점으로 내세우며 QHD 게이밍 및 AI 입문용 견적(약 310만 원)을 구성했습니다. 이어 CAD/라이노 등 대학생 작업용으로 270K Plus와 화이트 수랭 조합의 올화이트 어항 케이스 견적(약 337만 원)을 함께 제안했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": true,
+    "tags": [
+      "코어울트라5_250K",
+      "라이젠9600X",
+      "B860메인보드",
+      "작업용PC",
+      "어항케이스",
+      "RTX5070"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "코어 울트라 5 250K Plus",
+        "sentiment": "긍정",
+        "price_mentioned": "314,870원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 5 9600X",
+        "sentiment": "중립",
+        "price_mentioned": "286,030원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME B860M-A-CSM",
+        "sentiment": "긍정",
+        "price_mentioned": "196,360원",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "PALIT",
+        "model": "지포스 RTX 5070 INFINITY 3 D7 12GB",
+        "sentiment": "긍정",
+        "price_mentioned": "1,527,990원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "코어 울트라 7 270K Plus",
+        "sentiment": "긍정",
+        "price_mentioned": "474,460원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 9 9900X",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B860 AORUS ELITE WIFI7 ICE",
+        "sentiment": "긍정",
+        "price_mentioned": "285,020원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "RPO9b1ZZEqA",
     "title": "역대 끝판왕 컴퓨터 견적 총결산! 하이엔드 전문가 추남이 각잡고 추천하는 5가지 감성 PC견적!",
     "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
