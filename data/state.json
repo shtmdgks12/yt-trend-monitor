@@ -410,17 +410,5 @@
       "since": "2026-11-08T06:12:26.643490+00:00"
     }
   },
-  "queue": [
-    {
-      "id": "Yp9JAxhAJno",
-      "title": "쇼핑몰 오픈했습니다! (월간견적 기반 14~8년차의 숙련된 인원이 조립하는 고품격 조립 PC)",
-      "published": "2026-12-26T10:50:04+00:00",
-      "channel_title": "신성조",
-      "description": "신성조 공식 PC 쇼핑몰\nhttps://sinsungzo.com\n사무용 PC 부터 \n고성능 게이밍 PC , AI 용 PC\nSFF (초미니) PC까지 다양한 제품을 판매합니다!",
-      "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
-      "channel_name": "신성조의 pc공방",
-      "attempts": 1,
-      "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    }
-  ]
+  "queue": []
 }

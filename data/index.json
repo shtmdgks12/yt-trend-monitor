@@ -1,5 +1,76 @@
 [
   {
+    "id": "Yp9JAxhAJno",
+    "title": "쇼핑몰 오픈했습니다! (월간견적 기반 14~8년차의 숙련된 인원이 조립하는 고품격 조립 PC)",
+    "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+    "channel_name": "신성조의 pc공방",
+    "published": "2026-12-26T10:50:04+00:00",
+    "analyzed_at": "2026-12-27T06:50:57+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "신성조가 공식 PC 쇼핑몰(sinsungzo.com) 오픈을 발표하며 사이트 구성 및 운영 방식을 소개했습니다. 쇼핑몰은 기존 월간견적 기반의 검증된 가성비 부품 위주로 구성되어 있으며, 세부 부품 커스텀 및 SFF/미니 PC 주문도 가능합니다. 전 제품 100% 정품 신품 사용과 리얼벤치·3DMark·TM5 등 엄격한 사전 테스트를 거치며, 하루 작업자당 2~3대만 조립하여 조립 퀄리티와 안정성을 극대화해 출고합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "쇼핑몰오픈",
+      "월간견적",
+      "조립PC",
+      "게이밍PC",
+      "사전전수검사",
+      "SFF"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "4,901,000원(완제품 본체 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B650M-PLUS II",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "KRAKEN PLUS 360",
+        "sentiment": "긍정",
+        "price_mentioned": "+145,110원(옵션 변경가)",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "POWERCOLOR",
+        "model": "Radeon RX 9070 XT Hellhound OC D6 16GB",
+        "sentiment": "중립",
+        "price_mentioned": "-917,010원(옵션 차감 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASRock",
+        "model": "Radeon RX 9070 Challenger OC D6 16GB",
+        "sentiment": "중립",
+        "price_mentioned": "-1,253,240원(옵션 차감 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SANDISK",
+        "model": "Optimus G4 PRO 8500 M.2 NVMe 2TB",
+        "sentiment": "긍정",
+        "price_mentioned": "기본 포함",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "u4Br8__PsJI",
     "title": "대입 학생들은 작업용 컴퓨터로 왜 인텔을 선택했을까?",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",

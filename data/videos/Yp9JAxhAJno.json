@@ -1,0 +1,110 @@
+{
+  "id": "Yp9JAxhAJno",
+  "title": "쇼핑몰 오픈했습니다! (월간견적 기반 14~8년차의 숙련된 인원이 조립하는 고품격 조립 PC)",
+  "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+  "channel_name": "신성조의 pc공방",
+  "published": "2026-12-26T10:50:04+00:00",
+  "analyzed_at": "2026-12-27T06:50:57+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 61285,
+  "analysis": {
+    "summary": "신성조가 공식 PC 쇼핑몰(sinsungzo.com) 오픈을 발표하며 사이트 구성 및 운영 방식을 소개했습니다. 쇼핑몰은 기존 월간견적 기반의 검증된 가성비 부품 위주로 구성되어 있으며, 세부 부품 커스텀 및 SFF/미니 PC 주문도 가능합니다. 전 제품 100% 정품 신품 사용과 리얼벤치·3DMark·TM5 등 엄격한 사전 테스트를 거치며, 하루 작업자당 2~3대만 조립하여 조립 퀄리티와 안정성을 극대화해 출고합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "공식 온라인 쇼핑몰(sinsungzo.com) 정식 오픈 및 카페 견적소와 동시 운영",
+      "월간견적 기반의 검증된 부품 위주 기본 구성 및 취향에 맞춘 부품 변경 지원",
+      "리얼벤치, 3DMark, TM5, 바이오스 업데이트 등 철저한 출고 전 테스트 진행",
+      "숙련된 작업자가 하루 2~3대만 정밀 조립 및 에어캡 이중 박스 포장 출고"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "02:18",
+        "t": 138,
+        "sentiment": "긍정",
+        "evaluation": "쇼핑몰 QHD 고사양 게이밍 PC의 기본 CPU로 탑재되어 추천 견적의 중심축을 담당합니다.",
+        "price_mentioned": "4,901,000원(완제품 본체 기준)",
+        "value_comment": "게이밍 성능 최상위 제품으로 검증된 구성",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B650M-PLUS II",
+        "timestamp": "02:44",
+        "t": 164,
+        "sentiment": "긍정",
+        "evaluation": "검증된 가성비 메인보드 옵션으로 견적 변경 리스트에 기본 포함되어 있습니다.",
+        "price_mentioned": "",
+        "value_comment": "가성비와 안정성이 검증되어 월간견적 풀에 등록됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "KRAKEN PLUS 360",
+        "timestamp": "02:35",
+        "t": 155,
+        "sentiment": "긍정",
+        "evaluation": "안정적인 수랭 쿨러 선택 옵션 목록에 포함되어 구매자가 변경 가능하도록 제공됩니다.",
+        "price_mentioned": "+145,110원(옵션 변경가)",
+        "value_comment": "안정성과 쿨링 성능이 검증된 수랭 쿨러 옵션",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "POWERCOLOR",
+        "model": "Radeon RX 9070 XT Hellhound OC D6 16GB",
+        "timestamp": "02:55",
+        "t": 175,
+        "sentiment": "중립",
+        "evaluation": "사용자 취향과 가성비에 맞춰 선택할 수 있는 그래픽카드 옵션 리스트에 포함되어 있습니다.",
+        "price_mentioned": "-917,010원(옵션 차감 기준)",
+        "value_comment": "가성비 좋은 제품 위주로 주기적 업데이트 예정",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASRock",
+        "model": "Radeon RX 9070 Challenger OC D6 16GB",
+        "timestamp": "02:55",
+        "t": 175,
+        "sentiment": "중립",
+        "evaluation": "옵션 변경 그래픽카드 풀에 포함되어 있어 라데온 선택 시 가성비 대안으로 제공됩니다.",
+        "price_mentioned": "-1,253,240원(옵션 차감 기준)",
+        "value_comment": "가성비 라인업으로 옵션 풀에 등록됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SANDISK",
+        "model": "Optimus G4 PRO 8500 M.2 NVMe 2TB",
+        "timestamp": "03:10",
+        "t": 190,
+        "sentiment": "긍정",
+        "evaluation": "고사양 견적의 기본 고속 저장장치 옵션으로 채택되어 있습니다.",
+        "price_mentioned": "기본 포함",
+        "value_comment": "가성비 고성능 PCIe 4.0 SSD로 견적에 기본 채택",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "쇼핑몰 부품 풀이 '신성조 월간견적'에 들어가는 검증된 제품들로만 엄선되어 있으므로, ASUS TUF 메인보드, PowerColor/ASRock 그래픽카드, SanDisk SSD 등 대원 취급 제품의 안정적인 납품 및 단가 협력이 핵심입니다.",
+      "판매량이 대량은 아니지만 유튜브 영향력과 조회수가 높은 채널이므로, 쇼핑몰 기본 옵션 및 월간견적에 대원 유통 제품이 노출될 수 있도록 신제품 샘플 제공 및 가성비 프로모션 제안이 효과적입니다.",
+      "SFF 및 고사양 완제 PC 라인업 확대를 예고하고 있으므로, NZXT 수랭 쿨러 및 AMD 고성능 CPU/보드 번들 공급 프로모션을 역제안할 수 있습니다."
+    ],
+    "trend_tags": [
+      "쇼핑몰오픈",
+      "월간견적",
+      "조립PC",
+      "게이밍PC",
+      "사전전수검사",
+      "SFF"
+    ]
+  }
+}
