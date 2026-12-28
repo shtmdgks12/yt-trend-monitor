@@ -1,5 +1,35 @@
 [
   {
+    "id": "uaf8ZLyvv2Q",
+    "title": "램은 어디다 꽂아야 할까?",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-28T03:50:47+00:00",
+    "analyzed_at": "2026-12-28T15:25:54+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "메인보드에서 RAM(메모리)을 장착할 때 왜 2번과 4번 슬롯에 꽂아야 하는지에 대한 기술적인 이유를 설명하는 영상입니다. CPU와 가까운 1번 슬롯이 더 빠를 것 같지만, 메인보드 배선 설계상 신호의 종착점 끝단에 장착해야 저항값 최적화 및 신호 반사가 줄어듭니다. 데이지 체인 방식의 메모리 버스 배선 구조를 종이에 직접 그려가며 2번/4번 슬롯이 정석인 원리를 알기 쉽게 설명합니다.",
+    "video_type": "튜토리얼",
+    "sponsored": false,
+    "tags": [
+      "RAM슬롯",
+      "메모리장착법",
+      "데이지체인",
+      "B650M",
+      "PC조립팁"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B650M DS3H",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "Yp9JAxhAJno",
     "title": "쇼핑몰 오픈했습니다! (월간견적 기반 14~8년차의 숙련된 인원이 조립하는 고품격 조립 PC)",
     "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
