@@ -1,0 +1,160 @@
+{
+  "id": "ZspBeIUCm9c",
+  "title": "VISION COMPACT 화이트그린 감성 끝판왕 컴퓨터 깔끔하게 조립해드렸습니다. AMD 9800X3D RTX5080 Astral",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-28T12:00:00+00:00",
+  "analyzed_at": "2026-12-29T07:31:49+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 129282,
+  "analysis": {
+    "summary": "AMD 라이젠 7 9800X3D와 ASUS ROG Astral RTX 5080 화이트 그래픽카드를 조합한 초하이엔드 화이트-그린 감성 PC 조립 영상입니다. 고객이 기존에 보유한 64GB 램을 제외하고 총 907만 원 상당으로 구성되었으며, 리안리 O11 VISION COMPACT 케이스에 신형 스텔스 킷 및 8.8인치 스크린을 장착했습니다. 메인보드는 ASUS ROG STRIX X870E-A GAMING WIFI7 NEO를 사용하였고, TCOMAS 수랭 쿨러와 리안리 유니팬을 매칭하여 완성도 높은 커스텀 빌드를 선보였습니다. 화이트 기반의 5080 아스트랄 그래픽카드 재고 부족 상황과 튜닝 부품 조립 노하우를 상세히 공유하고 있습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "램을 제외하고 약 907만 원 상당으로 출고된 초하이엔드 화이트-그린 테마 PC 빌드",
+      "리안리 O11 VISION COMPACT 케이스에 신규 스텔스 킷과 8.8인치 디스플레이 킷을 적용해 내부 배선 가림 및 완성도 극대화",
+      "화이트 끝판왕급 보드인 ASUS ROG STRIX X870E-A GAMING WIFI7 NEO 메인보드 채용",
+      "시장 재고가 매우 귀한 ASUS ROG Astral RTX 5080 화이트 모델 사용 및 품절 현상 언급"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "01:21",
+        "t": 81,
+        "sentiment": "긍정",
+        "evaluation": "하이엔드 게이밍 PC의 핵심 프로세서로 구성되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG STRIX X870E-A GAMING WIFI7 NEO",
+        "timestamp": "00:52",
+        "t": 52,
+        "sentiment": "긍정",
+        "evaluation": "화이트 끝판왕급 메인보드로 소개되며 디자인과 확장성 모두 우수하다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "ROG Astral RTX 5080 WHITE OC D7 16GB",
+        "timestamp": "15:03",
+        "t": 903,
+        "sentiment": "긍정",
+        "evaluation": "유니콘이라 불릴 정도로 구하기 어렵고 가격이 비싸지만, 5080 중 최상급 1티어 그래픽카드로 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "비싼 모델임에도 입고 즉시 품절될 정도로 수요가 매우 높음",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "TCOMAS",
+        "model": "NEOX PRO 360 ARGB (화이트)",
+        "timestamp": "03:24",
+        "t": 204,
+        "sentiment": "긍정",
+        "evaluation": "곡면 디스플레이 자켓이 적용되어 감성 연출에 뛰어나며 최근 조합으로 추천하는 수랭 쿨러입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Lian Li",
+        "model": "UNI FAN SL-INF LCD FLEX 120 / SL-INF FLEX 120",
+        "timestamp": "04:12",
+        "t": 252,
+        "sentiment": "긍정",
+        "evaluation": "LCD 팬과 일반 리버스 팬을 혼용하여 하단 및 측면 흡기/배기 세팅을 진행했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO M.2 NVMe 2TB",
+        "timestamp": "01:36",
+        "t": 96,
+        "sentiment": "긍정",
+        "evaluation": "2TB 2개를 장착하여 총 4TB 용량으로 하이엔드 시스템에 걸맞게 구성했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Lian Li",
+        "model": "O11 VISION COMPACT White + Stealth Kit & 8.8인치 스크린",
+        "timestamp": "06:01",
+        "t": 361,
+        "sentiment": "긍정",
+        "evaluation": "신상 스텔스 킷과 8.8인치 스크린을 결합하여 케이블 노출을 막고 감성을 극대화한 필수 조합으로 강력 추천했습니다.",
+        "price_mentioned": "",
+        "value_comment": "비전 컴팩트 구매 시 스텔스 킷 추가는 무조건 이득이라고 강조",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "맥스엘리트",
+        "model": "STARS CYGNUS 1000W 80PLUS골드 풀모듈러 ATX3.1",
+        "timestamp": "16:36",
+        "t": 996,
+        "sentiment": "긍정",
+        "evaluation": "화이트 하이엔드 시스템의 전력 공급을 위해 1000W 골드 파워를 적용했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "기타",
+        "brand": "Lian Li",
+        "model": "STRIMER WIRELESS 24P / 2x8 / 16-Wide",
+        "timestamp": "13:39",
+        "t": 819,
+        "sentiment": "긍정",
+        "evaluation": "메인보드 및 그래픽카드 전원선에 무선 스트리머 케이블을 적용하여 화려한 RGB 감성을 완성했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "GeIL",
+        "model": "DDR5 보석바 (테스트용)",
+        "timestamp": "00:46",
+        "t": 46,
+        "sentiment": "중립",
+        "evaluation": "테스트용으로 임시 장착된 제품으로, 디자인은 예쁘지만 64GB 라인업 부재와 CL30 미지원이 아쉽다고 언급했습니다.",
+        "price_mentioned": "80만 4천원",
+        "value_comment": "80만 원대 가격 대비 비주얼이 훌륭함",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "초하이엔드 화이트 시스템 조립 수요가 꾸준한 매장으로, 시장 품귀를 겪고 있는 대원 공급 ASUS ROG Astral RTX 5080/5090 화이트 라인업의 우선 배정 프로모션을 제안 시 높은 매입 전환이 기대됨",
+      "ASUS ROG STRIX X870E-A GAMING WIFI7 NEO와 AMD 라이젠 9800X3D 번들 프로모션을 통해 하이엔드 게이밍 견적의 메인보드/CPU 패키지 수주 유도 가능",
+      "화이트 튜닝 감성 고객 비중이 절대적이므로, 대원씨티에스 취급 브랜드 중 NZXT 수랭쿨러 및 CORSAIR 화이트 도미네이터/벤전스 메모리와 같은 고성능 화이트 튜닝 부품 교차 제안 적합"
+    ],
+    "trend_tags": [
+      "AMD 9800X3D",
+      "RTX5080",
+      "ROG Astral",
+      "X870E-A NEO",
+      "비전컴팩트",
+      "스텔스킷",
+      "화이트그린감성",
+      "초하이엔드PC"
+    ]
+  }
+}

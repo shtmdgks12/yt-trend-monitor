@@ -1,5 +1,131 @@
 [
   {
+    "id": "ZspBeIUCm9c",
+    "title": "VISION COMPACT 화이트그린 감성 끝판왕 컴퓨터 깔끔하게 조립해드렸습니다. AMD 9800X3D RTX5080 Astral",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-28T12:00:00+00:00",
+    "analyzed_at": "2026-12-29T07:31:49+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "AMD 라이젠 7 9800X3D와 ASUS ROG Astral RTX 5080 화이트 그래픽카드를 조합한 초하이엔드 화이트-그린 감성 PC 조립 영상입니다. 고객이 기존에 보유한 64GB 램을 제외하고 총 907만 원 상당으로 구성되었으며, 리안리 O11 VISION COMPACT 케이스에 신형 스텔스 킷 및 8.8인치 스크린을 장착했습니다. 메인보드는 ASUS ROG STRIX X870E-A GAMING WIFI7 NEO를 사용하였고, TCOMAS 수랭 쿨러와 리안리 유니팬을 매칭하여 완성도 높은 커스텀 빌드를 선보였습니다. 화이트 기반의 5080 아스트랄 그래픽카드 재고 부족 상황과 튜닝 부품 조립 노하우를 상세히 공유하고 있습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "AMD 9800X3D",
+      "RTX5080",
+      "ROG Astral",
+      "X870E-A NEO",
+      "비전컴팩트",
+      "스텔스킷",
+      "화이트그린감성",
+      "초하이엔드PC"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG STRIX X870E-A GAMING WIFI7 NEO",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "ROG Astral RTX 5080 WHITE OC D7 16GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "TCOMAS",
+        "model": "NEOX PRO 360 ARGB (화이트)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Lian Li",
+        "model": "UNI FAN SL-INF LCD FLEX 120 / SL-INF FLEX 120",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO M.2 NVMe 2TB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "Lian Li",
+        "model": "O11 VISION COMPACT White + Stealth Kit & 8.8인치 스크린",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "맥스엘리트",
+        "model": "STARS CYGNUS 1000W 80PLUS골드 풀모듈러 ATX3.1",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "기타",
+        "brand": "Lian Li",
+        "model": "STRIMER WIRELESS 24P / 2x8 / 16-Wide",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "GeIL",
+        "model": "DDR5 보석바 (테스트용)",
+        "sentiment": "중립",
+        "price_mentioned": "80만 4천원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "ZfhqL1Tyj-I",
+    "title": "풀뱅크하면 쿨럭이 떨어지는 이유",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-28T10:00:29+00:00",
+    "analyzed_at": "2026-12-29T07:27:09+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "메모리를 4개 슬롯에 모두 장착하는 풀뱅크 구성 시 동작 클럭이 낮아지는 기술적 이유를 설명하는 영상입니다. CPU와 메모리 간 오가는 신호선이 많아지면 신호 마진(여유폭)이 떨어지게 됩니다. 이에 따라 시스템 안정성을 확보하기 위해 메인보드와 CPU가 메모리 클럭을 낮추어 작동하게 됩니다.",
+    "video_type": "튜토리얼",
+    "sponsored": false,
+    "tags": [
+      "메모리 풀뱅크",
+      "RAM 클럭",
+      "메모리 호환성",
+      "시스템 안정성",
+      "DDR5"
+    ],
+    "products": []
+  },
+  {
     "id": "uaf8ZLyvv2Q",
     "title": "램은 어디다 꽂아야 할까?",
     "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
