@@ -1,0 +1,63 @@
+{
+  "id": "NvArepjfeHk",
+  "title": "지금 주목해야 할 PC컴포넌트 ep.7 - 최종 진화형 게이밍 사운드 바 ASUS ROG GJALLAR",
+  "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
+  "channel_name": "영재컴퓨터",
+  "published": "2026-12-29T06:00:52.427360+00:00",
+  "analyzed_at": "2026-12-29T16:16:31+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 33919,
+  "analysis": {
+    "summary": "ASUS의 프리미엄 게이밍 사운드바 ROG GJALLAR의 주요 특징과 장단점을 분석한 리뷰 영상입니다. 2.1.2 채널 구성과 무선 서브우퍼, AEC(반향 제거) 마이크가 탑재된 컨트롤 허브를 통해 헤드셋 없이도 음성 채팅과 몰입감 있는 게임 사운드를 제공합니다. HDMI 패스스루와 USB 입력을 지원해 PC와 콘솔을 한 책상에서 오가는 사용자에게 최적화되어 있으나, 69만 9천 원이라는 가격대와 상향 스피커 공간 확보 여부를 고려한 구매가 권장됩니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "key_points": [
+      "ASUS ROG GJALLAR 사운드바 및 무선 우퍼, 컨트롤 허브 구성 소개",
+      "2.1.2 채널(전면 드라이버 및 트위터, 상향 2채널 스피커)과 5GHz 무선 서브우퍼의 사운드 특징",
+      "AEC 반향 제거 마이크 내장 컨트롤 허브를 통한 디스코드/음성 채팅 편의성",
+      "PC(USB) 및 콘솔(HDMI) 간 원터치 입력 전환과 4K 120Hz HDMI 패스스루 지원",
+      "모니터 밑 공간(높이 8.2cm 확보 및 상향 스피커 간섭 여부) 사전 측정 필수"
+    ],
+    "products": [
+      {
+        "category": "헤드셋/오디오",
+        "brand": "ASUS",
+        "model": "ROG GJALLAR",
+        "timestamp": "00:42",
+        "t": 42,
+        "sentiment": "긍정",
+        "evaluation": "풍부한 저음과 게임 내 소리 분리도가 우수하며, PC와 콘솔을 동시에 쓰면서 헤드셋 없이 깔끔한 데스크 셋업과 음성 채팅을 원하는 게이머에게 완성도 높은 사운드바입니다.",
+        "price_mentioned": "699,000원",
+        "value_comment": "단순 PC 게임이나 음악 감상용으로는 다소 부담스러운 가격이지만, 콘솔 겸용 및 데스크테리어를 함께 고려하는 유저에게는 투자 가치가 있습니다.",
+        "is_our_brand": true
+      },
+      {
+        "category": "헤드셋/오디오",
+        "brand": "Creative",
+        "model": "Pebble 2.0",
+        "timestamp": "02:24",
+        "t": 144,
+        "sentiment": "중립",
+        "evaluation": "사운드바 음질 비교 테스트에서 보급형 2채널 스피커의 기준점으로 활용되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "영재컴퓨터는 하이엔드 및 커스텀 데스크 셋업에 강점이 있는 거래처이므로, ROG 풀셋(ROG 메인보드, 그래픽카드, 모니터) 빌드 견적에 ROG GJALLAR를 포함한 '하이엔드 게이밍 룸/데스크테리어' 기획 패키지 제안이 효과적입니다.",
+      "PC와 PS5 등 콘솔을 함께 운용하는 프리미엄 고객층을 타깃으로 컨트롤 허브 입력 전환과 무선 우퍼 편의성을 강조하는 쇼룸 전시 및 완제품 PC 연계 프로모션 협업을 추천할 수 있습니다.",
+      "상향 스피커와 모니터 높이(8.2cm) 간섭 문제를 사전에 안내하고, 호환성 높은 모니터 암이나 대형 게이밍 모니터와 함께 묶음 번들 구성을 제안하기에 적합합니다."
+    ],
+    "trend_tags": [
+      "ASUS",
+      "ROG",
+      "게이밍사운드바",
+      "ROGGJALLAR",
+      "데스크셋업",
+      "콘솔스피커"
+    ]
+  }
+}

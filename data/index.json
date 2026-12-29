@@ -1,5 +1,164 @@
 [
   {
+    "id": "NvArepjfeHk",
+    "title": "지금 주목해야 할 PC컴포넌트 ep.7 - 최종 진화형 게이밍 사운드 바 ASUS ROG GJALLAR",
+    "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
+    "channel_name": "영재컴퓨터",
+    "published": "2026-12-29T06:00:52.427360+00:00",
+    "analyzed_at": "2026-12-29T16:16:31+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "ASUS의 프리미엄 게이밍 사운드바 ROG GJALLAR의 주요 특징과 장단점을 분석한 리뷰 영상입니다. 2.1.2 채널 구성과 무선 서브우퍼, AEC(반향 제거) 마이크가 탑재된 컨트롤 허브를 통해 헤드셋 없이도 음성 채팅과 몰입감 있는 게임 사운드를 제공합니다. HDMI 패스스루와 USB 입력을 지원해 PC와 콘솔을 한 책상에서 오가는 사용자에게 최적화되어 있으나, 69만 9천 원이라는 가격대와 상향 스피커 공간 확보 여부를 고려한 구매가 권장됩니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "tags": [
+      "ASUS",
+      "ROG",
+      "게이밍사운드바",
+      "ROGGJALLAR",
+      "데스크셋업",
+      "콘솔스피커"
+    ],
+    "products": [
+      {
+        "category": "헤드셋/오디오",
+        "brand": "ASUS",
+        "model": "ROG GJALLAR",
+        "sentiment": "긍정",
+        "price_mentioned": "699,000원",
+        "is_our_brand": true
+      },
+      {
+        "category": "헤드셋/오디오",
+        "brand": "Creative",
+        "model": "Pebble 2.0",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "kvt9RviUGDI",
+    "title": "2026 최고의 CPU?!",
+    "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+    "channel_name": "신성조의 pc공방",
+    "published": "2026-12-28T23:02:08.832067+00:00",
+    "analyzed_at": "2026-12-29T16:14:48+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "2026년을 마무리하며 판매 인기 순위 50위권 내 CPU 제품들의 가성비, 선호도, 불량률 및 이슈를 종합 분석해 A/B/C/Worst 티어를 매기고 최고의 제품(대상)을 선정하는 영상입니다. 최상위 게이밍 성능과 가격 메리트를 겸비한 AMD 라이젠 7 7800X3D가 최종 '대상'으로 선정되었으며, 라이젠 7 9800X3D와 인텔 코어 울트라 270K Plus, 250K Plus가 '금상(A티어)'을 차지했습니다. 반면 지나치게 비싼 가격에 재출시된 5800X3D, 써멀 그리스 이슈의 7400F, 전력제한 이슈로 i5 대비 메리트가 없는 14700 계열 등은 Worst 티어로 분류되었습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "tags": [
+      "CPU티어리스트",
+      "7800X3D대상",
+      "9800X3D",
+      "게이밍CPU",
+      "AM4업그레이드",
+      "가성비CPU",
+      "인텔울트라"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "30만원 초반",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "50만원 중반",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core Ultra 7 270K Plus",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core Ultra 5 250K Plus",
+        "sentiment": "긍정",
+        "price_mentioned": "30초, 벌크/병행 20대 후반",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5500GT",
+        "sentiment": "긍정",
+        "price_mentioned": "20만원 정도",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "sentiment": "부정",
+        "price_mentioned": "7800X3D와 3만원 차이",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9700X",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 5800X3D",
+        "sentiment": "부정",
+        "price_mentioned": "50만원(57만원)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7400F",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i7-14700",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "ZspBeIUCm9c",
     "title": "VISION COMPACT 화이트그린 감성 끝판왕 컴퓨터 깔끔하게 조립해드렸습니다. AMD 9800X3D RTX5080 Astral",
     "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",

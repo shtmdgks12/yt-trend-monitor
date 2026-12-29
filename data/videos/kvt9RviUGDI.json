@@ -1,0 +1,184 @@
+{
+  "id": "kvt9RviUGDI",
+  "title": "2026 최고의 CPU?!",
+  "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+  "channel_name": "신성조의 pc공방",
+  "published": "2026-12-28T23:02:08.832067+00:00",
+  "analyzed_at": "2026-12-29T16:14:48+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 131847,
+  "analysis": {
+    "summary": "2026년을 마무리하며 판매 인기 순위 50위권 내 CPU 제품들의 가성비, 선호도, 불량률 및 이슈를 종합 분석해 A/B/C/Worst 티어를 매기고 최고의 제품(대상)을 선정하는 영상입니다. 최상위 게이밍 성능과 가격 메리트를 겸비한 AMD 라이젠 7 7800X3D가 최종 '대상'으로 선정되었으며, 라이젠 7 9800X3D와 인텔 코어 울트라 270K Plus, 250K Plus가 '금상(A티어)'을 차지했습니다. 반면 지나치게 비싼 가격에 재출시된 5800X3D, 써멀 그리스 이슈의 7400F, 전력제한 이슈로 i5 대비 메리트가 없는 14700 계열 등은 Worst 티어로 분류되었습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "key_points": [
+      "2026년 CPU 판매 상위 50개 제품을 대상으로 A, B, C, Worst 티어 리스트 작성 및 대상 선정",
+      "AMD Ryzen 7 7800X3D가 30만 원 초반대 가격 인하와 압도적인 게이밍 가성비로 최종 대상 수상",
+      "Ryzen 7 9800X3D, Core Ultra 7 270K Plus, Core Ultra 5 250K Plus가 A티어(금상) 선정",
+      "AM4 플랫폼 업그레이드 수요를 흡수하는 Ryzen 5 5600 및 내장그래픽 가성비 5500GT 호평",
+      "비정상적 고가 재출시 5800X3D, 써멀 그리스 적용 저클럭 7400F, 전력제한 i7 14700 등은 Worst 선정"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "01:03",
+        "t": 63,
+        "sentiment": "긍정",
+        "evaluation": "팬 속도 가변 이슈를 제외하면 단점이 없으며, 9800X3D 다음가는 게이밍 성능에 30만 원 초반대 가격으로 최고의 가성비를 보여주어 최종 '대상'으로 선정되었습니다.",
+        "price_mentioned": "30만원 초반",
+        "value_comment": "30만 원 초반대 가격으로 9800X3D 대비 압도적인 가격 메리트와 가성비를 제공함",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "01:26",
+        "t": 86,
+        "sentiment": "긍정",
+        "evaluation": "현존 최고의 게이밍 성능을 자랑하지만 가격이 50만 원 중반대로 형성되어 7800X3D에 밀려 A티어 금상에 랭크되었습니다.",
+        "price_mentioned": "50만원 중반",
+        "value_comment": "절대 성능은 원탑이나 7800X3D 대비 가성비 면에서는 다소 아쉬움",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core Ultra 7 270K Plus",
+        "timestamp": "02:30",
+        "t": 150,
+        "sentiment": "긍정",
+        "evaluation": "작업 성능이 무척 뛰어나 경쟁사 9950X와 맞먹으며 가성비가 훌륭해 A티어에 선정되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "작업용 PC 빌드 시 최고의 가성비 선택지",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core Ultra 5 250K Plus",
+        "timestamp": "02:56",
+        "t": 176,
+        "sentiment": "긍정",
+        "evaluation": "울트라 5 급임에도 울트라 7에 준하는 뛰어난 멀티 성능을 보이며 벌크 구매 시 20만 원 후반대로 가성비가 매우 뛰어납니다.",
+        "price_mentioned": "30초, 벌크/병행 20대 후반",
+        "value_comment": "20만 원대 후반에 우수한 멀티 성능을 누릴 수 있는 뛰어난 가성비",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "01:57",
+        "t": 117,
+        "sentiment": "중립",
+        "evaluation": "7600X 대비 성능이 10% 가까이 떨어지고 DDR5 메모리 비용 부담이 크며 최신 그래픽카드 커버가 힘들어 B티어 하위권에 배치되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "DDR5 시스템 구성 비용 대비 절대 성능이 아쉬워 가성비 메리트가 감소함",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5500GT",
+        "timestamp": "03:28",
+        "t": 208,
+        "sentiment": "긍정",
+        "evaluation": "준수한 내장 그래픽 성능, 준수한 전성비, DDR4 호환성 등으로 사무용 견적에 넉넉하고 훌륭한 선택지로 B티어에 배치되었습니다.",
+        "price_mentioned": "20만원 정도",
+        "value_comment": "사무용/가정용 저가 견적에서 매우 뛰어난 가성비",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "timestamp": "04:27",
+        "t": 267,
+        "sentiment": "긍정",
+        "evaluation": "구형 AM4 시스템 사용자가 메인보드 변경 없이 저렴한 비용에 확실한 체감 업그레이드를 할 수 있는 최고의 가성비 선택지입니다.",
+        "price_mentioned": "",
+        "value_comment": "보드 교체 없는 저비용 AM4 시스템 업그레이드 가성비 1등",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "timestamp": "05:13",
+        "t": 313,
+        "sentiment": "부정",
+        "evaluation": "7800X3D 대비 클럭과 멀티 성능이 크게 떨어지며 9600X 수준 게임 성능인데 가격은 9600X보다 비싸고 7800X3D와 3만 원 차이밖에 안 나 C티어로 강등되었습니다.",
+        "price_mentioned": "7800X3D와 3만원 차이",
+        "value_comment": "7800X3D와의 가격 차이가 너무 적어 구매 메리트가 전무함",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9700X",
+        "timestamp": "05:50",
+        "t": 350,
+        "sentiment": "부정",
+        "evaluation": "게이밍 성능은 7800X3D에 밀리고 작업 성능은 250K를 이기지 못하면서 가격은 비싼 계륵 같은 제품으로 C티어에 배치되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "가격 대비 게임 및 작업 포지션이 애매하여 가성비가 나쁨",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 5800X3D",
+        "timestamp": "10:18",
+        "t": 618,
+        "sentiment": "부정",
+        "evaluation": "출시된 지 4~5년 지난 구형 제품을 50만 원대에 재출시하여 판매하는 선 넘은 제품으로 Worst 티어에 배치되었습니다.",
+        "price_mentioned": "50만원(57만원)",
+        "value_comment": "7800X3D+DDR5 메모리를 살 수 있는 비용으로 절대 사면 안 되는 최악의 가격",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7400F",
+        "timestamp": "15:22",
+        "t": 922,
+        "sentiment": "부정",
+        "evaluation": "솔더링 대신 써멀 그리스를 도포한 불딱 코어 모음 제품으로 클럭은 낮고 발열/소음은 심하며 가격도 애매해 Worst 티어로 분류되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "완성도와 성능 대비 가격 메리트가 전혀 없음",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i7-14700",
+        "timestamp": "12:53",
+        "t": 773,
+        "sentiment": "부정",
+        "evaluation": "전력 제한으로 인해 실제 성능이 i5 K 버전(14600K) 수준에 그치며 10~20만 원을 더 줄 이유가 없는 호구용 제품으로 Worst 티어에 배치되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "i5 14600K 대비 10~20만 원 비싸지만 성능 차이가 없어 가성비 최악",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "신성조 채널은 가성비 분석 기반 여론 영향력이 크며, 7800X3D를 '대상'으로 선정하고 9800X3D와 함께 게이밍 1티어로 호평했으므로 대원CTS 취급 AMD X3D CPU에 대한 프로모션 및 견적 추천 영상 협업이 매우 유리함",
+      "AM4 기반 업그레이드 수요에서 Ryzen 5 5600과 내장그래픽용 5500GT가 높은 가성비 평가를 받고 있으므로, 대원CTS가 유통하는 ASRock/ASUS 구형/보급형 메인보드 및 메모리와 결합한 '가성비 패키지 기획전' 제안 가능",
+      "7500X3D, 9700X, 7400F 등 가격 대비 성능 애매한 라인업은 채널에서 혹평을 받으므로, 이들보다는 유저 선호도가 집중된 7800X3D, 9800X3D, 9600X, 5600 중심의 공급 및 마케팅 집중이 필요함"
+    ],
+    "trend_tags": [
+      "CPU티어리스트",
+      "7800X3D대상",
+      "9800X3D",
+      "게이밍CPU",
+      "AM4업그레이드",
+      "가성비CPU",
+      "인텔울트라"
+    ]
+  }
+}
