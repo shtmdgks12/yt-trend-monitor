@@ -1,5 +1,139 @@
 [
   {
+    "id": "EKPFNea-i14",
+    "title": "메모리 1테라",
+    "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
+    "channel_name": "양컴",
+    "published": "2026-12-29T14:41:13+00:00",
+    "analyzed_at": "2026-12-30T04:58:33+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "서버 및 AI 워크스테이션 전문 업체 양컴에서 고성능 서버 시스템을 조립하는 쇼츠 영상입니다. AMD EPYC 프로세서와 대용량 ECC 서버 메모리를 ASRock Rack 서버 메인보드에 장착하고 쿨러 및 다수의 NVIDIA 워크스테이션/서버용 GPU를 랙마운트 섀시에 장착하는 과정을 보여줍니다. 영상 제목인 '메모리 1테라'에 걸맞게 고용량 서버 메모리 풀뱅크 구성과 멀티 GPU 환경을 구축하고 있습니다. 대원씨티에스가 유통하는 AMD EPYC 및 ASRock 서버 라인업과 직결되는 타깃 영상입니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "AI서버",
+      "AMDEPYC",
+      "ASRockRack",
+      "1TB메모리",
+      "서버조립",
+      "멀티GPU"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "EPYC",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "ASRock Rack TURIN2D8X-2T/1600W",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "워크스테이션/서버 GPU",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "WrIh2GqlBoM",
+    "title": "컴퓨터 맞출 때 돈 아끼면 안 되는 부품은?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-29T10:09:06+00:00",
+    "analyzed_at": "2026-12-30T04:58:22+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "CPU와 그래픽카드를 제외하고 컴퓨터 구성 시 예산을 아껴도 되는 부품과 아끼면 안 되는 부품을 설명하는 영상입니다. 공랭 쿨러, 시스템 팬, 라이프타임 워런티가 적용된 메모리는 가성비 위주로 절약해도 무방하다고 조언합니다. 반면 누수 위험이 있는 수랭 쿨러, 안정성이 중요한 메인보드(ASUS·MSI·기가바이트 3사 권장)와 SSD(삼성·SK하이닉스 권장), 그리고 파워서플라이(시소닉·슈퍼플라워·마이크로닉스 등)는 절대 돈을 아끼지 말 것을 강조합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "부품선택가이드",
+      "조립PC예산분배",
+      "파워추천",
+      "메인보드추천",
+      "SSD안정성",
+      "수랭쿨러주의사항"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ASUS 메인보드",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "MSI 메인보드",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "GIGABYTE 메인보드",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "AFOX",
+        "model": "ME250 M.2 NVMe",
+        "sentiment": "부정",
+        "price_mentioned": "233,710원",
+        "is_our_brand": true
+      },
+      {
+        "category": "파워",
+        "brand": "Seasonic",
+        "model": "GX-850",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "SuperFlower",
+        "model": "SuperFlower 파워서플라이",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "Micronics 파워서플라이",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "NvArepjfeHk",
     "title": "지금 주목해야 할 PC컴포넌트 ep.7 - 최종 진화형 게이밍 사운드 바 ASUS ROG GJALLAR",
     "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
@@ -32,6 +166,36 @@
         "category": "헤드셋/오디오",
         "brand": "Creative",
         "model": "Pebble 2.0",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "T0tXCuCbZWk",
+    "title": "요즘은 CPU가 더 많이 망가지는 이유",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-29T03:00:11+00:00",
+    "analyzed_at": "2026-12-30T04:58:00+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "과거에는 메인보드에 노스브릿지 칩셋이 별도로 탑재되어 메모리와 PCIe 제어를 담당했기 때문에 메인보드 고장이 잦았다고 설명합니다. 그러나 현대 CPU는 I/O 다이 및 메모리 컨트롤러 등이 CPU 패키지 내부로 통합되고 코어 수도 크게 늘어났습니다. 이로 인해 현대 PC 환경에서는 과거와 달리 메인보드보다 CPU 자체의 불량이나 고장 발생 빈도가 상대적으로 더 높아졌다는 점을 도면을 그리며 설명합니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "CPU고장",
+      "노스브릿지",
+      "IO다이",
+      "메인보드비교",
+      "PC수리팁"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B650M DS3H",
         "sentiment": "중립",
         "price_mentioned": "",
         "is_our_brand": false

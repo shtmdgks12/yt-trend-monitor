@@ -1,0 +1,136 @@
+{
+  "id": "WrIh2GqlBoM",
+  "title": "컴퓨터 맞출 때 돈 아끼면 안 되는 부품은?",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-29T10:09:06+00:00",
+  "analyzed_at": "2026-12-30T04:58:22+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 7766,
+  "analysis": {
+    "summary": "CPU와 그래픽카드를 제외하고 컴퓨터 구성 시 예산을 아껴도 되는 부품과 아끼면 안 되는 부품을 설명하는 영상입니다. 공랭 쿨러, 시스템 팬, 라이프타임 워런티가 적용된 메모리는 가성비 위주로 절약해도 무방하다고 조언합니다. 반면 누수 위험이 있는 수랭 쿨러, 안정성이 중요한 메인보드(ASUS·MSI·기가바이트 3사 권장)와 SSD(삼성·SK하이닉스 권장), 그리고 파워서플라이(시소닉·슈퍼플라워·마이크로닉스 등)는 절대 돈을 아끼지 말 것을 강조합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "공랭 쿨러와 시스템 팬은 예산에 맞춰 가성비 제품을 선택해도 무방함",
+      "수랭 쿨러는 누수 및 고장 위험 때문에 저가형을 피하고 품질과 보증 위주로 투자 필수",
+      "메인보드는 ASUS, MSI, GIGABYTE 메이저 3사 제품군 내 선택 권장",
+      "저가형 SSD 사용 시 불량 및 AS 입고 가능성이 높아 검증된 브랜드 추천",
+      "파워서플라이는 시스템 전체 안정성을 위해 시소닉, 슈퍼플라워, 마이크로닉스 등 검증된 브랜드 선택 필수"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ASUS 메인보드",
+        "timestamp": "00:19",
+        "t": 19,
+        "sentiment": "긍정",
+        "evaluation": "MSI, 기가바이트와 함께 믿고 고를 수 있는 메이저 3사 브랜드로 추천함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "MSI",
+        "model": "MSI 메인보드",
+        "timestamp": "00:19",
+        "t": 19,
+        "sentiment": "긍정",
+        "evaluation": "메인보드 선택 시 신뢰할 수 있는 3대 제조사 중 하나로 추천함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "GIGABYTE 메인보드",
+        "timestamp": "00:19",
+        "t": 19,
+        "sentiment": "긍정",
+        "evaluation": "메인보드 선택 시 믿고 구매할 수 있는 3사 브랜드 중 하나로 언급함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO",
+        "timestamp": "00:28",
+        "t": 28,
+        "sentiment": "긍정",
+        "evaluation": "AS 경험과 안정성 측면에서 SK하이닉스와 함께 최우선으로 추천함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "AFOX",
+        "model": "ME250 M.2 NVMe",
+        "timestamp": "00:33",
+        "t": 33,
+        "sentiment": "부정",
+        "evaluation": "초저가형 SSD 목록 화면에 노출되며, 이런 저가 SSD를 싸게 사면 결국 AS로 매장에 다시 들고 오게 된다고 경고함.",
+        "price_mentioned": "233,710원",
+        "value_comment": "가격만 보고 초저가 SSD를 선택하는 것에 회의적",
+        "is_our_brand": true
+      },
+      {
+        "category": "파워",
+        "brand": "Seasonic",
+        "model": "GX-850",
+        "timestamp": "00:38",
+        "t": 38,
+        "sentiment": "긍정",
+        "evaluation": "돈을 절대 아끼지 말아야 할 파워서플라이 대표 추천 브랜드로 화면에 제품 소개됨.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "SuperFlower",
+        "model": "SuperFlower 파워서플라이",
+        "timestamp": "00:40",
+        "t": 40,
+        "sentiment": "긍정",
+        "evaluation": "안정성과 품질이 검증되어 믿고 쓸 수 있는 파워 브랜드로 추천함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "파워",
+        "brand": "Micronics",
+        "model": "Micronics 파워서플라이",
+        "timestamp": "00:41",
+        "t": 41,
+        "sentiment": "긍정",
+        "evaluation": "파워서플라이에서 신뢰할 수 있는 브랜드로 추천함.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "고고싱컴퓨터는 100~200만원대 조립PC 판매 시 AS 발생률을 낮추기 위해 메인보드 3사(ASUS 포함)를 선호하므로, 자사 유통 ASUS 메인보드 라인업(PRIME, TUF Gaming)의 특판 공급 및 견적 채택 제안이 매우 효과적임",
+      "메모리는 제한적 평생 보증(Limited Lifetime Warranty) 지원 여부를 중요하게 보므로, 대원씨티에스 유통 킹스톤(Kingston) 및 마이크론 크루셜 DDR5 메모리의 평생 보증 정책과 안정성을 강조해 기본 견적용으로 피칭 가능",
+      "수랭 쿨러에서 돈을 아끼지 말아야 한다는 확고한 기준을 가지고 있으므로, 자사 NZXT 크라켄 시리즈 등 누수 보상 정책과 쿨링 성능이 검증된 프리미엄 쿨러 라인업 제안에 긍정적 반응 기대",
+      "저가형 SSD에 대해 강한 불신과 AS 우려를 가지고 있으므로, 무리한 보급형 제안보다는 검증된 품질의 샌디스크/마이크론 메인스트림 SSD 라인업 위주로 안정성을 어필하는 영업 전략 필요"
+    ],
+    "trend_tags": [
+      "부품선택가이드",
+      "조립PC예산분배",
+      "파워추천",
+      "메인보드추천",
+      "SSD안정성",
+      "수랭쿨러주의사항"
+    ]
+  }
+}

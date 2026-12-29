@@ -1,0 +1,74 @@
+{
+  "id": "EKPFNea-i14",
+  "title": "메모리 1테라",
+  "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
+  "channel_name": "양컴",
+  "published": "2026-12-29T14:41:13+00:00",
+  "analyzed_at": "2026-12-30T04:58:33+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 8346,
+  "analysis": {
+    "summary": "서버 및 AI 워크스테이션 전문 업체 양컴에서 고성능 서버 시스템을 조립하는 쇼츠 영상입니다. AMD EPYC 프로세서와 대용량 ECC 서버 메모리를 ASRock Rack 서버 메인보드에 장착하고 쿨러 및 다수의 NVIDIA 워크스테이션/서버용 GPU를 랙마운트 섀시에 장착하는 과정을 보여줍니다. 영상 제목인 '메모리 1테라'에 걸맞게 고용량 서버 메모리 풀뱅크 구성과 멀티 GPU 환경을 구축하고 있습니다. 대원씨티에스가 유통하는 AMD EPYC 및 ASRock 서버 라인업과 직결되는 타깃 영상입니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "AMD EPYC 서버용 프로세서 조립 및 소켓 체결 과정 시연",
+      "대용량 서버 메모리 풀뱅크(총 1TB 추정) 장착",
+      "ASRock Rack TURIN2D8X 서버 메인보드 기반 랙마운트 시스템 조립",
+      "NVIDIA 멀티 GPU 4장 및 전용 쿨링 팬 장착"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "EPYC",
+        "timestamp": "00:05",
+        "t": 5,
+        "sentiment": "긍정",
+        "evaluation": "서버 및 고성능 연산 시스템 구축을 위해 장착된 AMD EPYC 프로세서입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "ASRock Rack TURIN2D8X-2T/1600W",
+        "timestamp": "00:07",
+        "t": 7,
+        "sentiment": "긍정",
+        "evaluation": "AMD EPYC 프로세서 및 멀티 GPU를 지원하는 랙마운트 서버 메인보드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "워크스테이션/서버 GPU",
+        "timestamp": "00:45",
+        "t": 45,
+        "sentiment": "긍정",
+        "evaluation": "패시브 방열판 구조에 전면 팬 브래킷을 결합한 4장의 서버용 GPU가 장착되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "양컴은 고성능 AI/딥러닝 서버 및 랙마운트 워크스테이션을 전문적으로 제작 납품하는 거래처이므로, 대원씨티에스 취급 브랜드인 AMD EPYC CPU와 ASRock Rack 서버 메인보드의 지속적인 물량 공급 및 단가 제안이 핵심입니다.",
+      "1TB 등 대용량 서버 메모리를 활용한 시스템 수요가 지속적으로 확인되므로, 킹스톤(Kingston) 등의 서버용 ECC/REG 메모리 공급 연계 제안이 유효합니다.",
+      "멀티 GPU 기반의 고발열 AI 시스템인 만큼, 안정적인 전원 공급 및 쿨링 솔루션과 관련된 엔터프라이즈 하드웨어 프로모션을 함께 논의할 가치가 있습니다."
+    ],
+    "trend_tags": [
+      "AI서버",
+      "AMDEPYC",
+      "ASRockRack",
+      "1TB메모리",
+      "서버조립",
+      "멀티GPU"
+    ]
+  }
+}
