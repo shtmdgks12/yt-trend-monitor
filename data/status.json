@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-30T04:54:57+09:00",
+  "last_run": "2026-12-30T15:15:50+09:00",
   "channels": [
     {
       "name": "영재컴퓨터",
@@ -7,8 +7,8 @@
       "ok": true,
       "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
       "title": "YJMOD x 영재컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-29T05:11:32+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-29T06:16:27.154562+00:00",
       "new": 0
     },
     {
@@ -17,9 +17,9 @@
       "ok": true,
       "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
       "title": "양컴",
-      "via": "RSS",
-      "latest": "2026-12-29T14:41:13+00:00",
-      "new": 1
+      "via": "채널 페이지",
+      "latest": "2026-12-25T06:17:05.772534+00:00",
+      "new": 0
     },
     {
       "name": "신성조의 pc공방",
@@ -27,8 +27,8 @@
       "ok": true,
       "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
       "title": "신성조",
-      "via": "RSS",
-      "latest": "2026-12-28T22:45:19+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-29T06:17:43.538794+00:00",
       "new": 0
     },
     {
@@ -37,9 +37,9 @@
       "ok": true,
       "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
       "title": "고고싱컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-29T10:09:06+00:00",
-      "new": 1
+      "via": "채널 페이지",
+      "latest": "2026-12-26T06:18:22.336275+00:00",
+      "new": 0
     },
     {
       "name": "마인드피씨",
@@ -47,8 +47,8 @@
       "ok": true,
       "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
       "title": "마인드피씨",
-      "via": "RSS",
-      "latest": "2026-12-21T08:30:21+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-22T06:19:00.280709+00:00",
       "new": 0
     },
     {
@@ -57,8 +57,8 @@
       "ok": true,
       "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
       "title": "추천하는남자",
-      "via": "RSS",
-      "latest": "2026-12-28T12:00:00+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-12-29T06:19:38.062104+00:00",
       "new": 0
     },
     {
@@ -67,8 +67,8 @@
       "ok": true,
       "channel_id": "UCH68EUyCP5Uv27gP-oucXCw",
       "title": "웰메이드컴퓨터 TV",
-      "via": "RSS",
-      "latest": "2026-11-18T11:00:31+00:00",
+      "via": "채널 페이지",
+      "latest": "2026-10-31T06:20:15.871106+00:00",
       "new": 0
     },
     {
@@ -77,12 +77,12 @@
       "ok": true,
       "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
       "title": "까망이컴퓨터",
-      "via": "RSS",
-      "latest": "2026-12-29T03:00:11+00:00",
-      "new": 1
+      "via": "채널 페이지",
+      "latest": "2026-12-28T06:20:53.737526+00:00",
+      "new": 0
     }
   ],
-  "analyzed": 3,
+  "analyzed": 0,
   "errors": [],
   "queue": 0
 }
