@@ -1,0 +1,161 @@
+{
+  "id": "pgyR58qSO8g",
+  "title": "ASUS AI 에이전트 끝판왕 컴퓨터 깔끔하게 조립해드렸습니다. INTEL 270K RTX5090 PROART",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2026-12-30T12:17:19.724179+00:00",
+  "analyzed_at": "2026-12-31T15:22:17+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 217228,
+  "analysis": {
+    "summary": "ASUS 풀 파츠로 구성된 2,190만 원 상당의 초고사양 로컬 AI 에이전트 머신 PC 조립 및 소개 영상입니다. 인텔 코어 울트라 7 270K Plus, ASUS ProArt Z890-CREATOR WIFI 메인보드, ASUS ProArt RTX 5090, 녹투아 공랭 쿨러와 ProArt PA601 케이스를 활용하여 논-RGB 감성의 워크스테이션을 완성했습니다. 크리에이터 및 로컬 AI/딥러닝 작업자를 위한 ASUS의 자체 로컬 LLM 툴인 Zenni Claw 등 AI 에이전트 PC 생태계와 시장 선도 전략을 함께 소개합니다.",
+    "video_type": "광고/협찬",
+    "sponsored": true,
+    "key_points": [
+      "ASUS 풀 파츠 기반 총 견적 2,190만 원의 초고가 AI 에이전트 머신 조립",
+      "ASUS의 자체 로컬 LLM AI 툴인 'Zenni Claw' 및 AI 에이전트 PC 생태계 소개",
+      "ASUS ProArt RTX 5090 2슬롯 그래픽카드를 활용하여 향후 멀티 GPU(Dual 5090) 확장 여지 확보",
+      "논-RGB 올블랙/우드 감성의 ProArt PA601 케이스와 녹투아 공랭 쿨러 조합의 정갈한 빌드",
+      "시장 내 ASUS 고성능 라인업(아스트랄 5090/5080 등)에 대한 높은 수요 및 대기 수요 언급"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ProArt Z890-CREATOR WIFI",
+        "timestamp": "01:07",
+        "t": 67,
+        "sentiment": "긍정",
+        "evaluation": "썬더볼트 5 지원과 21페이즈의 탄탄한 전원부를 갖춘 최상급 메인보드로 AI 워크스테이션에 완벽히 부합한다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "ProArt RTX 5090 OC D7 32GB",
+        "timestamp": "19:31",
+        "t": 1171,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5090 라인업 중 가장 컴팩트한 편이며 2슬롯 두께로 설계되어 향후 듀얼 5090 구성까지 가능한 최적의 워크스테이션 카드라고 칭찬했습니다.",
+        "price_mentioned": "1,370만 원",
+        "value_comment": "그래픽카드 단품 가격만 1,300만 원대 이상으로 비싸지만 AI 및 전문 작업용으로는 대체 불가한 성능을 제공한다고 언급했습니다.",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "ASUS",
+        "model": "ProArt PA601 우드 에디션 패널",
+        "timestamp": "14:25",
+        "t": 865,
+        "sentiment": "긍정",
+        "evaluation": "고급스러운 우드 감성과 뛰어난 쿨링 구조(전면 160mm 팬 2개 및 에어 덕트), 상단 전원 잠금 장치와 팬 컨트롤 MAX 버튼 등 디테일이 훌륭하다고 호평했습니다.",
+        "price_mentioned": "",
+        "value_comment": "가격대가 꽤 높은 케이스이지만 감성과 완성도, 쿨링 성능 면에서 투자 가치가 충분하다고 평가했습니다.",
+        "is_our_brand": true
+      },
+      {
+        "category": "파워",
+        "brand": "ASUS",
+        "model": "ROG STRIX 1200W Platinum",
+        "timestamp": "21:16",
+        "t": 1276,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5090 단일 구동에 안정적인 1200W 플래티넘 등급의 고급 파워서플라이로 ASUS 풀 세팅의 완성도를 높였습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "코어 울트라7 270K Plus",
+        "timestamp": "01:59",
+        "t": 119,
+        "sentiment": "긍정",
+        "evaluation": "로컬 AI 및 AI 에이전트 용도로 선호도가 높으며, 이전 세대 대비 발열이 개선되어 공랭 쿨러로도 충분히 제어 가능하다고 설명했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Noctua",
+        "model": "NH-D15 G2 chromax.black",
+        "timestamp": "08:31",
+        "t": 511,
+        "sentiment": "긍정",
+        "evaluation": "공랭 대장급 쿨러로 블랙 색상의 ProArt 콘셉트와 완벽한 일체감을 보여주며 냉각 성능이 뛰어납니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Noctua",
+        "model": "NF-A12x25 G2 PWM Sx2-PP chromax.black",
+        "timestamp": "15:22",
+        "t": 922,
+        "sentiment": "긍정",
+        "evaluation": "상단 배기용으로 장착된 고성능 흑투아 팬으로 24시간 연속 구동 AI 머신의 배기를 담당합니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "ADATA",
+        "model": "DDR5-5600 CL46 64GB x2 (128GB)",
+        "timestamp": "07:04",
+        "t": 424,
+        "sentiment": "긍정",
+        "evaluation": "로컬 LLM 및 대규모 데이터 작업 처리를 위해 총 128GB의 대용량으로 구성되었습니다.",
+        "price_mentioned": "385만 원",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO M.2 NVMe 2TB x2 (총 4TB)",
+        "timestamp": "02:40",
+        "t": 160,
+        "sentiment": "긍정",
+        "evaluation": "빠른 입출력 속도를 요하는 AI 데이터 처리를 위해 고성능 2TB 2개를 탑재했습니다.",
+        "price_mentioned": "160만 원",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "소프트웨어",
+        "brand": "ASUS",
+        "model": "Zenni Claw",
+        "timestamp": "05:52",
+        "t": 352,
+        "sentiment": "긍정",
+        "evaluation": "ASUS에서 제공하는 로컬 LLM AI 툴로, Ollama 및 DeepSeek 등과 연동하여 로컬 환경에서 번역, 기획, 영상 보조 등을 수행할 수 있어 접근성이 우수하다고 평가했습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "티와이시스템은 2,000만 원대 이상의 초고가 하이엔드 AI 워크스테이션을 직접 기획·조립 출고하는 핵심 거래처이므로, ProArt Z890 보드 및 ROG Strix 플래티넘 파워 등 고수익 ASUS 플래그십 파츠의 패키지 공급 제안이 매우 효과적입니다.",
+      "영상 후반부에서 'ASUS 아스트랄 5090/5080 화이트 재고를 기다리는 대기 고객이 많다'고 직접 언급했으므로, 향후 RTX 50 시리즈 최상급 라인업 입고 시 물량 우선 배정과 함께 단독 빌드 협업을 추진하기 적합합니다.",
+      "크리에이터 및 로컬 AI 엔지니어 타깃의 'ASUS ProArt 풀 패키지(보드+글카+케이스+파워)' 기획 조립 PC 상품 구성을 제안하고, 필요시 NZXT 등 자사 프리미엄 케이스/쿨러 대체 번들 옵션도 함께 제시할 수 있습니다."
+    ],
+    "trend_tags": [
+      "ASUS ProArt",
+      "RTX 5090",
+      "AI 에이전트 PC",
+      "Z890 CREATOR",
+      "로컬 LLM",
+      "Zenni Claw",
+      "녹투아 chromax",
+      "하이엔드 워크스테이션"
+    ]
+  }
+}

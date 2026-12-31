@@ -1,5 +1,214 @@
 [
   {
+    "id": "pgyR58qSO8g",
+    "title": "ASUS AI 에이전트 끝판왕 컴퓨터 깔끔하게 조립해드렸습니다. INTEL 270K RTX5090 PROART",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2026-12-30T12:17:19.724179+00:00",
+    "analyzed_at": "2026-12-31T15:22:17+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "ASUS 풀 파츠로 구성된 2,190만 원 상당의 초고사양 로컬 AI 에이전트 머신 PC 조립 및 소개 영상입니다. 인텔 코어 울트라 7 270K Plus, ASUS ProArt Z890-CREATOR WIFI 메인보드, ASUS ProArt RTX 5090, 녹투아 공랭 쿨러와 ProArt PA601 케이스를 활용하여 논-RGB 감성의 워크스테이션을 완성했습니다. 크리에이터 및 로컬 AI/딥러닝 작업자를 위한 ASUS의 자체 로컬 LLM 툴인 Zenni Claw 등 AI 에이전트 PC 생태계와 시장 선도 전략을 함께 소개합니다.",
+    "video_type": "광고/협찬",
+    "sponsored": true,
+    "tags": [
+      "ASUS ProArt",
+      "RTX 5090",
+      "AI 에이전트 PC",
+      "Z890 CREATOR",
+      "로컬 LLM",
+      "Zenni Claw",
+      "녹투아 chromax",
+      "하이엔드 워크스테이션"
+    ],
+    "products": [
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ProArt Z890-CREATOR WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "ProArt RTX 5090 OC D7 32GB",
+        "sentiment": "긍정",
+        "price_mentioned": "1,370만 원",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "ASUS",
+        "model": "ProArt PA601 우드 에디션 패널",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "파워",
+        "brand": "ASUS",
+        "model": "ROG STRIX 1200W Platinum",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "코어 울트라7 270K Plus",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Noctua",
+        "model": "NH-D15 G2 chromax.black",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Noctua",
+        "model": "NF-A12x25 G2 PWM Sx2-PP chromax.black",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "메모리",
+        "brand": "ADATA",
+        "model": "DDR5-5600 CL46 64GB x2 (128GB)",
+        "sentiment": "긍정",
+        "price_mentioned": "385만 원",
+        "is_our_brand": false
+      },
+      {
+        "category": "SSD",
+        "brand": "Samsung",
+        "model": "990 PRO M.2 NVMe 2TB x2 (총 4TB)",
+        "sentiment": "긍정",
+        "price_mentioned": "160만 원",
+        "is_our_brand": false
+      },
+      {
+        "category": "소프트웨어",
+        "brand": "ASUS",
+        "model": "Zenni Claw",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
+    "id": "YdmYGfnTz7s",
+    "title": "[까망이컴퓨터] 여러분은 어떤 PC가 제일 취향인가요?",
+    "channel_id": "UCIWkZS_bVdG3YvSsnXhup2g",
+    "channel_name": "까망이컴퓨터",
+    "published": "2026-12-30T08:34:59+00:00",
+    "analyzed_at": "2026-12-31T15:21:35+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "까망이컴퓨터에서 올 한 해 동안 조립 및 세팅했던 다양한 콘셉트의 커스텀 PC들을 모아 소개하는 영상입니다. 어항 케이스 기반의 RGB 튜닝 PC부터 AI 워크스테이션용 고사양 PC, 미니멀 올블랙 PC 및 화이트 테마 감성 PC까지 여러 빌드를 다룹니다. 커세어, NZXT, ASUS, 리안리, 기가바이트 등 다양한 브랜드 부품을 활용한 선정리와 쿨링 최적화 노하우를 공유합니다. 특별 한정 수량 게이밍 PC 이벤트 진행 내용과 실제 게임(바이오하자드, 사이버펑크, 배틀그라운드) 프레임 테스트 결과도 포함되어 있습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "어항케이스",
+      "화이트감성PC",
+      "올블랙PC",
+      "iCUE_LINK",
+      "LCD수랭쿨러",
+      "AIPC",
+      "QHD게이밍"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 9 9950X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG STRIX B850",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "NZXT",
+        "model": "KRAKEN (왕눈이 LCD)",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스팬",
+        "brand": "Lian Li",
+        "model": "UNI FAN",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "완제품PC",
+        "brand": "기타",
+        "model": "까망이 게이밍 이벤트 PC (RX 9070 GRE)",
+        "sentiment": "긍정",
+        "price_mentioned": "199만원 / 259만원",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "CORSAIR",
+        "model": "5000D / 5000 시리즈 화이트",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "CORSAIR",
+        "model": "iCUE LINK 수랭 쿨러",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메모리",
+        "brand": "KLEVV",
+        "model": "CRAS V RGB White",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "3RSYS",
+        "model": "S400 ULTRA V2",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "EKPFNea-i14",
     "title": "메모리 1테라",
     "channel_id": "UCS7e9ieT1-t7ALELe2ubRtg",
