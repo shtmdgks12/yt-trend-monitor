@@ -1,0 +1,50 @@
+{
+  "id": "vpx_HTvevf8",
+  "title": "HAF ll 500 이거, 사도 될까? #조립피씨 #쿨러마스터 #HAF II 500",
+  "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
+  "channel_name": "영재컴퓨터",
+  "published": "2026-12-30T10:26:43+00:00",
+  "analyzed_at": "2026-12-31T23:32:25+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-flash-latest",
+  "tokens": 10741,
+  "analysis": {
+    "summary": "영재컴퓨터에서 쿨러마스터의 하이엔드 공랭 지향 케이스 'HAF II 500'의 특징을 소개하는 영상입니다. 전면에 40mm 두께의 대형 220mm 팬 2개, 후면에 180mm 대형 팬 1개를 탑재하여 낮은 RPM에서도 강력한 풍량과 저소음을 제공합니다. 또한 전면 하단 공기를 그래픽카드로 직접 유도하는 GPU 에어가이드 구조가 적용되어 하이엔드 그래픽카드 발열 해소에 매우 적합하다고 평가합니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "key_points": [
+      "HAF(High Air Flow) 명성에 걸맞은 초대형 쿨링팬 탑재 (전면 220mm 2개, 후면 180mm 1개)",
+      "일반 25mm 두께 대비 훨씬 두꺼운 40mm 두께 팬으로 저RPM 고풍량 및 저소음 구현",
+      "하단 찬 공기를 그래픽카드로 직접 공급하는 GPU 에어가이드 설계",
+      "발열이 높은 최신 하이엔드 그래픽카드 시스템 빌드에 최적화"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "Cooler Master",
+        "model": "HAF II 500",
+        "timestamp": "00:00",
+        "t": 0,
+        "sentiment": "긍정",
+        "evaluation": "40mm 두께의 대형 220mm 및 180mm 팬과 전용 GPU 에어가이드를 탑재하여 고발열 하이엔드 그래픽카드 쿨링에 탁월하며 저소음까지 동시에 챙긴 케이스입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "영재컴퓨터는 하이엔드 및 워크스테이션/서버 빌드 전문 업체로, 고발열 하이엔드 GPU 및 멀티 GPU 시스템의 쿨링 솔루션에 관심이 높습니다.",
+      "HAF II 500과 같은 대형 공랭 케이스에 어울리는 당사 유통 하이엔드 부품(ASUS ROG 메인보드 및 고성능 그래픽카드, AMD 고성능 CPU)과의 번들 및 조합 프로모션을 제안하기 좋습니다.",
+      "에어플로우 중심의 하이엔드 케이스 수요를 겨냥해 당사 취급 브랜드인 NZXT의 고성능 케이스 라인업(H 시리즈 Flow 모델 등) 및 파워서플라이를 비교 제안할 수 있습니다."
+    ],
+    "trend_tags": [
+      "HAF II 500",
+      "쿨러마스터",
+      "하이엔드케이스",
+      "대형쿨링팬",
+      "공랭쿨링",
+      "GPU쿨링"
+    ]
+  }
+}

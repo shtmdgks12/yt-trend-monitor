@@ -1,5 +1,138 @@
 [
   {
+    "id": "9-yusKFQB8M",
+    "title": "200만원 게임용 컴퓨터 상담 해드렸습니다.",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-31T10:37:44+00:00",
+    "analyzed_at": "2026-12-31T23:34:07+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "200~220만 원 예산으로 FHD 고주사율 게이밍 컴퓨터를 맞추려는 고객과의 상담 과정을 다룬 견적 추천 영상입니다. 게임용에 적합한 CPU로 AMD 라이젠 5 7500F 및 9600X를 추천하며 쿨러, 메인보드, 메모리, 그래픽카드(RTX 5060 / 5060 Ti) 선택 기준을 상세히 설명합니다. 기본 구성 시 약 186만 원, CPU와 SSD 및 케이스 등을 상향한 업그레이드 구성 시 약 225~230만 원 수준으로 견적을 제안합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "200만원대견적",
+      "게이밍PC",
+      "라이젠7500F",
+      "라이젠9600X",
+      "RTX5060Ti",
+      "MANLI"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 5 7500F",
+        "sentiment": "긍정",
+        "price_mentioned": "173,470원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 5 9600X",
+        "sentiment": "긍정",
+        "price_mentioned": "286,030원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Thermalright",
+        "model": "Assassin X 120 Refined SE ARGB",
+        "sentiment": "긍정",
+        "price_mentioned": "25,430원",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "ASUS",
+        "model": "PRIME LC 360 ARGB",
+        "sentiment": "중립",
+        "price_mentioned": "122,220원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B650M K",
+        "sentiment": "긍정",
+        "price_mentioned": "127,600원",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B850M FORCE V2",
+        "sentiment": "긍정",
+        "price_mentioned": "159,540원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "지포스 RTX 5060 WINDFORCE MAX OC D7 8GB",
+        "sentiment": "중립",
+        "price_mentioned": "772,510원",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "지포스 RTX 5060 Ti Polar Fox OC D7 8GB 대원씨티에스",
+        "sentiment": "긍정",
+        "price_mentioned": "831,290원",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "DAVEN",
+        "model": "D4 MESH",
+        "sentiment": "긍정",
+        "price_mentioned": "38,050원",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "DAVEN",
+        "model": "D7 MESH 세븐팬",
+        "sentiment": "긍정",
+        "price_mentioned": "55,690원",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "yxqvsJugcCI",
+    "title": "RTX 5070 Ti라면 FHD vs QHD",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-31T09:49:12+00:00",
+    "analyzed_at": "2026-12-31T23:33:15+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "FHD 모니터를 사용하는 것이 뒤처진 것인지 묻는 질문에 대해 용도와 취향에 따른 차이를 설명합니다. FHD는 자원을 덜 소모하여 고주사율 환경과 FPS 게임에서 고프레임을 뽑아내는 데 유리합니다. 반면 RTX 5070 Ti급 고성능 그래픽카드를 사용한다면 QHD 환경에서도 100~200프레임 이상 확보가 가능하므로 QHD 240Hz 모니터 활용도 충분히 매력적이라고 조언합니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "tags": [
+      "FHD vs QHD",
+      "게이밍 모니터",
+      "RTX 5070 Ti",
+      "고주사율",
+      "FPS 모니터"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5070 Ti",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "pgyR58qSO8g",
     "title": "ASUS AI 에이전트 끝판왕 컴퓨터 깔끔하게 조립해드렸습니다. INTEL 270K RTX5090 PROART",
     "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
@@ -100,6 +233,67 @@
         "model": "Zenni Claw",
         "sentiment": "긍정",
         "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
+    "id": "vpx_HTvevf8",
+    "title": "HAF ll 500 이거, 사도 될까? #조립피씨 #쿨러마스터 #HAF II 500",
+    "channel_id": "UCaOwfLJxMjZ8RCBwg8_c90A",
+    "channel_name": "영재컴퓨터",
+    "published": "2026-12-30T10:26:43+00:00",
+    "analyzed_at": "2026-12-31T23:32:25+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "영재컴퓨터에서 쿨러마스터의 하이엔드 공랭 지향 케이스 'HAF II 500'의 특징을 소개하는 영상입니다. 전면에 40mm 두께의 대형 220mm 팬 2개, 후면에 180mm 대형 팬 1개를 탑재하여 낮은 RPM에서도 강력한 풍량과 저소음을 제공합니다. 또한 전면 하단 공기를 그래픽카드로 직접 유도하는 GPU 에어가이드 구조가 적용되어 하이엔드 그래픽카드 발열 해소에 매우 적합하다고 평가합니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "tags": [
+      "HAF II 500",
+      "쿨러마스터",
+      "하이엔드케이스",
+      "대형쿨링팬",
+      "공랭쿨링",
+      "GPU쿨링"
+    ],
+    "products": [
+      {
+        "category": "케이스",
+        "brand": "Cooler Master",
+        "model": "HAF II 500",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "N0Jbwxhg8sk",
+    "title": "5060 Ti T1 에디션, 감성값은 얼마까지?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2026-12-30T09:14:31+00:00",
+    "analyzed_at": "2026-12-31T23:31:08+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "ASUS RTX 5060 Ti 8GB T1 에디션에 대한 구매 가치와 감성 소비 기준을 설명한 영상입니다. 동일 성능 대비 가격이 더 저렴한 제품이 있다면 가성비 면에서는 그것이 낫지만, 브랜드 품질(ASUS)과 T1 한정판 에디션이라는 소장 가치와 팬심을 고려하면 추가 비용을 지불하고 구매할 가치가 충분하다고 평가했습니다. 감성과 가격 지불 의사에 따라 합리적인 선택이 될 수 있음을 강조합니다.",
+    "video_type": "리뷰",
+    "sponsored": false,
+    "tags": [
+      "RTX5060Ti",
+      "T1에디션",
+      "ASUS",
+      "감성컴퓨터",
+      "한정판그래픽카드"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "RTX 5060 Ti 8GB T1 에디션",
+        "sentiment": "긍정",
+        "price_mentioned": "815,160원",
         "is_our_brand": true
       }
     ]

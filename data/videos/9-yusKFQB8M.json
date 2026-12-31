@@ -1,0 +1,158 @@
+{
+  "id": "9-yusKFQB8M",
+  "title": "200만원 게임용 컴퓨터 상담 해드렸습니다.",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2026-12-31T10:37:44+00:00",
+  "analyzed_at": "2026-12-31T23:34:07+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 62018,
+  "analysis": {
+    "summary": "200~220만 원 예산으로 FHD 고주사율 게이밍 컴퓨터를 맞추려는 고객과의 상담 과정을 다룬 견적 추천 영상입니다. 게임용에 적합한 CPU로 AMD 라이젠 5 7500F 및 9600X를 추천하며 쿨러, 메인보드, 메모리, 그래픽카드(RTX 5060 / 5060 Ti) 선택 기준을 상세히 설명합니다. 기본 구성 시 약 186만 원, CPU와 SSD 및 케이스 등을 상향한 업그레이드 구성 시 약 225~230만 원 수준으로 견적을 제안합니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "200~220만 원 예산의 FHD 고주사율 게이밍 PC 추천 견적 제시",
+      "게임 성능과 향후 업그레이드 유연성을 고려해 AMD 라이젠 5 7500F 및 9600X CPU 추천",
+      "그래픽카드는 5060과 5060 Ti의 가격 차이가 크지 않아 5060 Ti 업그레이드를 권장",
+      "최근 부품 가격 상승에 맞춰 메모리는 DDR5 16GB 싱글 우선 구성 후 추후 증설 추천"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 5 7500F",
+        "timestamp": "01:41",
+        "t": 101,
+        "sentiment": "긍정",
+        "evaluation": "기본적인 가성비 게이밍 PC 형태로 가장 적합하며 향후 업그레이드 확장성까지 챙길 수 있는 대표 추천 CPU입니다.",
+        "price_mentioned": "173,470원",
+        "value_comment": "200만 원대 FHD 게이밍 구성 시 뛰어난 가성비를 제공함",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "라이젠 5 9600X",
+        "timestamp": "02:22",
+        "t": 142,
+        "sentiment": "긍정",
+        "evaluation": "추후 업그레이드나 좀 더 높은 기본 성능을 원하는 고객에게 7500F의 대안으로 권장하는 CPU입니다.",
+        "price_mentioned": "286,030원",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "Thermalright",
+        "model": "Assassin X 120 Refined SE ARGB",
+        "timestamp": "02:42",
+        "t": 162,
+        "sentiment": "긍정",
+        "evaluation": "라이젠 7500F와 9600X의 발열을 안정적으로 잡아줄 수 있는 타워형 공랭 쿨러로 견적에 기본 포함되었습니다.",
+        "price_mentioned": "25,430원",
+        "value_comment": "2만 원대의 저렴한 가격으로 충분한 냉각 성능 제공",
+        "is_our_brand": false
+      },
+      {
+        "category": "CPU쿨러",
+        "brand": "ASUS",
+        "model": "PRIME LC 360 ARGB",
+        "timestamp": "02:50",
+        "t": 170,
+        "sentiment": "중립",
+        "evaluation": "수랭 쿨러 구조와 원리를 설명할 때 3열 360mm 라디에이터 대표 예시로 화면에 노출되었습니다.",
+        "price_mentioned": "122,220원",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B650M K",
+        "timestamp": "03:33",
+        "t": 213,
+        "sentiment": "긍정",
+        "evaluation": "가성비 견적에 적합하며 과한 비용 투자 없이 안정적으로 사용할 수 있는 기본형 보드입니다.",
+        "price_mentioned": "127,600원",
+        "value_comment": "보급형 CPU와 조합하기에 부담 없는 가격대",
+        "is_our_brand": false
+      },
+      {
+        "category": "메인보드",
+        "brand": "GIGABYTE",
+        "model": "B850M FORCE V2",
+        "timestamp": "03:36",
+        "t": 216,
+        "sentiment": "긍정",
+        "evaluation": "화이트 계열 감성을 원하거나 지원 스펙 폭이 조금 더 넓은 메인보드를 찾을 때 대안으로 제시되었습니다.",
+        "price_mentioned": "159,540원",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GIGABYTE",
+        "model": "지포스 RTX 5060 WINDFORCE MAX OC D7 8GB",
+        "timestamp": "05:59",
+        "t": 359,
+        "sentiment": "중립",
+        "evaluation": "FHD 환경에서 게임을 충분히 돌릴 수 있는 기본형 그래픽카드이나, 상위 모델과의 가격 차이가 적어 Ti 모델과 고민 대상이 됩니다.",
+        "price_mentioned": "772,510원",
+        "value_comment": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "지포스 RTX 5060 Ti Polar Fox OC D7 8GB 대원씨티에스",
+        "timestamp": "06:16",
+        "t": 376,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5060 Ti 다나와 검색 시 최상단에 노출되며, 5060 대비 13% 성능 향상에 가격 차이가 크지 않아 업그레이드로 추천되었습니다.",
+        "price_mentioned": "831,290원",
+        "value_comment": "5060 대비 약 6만 원 차이로 구매 메리트가 높음",
+        "is_our_brand": true
+      },
+      {
+        "category": "케이스",
+        "brand": "DAVEN",
+        "model": "D4 MESH",
+        "timestamp": "08:55",
+        "t": 535,
+        "sentiment": "긍정",
+        "evaluation": "매장에서 가장 많이 사용하는 기본 형태의 블랙 케이스로 가격대가 저렴하여 기본 견적에 채택되었습니다.",
+        "price_mentioned": "38,050원",
+        "value_comment": "3만 원대 가성비 기본 케이스",
+        "is_our_brand": false
+      },
+      {
+        "category": "케이스",
+        "brand": "DAVEN",
+        "model": "D7 MESH 세븐팬",
+        "timestamp": "09:46",
+        "t": 586,
+        "sentiment": "긍정",
+        "evaluation": "추후 업그레이드를 염두에 두고 쿨링과 내부 공간을 넉넉하게 구성하고 싶을 때 추천하는 상위 케이스입니다.",
+        "price_mentioned": "55,690원",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "고고싱컴퓨터는 100~200만 원대 게이밍 PC 구성 시 AMD 라이젠 5 7500F와 9600X를 주력 CPU로 상담 및 판매하고 있으므로, 대원씨티에스 유통 AMD 라이젠 프로세서의 지속적인 재고 배정과 납기 지원이 필수적입니다.",
+      "RTX 5060 Ti 제품 검색 시 'MANLI 지포스 RTX 5060 Ti Polar Fox OC D7 8GB 대원씨티에스'가 최저가 리스트 1순위로 노출되며 상담에 직접 활용되었으므로, 해당 MANLI 모델의 견적용 특가 및 수량 확보를 적극 제안할 만합니다.",
+      "B650M/B850M 메인보드 및 수랭쿨러 비교 시 기가바이트 보드와 ASUS 수랭쿨러가 언급되고 있으므로, 대원 유통 ASRock/ASUS AM5 메인보드 라인업과 ASUS 쿨러를 번들링한 견적 패키지 영업이 유효합니다."
+    ],
+    "trend_tags": [
+      "200만원대견적",
+      "게이밍PC",
+      "라이젠7500F",
+      "라이젠9600X",
+      "RTX5060Ti",
+      "MANLI"
+    ]
+  }
+}
