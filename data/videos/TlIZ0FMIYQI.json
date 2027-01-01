@@ -1,0 +1,46 @@
+{
+  "id": "TlIZ0FMIYQI",
+  "title": "그래픽카드 박스가 진짜 필요한 순간",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2027-01-01T09:30:01+00:00",
+  "analyzed_at": "2027-01-02T04:53:42+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 5614,
+  "analysis": {
+    "summary": "컴퓨터 부품 AS 시 박스의 필요 여부에 대해 설명하는 영상입니다. AS는 부품 박스 유무와 상관없이 실제 본품 기준으로 진행되므로 박스가 없어도 AS를 받을 수 있습니다. 다만 박스가 있으면 안전한 택배 포장 및 발송이 편리하고, 추후 중고 거래 시 더 높은 가격을 받을 수 있는 장점이 있습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "key_points": [
+      "컴퓨터 부품 AS는 박스 유무와 상관없이 본품 기준으로 처리됨",
+      "박스가 있으면 AS 발송 시 안전한 포장이 가능함",
+      "박스 보관 시 추후 중고 거래에서 유리한 가격 형성 가능"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "ZOTAC",
+        "model": "GAMING GeForce RTX 5060 Ti TWIN EDGE",
+        "timestamp": "00:10",
+        "t": 10,
+        "sentiment": "중립",
+        "evaluation": "AS 접수 시 박스 유무의 중요성을 설명하기 위한 예시 소품으로 박스가 등장함",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "소비자에게 완제 PC 납품 시 부품 박스 동봉 및 보관 안내(추후 중고 판매 및 AS 편의성)를 강조하는 소매점이므로, 조립 출고용 패키징 가이드나 번들 박스 포장재 지원 등을 논의해 볼 수 있습니다.",
+      "AS 규정에 민감한 고객층을 상대하므로, 당사 유통 브랜드(ASUS, ASRock, MANLI 등)의 박스 분실 시에도 유연하게 적용되는 본품 시리얼 기반 AS 정책을 적극 어필할 필요가 있습니다."
+    ],
+    "trend_tags": [
+      "부품박스",
+      "컴퓨터AS",
+      "중고거래",
+      "그래픽카드AS"
+    ]
+  }
+}

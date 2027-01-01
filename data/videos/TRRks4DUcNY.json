@@ -1,0 +1,172 @@
+{
+  "id": "TRRks4DUcNY",
+  "title": "27년 1월 컴퓨터 견적 추천! 화이트에 진심인 추남이 각잡고 추천하는 끝판왕 PC",
+  "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+  "channel_name": "티와이 시스템",
+  "published": "2027-01-01T08:30:29+00:00",
+  "analyzed_at": "2027-01-02T04:53:03+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 78653,
+  "analysis": {
+    "summary": "TYPC(추천하는남자) 채널에서 2027년 새해 콘셉트로 화이트 감성과 어항 케이스를 극대화한 9가지 월간 추천 PC 견적을 소개합니다. 100만 원대 가성비 온라인 게임용(라이젠 5600 기반)부터 차세대 RTX 50 시리즈 및 인텔 200 시리즈/라이젠 9800X3D 기반 하이엔드 게이밍·작업용(최대 930만 원대)까지 폭넓게 구성되었습니다. 각 견적별로 발로란트, 오버워치, 배틀그라운드, 몬스터 헌터 와일즈, 붉은사막 등 실제 게임 프레임 벤치마크 테스트 결과를 제공합니다. 조립 시 3년 무상 AS, 프리버전 윈도우 세팅, 엄격한 선 정리 및 배송비 포함 혜택을 강조하고 있습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "어항 케이스와 화이트 부품, RGB 튜닝 중심의 감성 특화 9개 월간 견적 제시",
+      "RTX 50 시리즈(RTX 5050~5080) 및 차세대 메인보드(B850/B860/X870E) 가상/선반영 구성",
+      "라이젠 7800X3D, 9800X3D, 7500F, 5600 등 인기 AMD CPU 대거 채택",
+      "전 견적 대상 3년 무상 AS, 정밀 선 정리, 세팅 및 배송비 포함 서비스 제공",
+      "각 견적별 QHD/FHD 환경 주요 최신 게임 실측 벤치마크 수치 제공"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "01:41",
+        "t": 101,
+        "sentiment": "긍정",
+        "evaluation": "7500X3D와 가격 차이가 거의 없어 7800X3D로 구성하는 것이 완전 이득이며 게이밍 성능이 매우 뛰어납니다.",
+        "price_mentioned": "425만원",
+        "value_comment": "상위 라인업임에도 가성비가 좋아 적극 추천되는 게이밍 CPU",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850M-PLUS WIFI",
+        "timestamp": "01:41",
+        "t": 101,
+        "sentiment": "긍정",
+        "evaluation": "화이트 감성 빌드에 탄탄한 전원부와 안정성을 갖춘 메인보드로 1번 견적에 채택되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SANDISK",
+        "model": "SanDisk G4 PRO 850X M.2 1TB",
+        "timestamp": "01:41",
+        "t": 101,
+        "sentiment": "긍정",
+        "evaluation": "고성능 게이밍 시스템에 안정적인 속도를 제공하는 M.2 NVMe SSD로 구성되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "timestamp": "02:53",
+        "t": 173,
+        "sentiment": "긍정",
+        "evaluation": "인텔 i3와 가격대가 비슷해져 여전히 100만 원 초중반대 가성비 온라인 게임용으로 대체 불가능한 효율을 보여줍니다.",
+        "price_mentioned": "119만원",
+        "value_comment": "가성비가 매우 뛰어나 저예산 게이밍 PC의 핵심으로 평가",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "B550M PRO RS",
+        "timestamp": "03:38",
+        "t": 218,
+        "sentiment": "긍정",
+        "evaluation": "화이트 방열판 디자인과 안정적인 전원부로 3번 150만 원대 가성비 화이트 빌드에 최적인 메인보드입니다.",
+        "price_mentioned": "156만원",
+        "value_comment": "화이트 콘셉트 가성비 보드로 적합",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "05:31",
+        "t": 331,
+        "sentiment": "긍정",
+        "evaluation": "현시점 가장 인기가 좋은 베스트셀러 CPU로 대부분의 최신 고사양 게임을 옵션 타협 없이 원활하게 구동합니다.",
+        "price_mentioned": "225만원",
+        "value_comment": "메인스트림 게이밍 견적의 최고 인기 베스트셀러",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME B860M-A WIFI",
+        "timestamp": "06:41",
+        "t": 401,
+        "sentiment": "긍정",
+        "evaluation": "인텔 차세대 플랫폼 작업 및 AI 입문용 6번 견적에 화이트 톤으로 안정적으로 매칭되었습니다.",
+        "price_mentioned": "244만원",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG B860-G GAMING WIFI",
+        "timestamp": "07:46",
+        "t": 466,
+        "sentiment": "긍정",
+        "evaluation": "고급스러운 ROG 화이트 감성과 풍부한 확장성을 제공하여 AI 작업 및 고성능 게이밍 병행 시스템에 추천되었습니다.",
+        "price_mentioned": "390만원",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "timestamp": "10:00",
+        "t": 600,
+        "sentiment": "긍정",
+        "evaluation": "현존 최상급 끝판왕 게이밍 CPU로 원컴 방송, 모든 최신 게임 울트라 옵션 완전 정복이 가능한 성능을 보여줍니다.",
+        "price_mentioned": "938만원",
+        "value_comment": "초고사양 하이엔드 시스템을 위한 최강의 게이밍 성능",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG STRIX X870E-A GAMING WIFI NEO",
+        "timestamp": "10:00",
+        "t": 600,
+        "sentiment": "긍정",
+        "evaluation": "화이트 감성 끝판왕 하이엔드 시스템에 완벽하게 어울리는 플래그십급 메인보드입니다.",
+        "price_mentioned": "",
+        "value_comment": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "ROG ASTRAL RTX 5080 WHITE OC D7 16GB",
+        "timestamp": "10:00",
+        "t": 600,
+        "sentiment": "긍정",
+        "evaluation": "구하기 힘든 극상의 화이트 플래그십 그래픽카드로, 최상급 성능과 압도적인 비주얼을 자랑합니다.",
+        "price_mentioned": "",
+        "value_comment": "하이엔드 감성 끝판왕 부품",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "티와이시스템(이지션)은 화이트 어항 케이스와 프리미엄 감성 튜닝 PC 출고 비중이 절대적이므로, 대원씨티에스가 유통하는 ASUS ROG/TUF 화이트 메인보드(X870E, B850, B860) 및 그래픽카드 재고 우선 배정 제안이 효과적입니다.",
+      "견적 내 CPU 라인업에서 5600, 7500F, 7800X3D, 9800X3D 등 AMD 라이젠 프로세서 채택율이 압도적으로 높으므로, 대원씨티에스의 라이젠 CPU + ASUS/ASRock 보드 번들 프로모션을 제안하여 공급 점유율을 극대화할 수 있습니다.",
+      "하이엔드 견적(9번 938만원 등)에서 삼성/SK하이닉스 SSD가 쓰이고 있으나, 1번 견적에서 SanDisk SSD가 채택된 점을 활용하여 대원씨티에스 유통 고성능 SSD(SanDisk/WD Black 등)의 공급 단가 및 번들 패키지 제안이 유리합니다."
+    ],
+    "trend_tags": [
+      "어항케이스",
+      "화이트감성PC",
+      "9800X3D",
+      "7800X3D",
+      "ASUS화이트보드",
+      "RTX50시리즈",
+      "끝판왕견적"
+    ]
+  }
+}

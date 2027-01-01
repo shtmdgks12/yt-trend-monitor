@@ -1,5 +1,447 @@
 [
   {
+    "id": "TlIZ0FMIYQI",
+    "title": "그래픽카드 박스가 진짜 필요한 순간",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2027-01-01T09:30:01+00:00",
+    "analyzed_at": "2027-01-02T04:53:42+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "컴퓨터 부품 AS 시 박스의 필요 여부에 대해 설명하는 영상입니다. AS는 부품 박스 유무와 상관없이 실제 본품 기준으로 진행되므로 박스가 없어도 AS를 받을 수 있습니다. 다만 박스가 있으면 안전한 택배 포장 및 발송이 편리하고, 추후 중고 거래 시 더 높은 가격을 받을 수 있는 장점이 있습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "부품박스",
+      "컴퓨터AS",
+      "중고거래",
+      "그래픽카드AS"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "ZOTAC",
+        "model": "GAMING GeForce RTX 5060 Ti TWIN EDGE",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "TRRks4DUcNY",
+    "title": "27년 1월 컴퓨터 견적 추천! 화이트에 진심인 추남이 각잡고 추천하는 끝판왕 PC",
+    "channel_id": "UCwtZFjYTZAy0m4G8bDEZ7mA",
+    "channel_name": "티와이 시스템",
+    "published": "2027-01-01T08:30:29+00:00",
+    "analyzed_at": "2027-01-02T04:53:03+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "TYPC(추천하는남자) 채널에서 2027년 새해 콘셉트로 화이트 감성과 어항 케이스를 극대화한 9가지 월간 추천 PC 견적을 소개합니다. 100만 원대 가성비 온라인 게임용(라이젠 5600 기반)부터 차세대 RTX 50 시리즈 및 인텔 200 시리즈/라이젠 9800X3D 기반 하이엔드 게이밍·작업용(최대 930만 원대)까지 폭넓게 구성되었습니다. 각 견적별로 발로란트, 오버워치, 배틀그라운드, 몬스터 헌터 와일즈, 붉은사막 등 실제 게임 프레임 벤치마크 테스트 결과를 제공합니다. 조립 시 3년 무상 AS, 프리버전 윈도우 세팅, 엄격한 선 정리 및 배송비 포함 혜택을 강조하고 있습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "어항케이스",
+      "화이트감성PC",
+      "9800X3D",
+      "7800X3D",
+      "ASUS화이트보드",
+      "RTX50시리즈",
+      "끝판왕견적"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "425만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "TUF Gaming B850M-PLUS WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "SSD",
+        "brand": "SANDISK",
+        "model": "SanDisk G4 PRO 850X M.2 1TB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5600",
+        "sentiment": "긍정",
+        "price_mentioned": "119만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "B550M PRO RS",
+        "sentiment": "긍정",
+        "price_mentioned": "156만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "긍정",
+        "price_mentioned": "225만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "PRIME B860M-A WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "244만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG B860-G GAMING WIFI",
+        "sentiment": "긍정",
+        "price_mentioned": "390만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 9800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "938만원",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASUS",
+        "model": "ROG STRIX X870E-A GAMING WIFI NEO",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "ROG ASTRAL RTX 5080 WHITE OC D7 16GB",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
+    "id": "bPW5xpp_dHg",
+    "title": "2026 최고의 그래픽카드?! (다나와 인기순위 50종)",
+    "channel_id": "UCNCZoEdHHuF76DZ78IBJvlQ",
+    "channel_name": "신성조의 pc공방",
+    "published": "2027-01-01T07:53:54+00:00",
+    "analyzed_at": "2027-01-02T04:52:20+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "신성조 채널에서 2026년 다나와 인기 순위 50위권 그래픽카드를 바탕으로 직접 조립 경험, 판매량, 유저 선호도를 종합하여 S~D 등급 티어리스트를 정리한 영상입니다. MSI 벤투스 시리즈와 팰릿 게이밍프로-S 등 쿨링 및 설계 결함이 심한 제품들을 D등급(구매 비추천)으로 강하게 비판하며, 대안으로 만리(MANLI)나 컬러풀 토마호크, 이엠텍 인피니티 등을 추천했습니다. 최고의 그래픽카드(S등급 대상)로는 전원부 발열 센서로 커넥터 번 이슈를 원천 차단하고 정숙성과 쿨링을 모두 잡은 ASUS ROG RTX 5090 ASTRAL을 선정했습니다.",
+    "video_type": "비교/벤치마크",
+    "sponsored": false,
+    "tags": [
+      "그래픽카드티어리스트",
+      "RTX50시리즈",
+      "ROG아스트랄",
+      "라데온RX9000",
+      "벤투스비추천",
+      "가성비GPU"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "지포스 RTX 5060 Ti 8GB 벤투스 2X OC PLUS",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "RTX 5080 뱅가드 SOC",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Sapphire",
+        "model": "라데온 RX 9060 XT PULSE OC",
+        "sentiment": "중립",
+        "price_mentioned": "3~4만 원 차이",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Sapphire",
+        "model": "라데온 RX 9070 XT NITRO+ OC",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "RTX 5060 Ti DUAL",
+        "sentiment": "긍정",
+        "price_mentioned": "1만~1만 5천 원 차이",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "RTX 5070 게이밍 트리오 OC",
+        "sentiment": "중립",
+        "price_mentioned": "5~10만 원 비쌈",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "RTX 5070 12GB INFINITY 3",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ZOTAC",
+        "model": "RTX 5060 Ti TWIN EDGE OC",
+        "sentiment": "긍정",
+        "price_mentioned": "벤투스보다 2만 원 비쌈",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "RTX 5070 Ti GAMINGPRO-S",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "RTX 5070 Ti 게이밍 트리오 OC",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASRock",
+        "model": "라데온 RX 9070 CHALLENGER",
+        "sentiment": "긍정",
+        "price_mentioned": "10만~15만 원 인상에 그침",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Sapphire",
+        "model": "라데온 RX 9070 XT PULSE",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ZOTAC",
+        "model": "RTX 5070 SOLID OC",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "GAINWARD",
+        "model": "RTX 5060 Ti GHOST",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "POWERCOLOR",
+        "model": "라데온 RX 9070 XT HELLHOUND",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Palit",
+        "model": "RTX 5090 GAMEROCK",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "RTX 5060 Ti DUAL",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Emtek",
+        "model": "RTX 5060 Ti MIRACLE X2 WHITE",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "RTX 5060 벤투스 2X",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ZOTAC",
+        "model": "RTX 5090 SOLID OC",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Gigabyte",
+        "model": "RTX 5070 GAMING OC",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "RTX 5090 슈프림 SOC",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Colorful",
+        "model": "iGame RTX 5070 VULCAN OC",
+        "sentiment": "중립",
+        "price_mentioned": "107만 원 (5070 Ti 125만 원)",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Gigabyte",
+        "model": "RTX 5070 Ti GAMING OC",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MSI",
+        "model": "RTX 5060 Ti 16GB 벤투스 2X OC PLUS",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASRock",
+        "model": "라데온 RX 9060 XT CHALLENGER OC",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Sapphire",
+        "model": "라데온 RX 9060 XT NITRO+ OC",
+        "sentiment": "부정",
+        "price_mentioned": "타사 대비 10만 원 비쌈",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "ROG RTX 5090 ASTRAL WHITE OC",
+        "sentiment": "긍정",
+        "price_mentioned": "660만~700만 원대 (이후 1,400만 원 언급)",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "Colorful",
+        "model": "RTX 5070 Ti 토마호크 EX",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "XFX",
+        "model": "라데온 RX 7600 SWFT 210 CORE",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "ASUS",
+        "model": "RTX 5070 Ti PRIME OC",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
+    "id": "ps7o330NAnE",
+    "title": "새 컴퓨터 보호비닐, 어디까지 떼세요?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2027-01-01T07:16:58+00:00",
+    "analyzed_at": "2027-01-02T04:49:37+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "새 컴퓨터의 부품 보호 비닐을 어디까지 제거해야 하는지에 대해 설명하는 쇼츠 영상입니다. 그래픽카드 쿨러 팬 중앙 등에 붙은 비닐은 장시간 사용 시 열로 접착력이 약해져 들뜨면서 팬 회전 소음을 유발하므로 반드시 떼어내야 한다고 강조합니다. 반면 PC 케이스의 강화유리에 부착된 비닐은 파손 시 유리 비산을 일부 방어해 주는 효과가 있어 위치에 따라 다르게 판단할 수 있다고 조언합니다.",
+    "video_type": "튜토리얼",
+    "sponsored": false,
+    "tags": [
+      "조립PC팁",
+      "보호비닐제거",
+      "쿨러팬소음",
+      "컴퓨터케이스",
+      "PC관리"
+    ],
+    "products": [
+      {
+        "category": "그래픽카드",
+        "brand": "SAPPHIRE",
+        "model": "PULSE",
+        "sentiment": "중립",
+        "price_mentioned": "",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
     "id": "9-yusKFQB8M",
     "title": "200만원 게임용 컴퓨터 상담 해드렸습니다.",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
