@@ -1,5 +1,140 @@
 [
   {
+    "id": "czUr5DfHVK8",
+    "title": "요즘 매장에서 많이 찾는 그래픽카드는?",
+    "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+    "channel_name": "고고싱컴퓨터",
+    "published": "2027-01-02T08:52:31+00:00",
+    "analyzed_at": "2027-01-02T22:38:47+09:00",
+    "is_short": true,
+    "manual": false,
+    "summary": "그래픽카드 가격이 비싸질수록 소비자들이 오히려 더 상위 모델을 선택하는 극단적인 소비 양극화 현상이 나타나고 있습니다. 저예산 고객은 RTX 5060조차 건너뛰고 AMD 내장그래픽(5500GT)으로 해결하는 반면, 게이밍 PC 구매 고객은 210만원이나 260만원이나 체감 차이가 크지 않다고 느껴 RTX 5070 및 5070 Ti급을 가장 많이 찾고 있습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "tags": [
+      "그래픽카드 양극화",
+      "RTX 5070",
+      "RTX 5070 Ti",
+      "5500GT",
+      "매장 판매 트렌드"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5500GT",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5060",
+        "sentiment": "부정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5070 / RTX 5070 Ti",
+        "sentiment": "긍정",
+        "price_mentioned": "210만원이나 260만원이나",
+        "is_our_brand": false
+      }
+    ]
+  },
+  {
+    "id": "toYMkF-o3WU",
+    "title": "2027년 1월 조립PC 추천견적｜컴퓨터 견적·게이밍컴퓨터·조립컴퓨터·게이밍PC 추천｜게임별·예산별 추천견적",
+    "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
+    "channel_name": "마인드피씨",
+    "published": "2027-01-02T08:00:05+00:00",
+    "analyzed_at": "2027-01-02T22:38:25+09:00",
+    "is_short": false,
+    "manual": false,
+    "summary": "마인드피씨에서 2027년 1월 기준 100만 원대 실속형부터 200만 원대 QHD 고성능 게이밍 PC까지 총 8가지 월간 견적 라인업을 공개했습니다. 인텔 i5-14400F 기반의 엔트리 라인업과 라이젠 7500F, 7500X3D, 7800X3D 프로세서를 탑재한 중고성능 견적으로 나뉩니다. 그래픽카드는 라데온 RX 9060, RTX 5060 Ti, RTX 5070, RX 9070 XT 등이 활용되었습니다. 전 제품 윈도우 기본 세팅, 3년 무상 A/S 및 보상판매 혜택을 제공하며 소비자 예산과 게임 환경에 맞춘 선택 가이드를 제시했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "tags": [
+      "월간견적",
+      "마인드피씨",
+      "조립PC",
+      "게이밍PC",
+      "Ryzen7800X3D",
+      "RX9060",
+      "RX9070XT",
+      "RTX5060Ti"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-14400F",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9060 8GB",
+        "sentiment": "긍정",
+        "price_mentioned": "119만 원 (완제PC 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "sentiment": "긍정",
+        "price_mentioned": "166만 5천 원 (완제PC 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "185만 원 (완제PC 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "sentiment": "긍정",
+        "price_mentioned": "195만 원 (완제PC 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "B850M Riptide WiFi",
+        "sentiment": "긍정",
+        "price_mentioned": "",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "GeForce RTX 5070 12GB",
+        "sentiment": "긍정",
+        "price_mentioned": "255만 원 (완제PC 기준)",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9070 XT 16GB",
+        "sentiment": "긍정",
+        "price_mentioned": "265만 원 (완제PC 기준)",
+        "is_our_brand": true
+      }
+    ]
+  },
+  {
     "id": "TlIZ0FMIYQI",
     "title": "그래픽카드 박스가 진짜 필요한 순간",
     "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",

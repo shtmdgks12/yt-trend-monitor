@@ -1,0 +1,72 @@
+{
+  "id": "czUr5DfHVK8",
+  "title": "요즘 매장에서 많이 찾는 그래픽카드는?",
+  "channel_id": "UCeLQZSYRW-WKaHOJwjVXYhA",
+  "channel_name": "고고싱컴퓨터",
+  "published": "2027-01-02T08:52:31+00:00",
+  "analyzed_at": "2027-01-02T22:38:47+09:00",
+  "is_short": true,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 7382,
+  "analysis": {
+    "summary": "그래픽카드 가격이 비싸질수록 소비자들이 오히려 더 상위 모델을 선택하는 극단적인 소비 양극화 현상이 나타나고 있습니다. 저예산 고객은 RTX 5060조차 건너뛰고 AMD 내장그래픽(5500GT)으로 해결하는 반면, 게이밍 PC 구매 고객은 210만원이나 260만원이나 체감 차이가 크지 않다고 느껴 RTX 5070 및 5070 Ti급을 가장 많이 찾고 있습니다.",
+    "video_type": "기타",
+    "sponsored": false,
+    "key_points": [
+      "그래픽카드 가격 상승 시 하위 모델보다 상위 모델로 구매가 몰리는 양극화 현상 심화",
+      "저가 PC 수요는 AMD 라이젠 5500GT 내장그래픽 기반으로 종결",
+      "게이밍 PC 구매 고객은 RTX 5060을 기피하고 RTX 5070 및 5070 Ti를 최우선 선택"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 5500GT",
+        "timestamp": "00:30",
+        "t": 30,
+        "sentiment": "긍정",
+        "evaluation": "저예산 PC를 찾는 고객들이 그래픽카드 대신 5500GT 내장그래픽으로 견적을 마무리하는 대표 제품으로 언급되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "별도 외장 그래픽 없이 가성비 PC를 구성하려는 고객의 최선책으로 활용됨",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5060",
+        "timestamp": "00:08",
+        "t": 8,
+        "sentiment": "부정",
+        "evaluation": "컴퓨터에 투자를 최소화하려는 소수 고객 외에는 매장에서 거의 선택받지 못하는 애매한 라인업으로 평가받았습니다.",
+        "price_mentioned": "",
+        "value_comment": "소비자 체감상 메리트가 부족해 외면받는 위치",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "NVIDIA",
+        "model": "GeForce RTX 5070 / RTX 5070 Ti",
+        "timestamp": "00:34",
+        "t": 34,
+        "sentiment": "긍정",
+        "evaluation": "'한 번 살 때 좋은 것을 사자'는 심리로 인해 매장 상담 시 가장 많이 판매되고 찾는 핵심 주력 모델입니다.",
+        "price_mentioned": "210만원이나 260만원이나",
+        "value_comment": "본체 가격 210만원이나 260만원이나 체감 차이가 크지 않아 상위 등급으로 상향 구매함",
+        "is_our_brand": false
+      }
+    ],
+    "sales_insights": [
+      "저가형 PC 시장이 AMD Ryzen 5500GT 내장그래픽 위주로 빠르게 재편되고 있으므로, 당사 유통 AMD CPU 및 ASRock/ASUS A520·B550 메인보드, 마이크론/킹스톤 메모리 번들 패키지 공급을 집중 제안할 필요가 있습니다.",
+      "해당 거래처 주력 가격대(100~200만원대)에서 소비자들이 200만원 중반(RTX 5070/5070 Ti 탑재 견적)으로 예산을 상향 집행하는 추세이므로, 이에 맞춘 고출력 파워(커세어 등)와 중고급 케이스·쿨러의 함께 묶음 제안이 효과적입니다.",
+      "RTX 5060 단품 재고 부담을 최소화하고, 상위 라인업(RTX 5070/5070 Ti급) 유통 물량 확보 시 해당 거래처에 우선 배정하여 판매 활성화를 유도해야 합니다."
+    ],
+    "trend_tags": [
+      "그래픽카드 양극화",
+      "RTX 5070",
+      "RTX 5070 Ti",
+      "5500GT",
+      "매장 판매 트렌드"
+    ]
+  }
+}

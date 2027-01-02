@@ -1,0 +1,136 @@
+{
+  "id": "toYMkF-o3WU",
+  "title": "2027년 1월 조립PC 추천견적｜컴퓨터 견적·게이밍컴퓨터·조립컴퓨터·게이밍PC 추천｜게임별·예산별 추천견적",
+  "channel_id": "UC1c20pCtUxaKkyVKOFRegxQ",
+  "channel_name": "마인드피씨",
+  "published": "2027-01-02T08:00:05+00:00",
+  "analyzed_at": "2027-01-02T22:38:25+09:00",
+  "is_short": false,
+  "manual": false,
+  "model": "gemini-3.8-flash",
+  "tokens": 47110,
+  "analysis": {
+    "summary": "마인드피씨에서 2027년 1월 기준 100만 원대 실속형부터 200만 원대 QHD 고성능 게이밍 PC까지 총 8가지 월간 견적 라인업을 공개했습니다. 인텔 i5-14400F 기반의 엔트리 라인업과 라이젠 7500F, 7500X3D, 7800X3D 프로세서를 탑재한 중고성능 견적으로 나뉩니다. 그래픽카드는 라데온 RX 9060, RTX 5060 Ti, RTX 5070, RX 9070 XT 등이 활용되었습니다. 전 제품 윈도우 기본 세팅, 3년 무상 A/S 및 보상판매 혜택을 제공하며 소비자 예산과 게임 환경에 맞춘 선택 가이드를 제시했습니다.",
+    "video_type": "조립/견적",
+    "sponsored": false,
+    "key_points": [
+      "100만 원대 초반 실속형 견적: 인텔 i5-14400F 기반에 RTX 3050 및 라데온 RX 9060 구성으로 가성비 롤/발로란트/스팀 입문 타깃",
+      "100만 원대 중후반 메인스트림 견적: 라이젠 7500F/7500X3D와 RTX 5060 Ti를 조합하여 고주사율 게이밍 및 추후 업그레이드 편의성 강조",
+      "200만 원대 QHD 고사양 견적: 라이젠 7800X3D 기반에 B850M 메인보드 및 RTX 5070 / 라데온 RX 9070 XT 16GB를 매칭해 스팀 대작 QHD 방어",
+      "구매자 대상 윈도우 설치/세팅, 3년 무상 A/S, 기존 PC 보상판매 및 유튜브 댓글 할인 프로모션 진행"
+    ],
+    "products": [
+      {
+        "category": "CPU",
+        "brand": "Intel",
+        "model": "Core i5-14400F",
+        "timestamp": "00:38",
+        "t": 38,
+        "sentiment": "긍정",
+        "evaluation": "100만 원대 실속형 라인업(01~03번)에 공통 적용되었으며, DDR4 메모리와 함께 구성해 전체적인 시스템 단가를 낮추는 데 효과적인 CPU입니다.",
+        "price_mentioned": "",
+        "value_comment": "DDR4 시스템과 매칭해 본체 구매 비용을 낮추는 가성비 구성에 최적화",
+        "is_our_brand": false
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9060 8GB",
+        "timestamp": "01:26",
+        "t": 86,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5050 대비 약 20% 높은 성능을 내며 RTX 5060급 성능을 제공하여 120만 원 이하 예산에서 배그나 고사양 스팀 게임까지 즐기기에 훌륭한 선택지입니다.",
+        "price_mentioned": "119만 원 (완제PC 기준)",
+        "value_comment": "RTX 5060급 성능을 보다 저렴한 119만 원 견적에서 누릴 수 있는 가성비 카드",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500F",
+        "timestamp": "02:55",
+        "t": 175,
+        "sentiment": "긍정",
+        "evaluation": "DDR5 플랫폼 기반의 메인스트림 추천 모델로, 그래픽카드와의 성능 밸런스가 뛰어나며 향후 상위 라이젠 CPU로의 업그레이드 지속성이 장점입니다.",
+        "price_mentioned": "166만 5천 원 (완제PC 기준)",
+        "value_comment": "170만 원 전후 예산에서 게임 성능과 추후 업그레이드 편의성을 모두 챙길 수 있는 제품",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 5 7500X3D",
+        "timestamp": "03:51",
+        "t": 231,
+        "sentiment": "긍정",
+        "evaluation": "CPU 영향이 큰 배틀그라운드나 아이온2 등의 교전/밀집 구간에서 7500F 대비 평균 프레임이 약 20% 높고 하위 1% 프레임을 안정적으로 방어합니다.",
+        "price_mentioned": "185만 원 (완제PC 기준)",
+        "value_comment": "프레임 드랍 방어가 중요한 교전 환경 게이머에게 180만 원대 밸런스 견적으로 추천",
+        "is_our_brand": true
+      },
+      {
+        "category": "CPU",
+        "brand": "AMD",
+        "model": "Ryzen 7 7800X3D",
+        "timestamp": "04:30",
+        "t": 270,
+        "sentiment": "긍정",
+        "evaluation": "240Hz 이상 초고주사율 모니터 환경에서 성능 체감이 확실하며, 퍼포먼스 및 QHD 고사양 게이밍 견적의 핵심 프로세서로 강력 추천되었습니다.",
+        "price_mentioned": "195만 원 (완제PC 기준)",
+        "value_comment": "200만 원 안팎 예산에서 최고 수준의 게이밍 성능을 원하는 유저에게 최적",
+        "is_our_brand": true
+      },
+      {
+        "category": "메인보드",
+        "brand": "ASRock",
+        "model": "B850M Riptide WiFi",
+        "timestamp": "04:37",
+        "t": 277,
+        "sentiment": "긍정",
+        "evaluation": "와이파이 및 블루투스를 기본 지원하며 7800X3D와 안정적으로 매칭되는 메인보드로 소개되었습니다.",
+        "price_mentioned": "",
+        "value_comment": "무선 통신 기능과 준수한 전원부를 갖춰 중고급 빌드에 적합",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "MANLI",
+        "model": "GeForce RTX 5070 12GB",
+        "timestamp": "05:24",
+        "t": 324,
+        "sentiment": "긍정",
+        "evaluation": "넉넉한 12GB VRAM과 우수한 QHD 게이밍 성능, DLSS 및 레이 트레이싱 활용에 최적화된 고사양 그래픽카드로 탑재되었습니다.",
+        "price_mentioned": "255만 원 (완제PC 기준)",
+        "value_comment": "QHD 환경에서 스팀 대작 게임을 쾌적하게 즐길 수 있는 250만 원대 견적 구성",
+        "is_our_brand": true
+      },
+      {
+        "category": "그래픽카드",
+        "brand": "AMD",
+        "model": "Radeon RX 9070 XT 16GB",
+        "timestamp": "06:14",
+        "t": 374,
+        "sentiment": "긍정",
+        "evaluation": "RTX 5070 대비 깡성능이 약 20% 높아 RTX 5070 Ti에 준하는 퍼포먼스를 보이며, 16GB 대용량 VRAM으로 고해상도 텍스처 환경에서 뛰어난 성능을 발휘합니다.",
+        "price_mentioned": "265만 원 (완제PC 기준)",
+        "value_comment": "10만 원 추가로 넉넉한 16GB VRAM과 한 체급 높은 깡성능을 얻을 수 있는 고성능 가성비 카드",
+        "is_our_brand": true
+      }
+    ],
+    "sales_insights": [
+      "마인드피씨(와이케이비즈니스)는 가성비 완제품 조립PC 위주로 월간 견적을 편성하므로, 7500F/7500X3D 및 라데온 RX 9060/9070 XT와 같은 가성비 강조형 AMD CPU·VGA 패키지 공급 단가 제안이 주효할 것입니다.",
+      "06번 퍼포먼스 견적에서 ASRock B850M Riptide WiFi 메인보드가 집중 조명되었으므로, 당사 취급 ASRock 메인보드 및 ASUS 그래픽카드 연계 공급 번들 프로모션을 제안하기 좋습니다.",
+      "07번 QHD 견적에 Manli 브랜드의 RTX 5070이 실장되어 노출된 만큼, Manli 지포스 라인업의 안정적 재고 지원 및 마진 보장 프로모션을 통해 해당 채널 내 지속적인 Manli 카드 채택을 유도할 필요가 있습니다."
+    ],
+    "trend_tags": [
+      "월간견적",
+      "마인드피씨",
+      "조립PC",
+      "게이밍PC",
+      "Ryzen7800X3D",
+      "RX9060",
+      "RX9070XT",
+      "RTX5060Ti"
+    ]
+  }
+}
